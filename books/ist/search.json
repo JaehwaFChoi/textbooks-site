@@ -1,0 +1,891 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction to Statistics",
+    "section": "",
+    "text": "Introduction to Statistics\nEDUC 6116\nFrom describing data to inference: frequency distributions and graphs, central tendency, dispersion, standard scores and association; probability, sampling distributions and hypothesis testing with z and t tests; analysis of variance; chi-square and nonparametric tests; and simple and multiple regression.\nAll books · ChoiFran’s Analogy",
+    "crumbs": [
+      "Introduction to Statistics"
+    ]
+  },
+  {
+    "objectID": "index.html#contents",
+    "href": "index.html#contents",
+    "title": "Introduction to Statistics",
+    "section": "Contents",
+    "text": "Contents\n\nPart I — Describing data\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — From samples to inference\n\nProbability and sampling distributions\nHypothesis testing and the z test\nOne-sample t test, effect sizes and interval estimates\nIndependent-samples t test\nDependent-samples t test\nStatistical power, effect size and sample size\n\n\n\nPart III — Comparing several groups\n\nOne-way analysis of variance and multiple comparisons\nFactorial analysis of variance and interaction\nRepeated-measures analysis of variance\n\n\n\nPart IV — Categorical and rank-based methods\n\nChi-square goodness-of-fit test\nChi-square test of independence\nNonparametric tests\n\n\n\nPart V — Regression\n\nSimple linear regression\nMultiple regression",
+    "crumbs": [
+      "Introduction to Statistics"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html",
+    "href": "IST-001-introduction-to-statistics/index.html",
+    "title": "1  Introduction to statistics",
+    "section": "",
+    "text": "1.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html#learning-objectives",
+    "href": "IST-001-introduction-to-statistics/index.html#learning-objectives",
+    "title": "1  Introduction to statistics",
+    "section": "",
+    "text": "Explain what statistics is for, and distinguish descriptive from inferential statistics.\nDefine population, sample, parameter and statistic, and compare ways of drawing a sample (convenience, simple random, stratified and cluster sampling) by the sampling error and bias each invites.\nClassify the variables in a study: variable or constant, discrete or continuous, categorical or numerical, independent or dependent, and the construct behind an operational definition.\nIdentify the level of measurement of a variable (nominal, ordinal, interval or ratio) and say what it allows.\nCompute sums with summation notation and its three simplifying rules.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html#summary",
+    "href": "IST-001-introduction-to-statistics/index.html#summary",
+    "title": "1  Introduction to statistics",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\nStatistics is the science of collecting, organizing, analyzing and presenting data; it lets us see the world more accurately by separating signal from noise and stating uncertainty honestly.\nDescriptive statistics summarize the data in hand; inferential statistics use a sample to draw conclusions about a population.\nA population is the whole group a researcher defines; a sample is a subset of it. A parameter describes a population; a statistic describes a sample. Sampling error is the natural gap between them, and it shrinks as random samples grow.\nConvenience samples are the least generalizable; simple random, stratified and cluster samples use random selection. A sampling frame that misses part of the population causes selection bias.\nVariables differ from constants; they may be discrete or continuous, categorical or numerical; in a theory they take the roles of independent and dependent variable. Constructs are measured through operational definitions and instruments.\nThe four levels of measurement (nominal, ordinal, interval, ratio) each add a property to the last, and the level decides which analyses make sense.\nSummation notation (\\(\\sum\\)) and its three rules (addition, constants, multiplying by a constant) organize the arithmetic of statistics; mind the order of operations.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html#watch",
+    "href": "IST-001-introduction-to-statistics/index.html#watch",
+    "title": "1  Introduction to statistics",
+    "section": "1.3 Watch",
+    "text": "1.3 Watch\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html",
+    "href": "IST-002-data-representation/index.html",
+    "title": "2  Data representation",
+    "section": "",
+    "text": "2.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html#learning-objectives",
+    "href": "IST-002-data-representation/index.html#learning-objectives",
+    "title": "2  Data representation",
+    "section": "",
+    "text": "Explain why data are summarized in tables and graphs, and choose between an ungrouped and a grouped frequency table.\nConstruct a frequency table with cumulative, relative and cumulative relative frequencies, giving each interval’s apparent limits, real limits, width and midpoint.\nChoose and draw a graph that suits the variable’s level of measurement: a bar or pie graph, a histogram, a frequency polygon, a cumulative percent curve (ogive) or a stem-and-leaf display.\nDescribe the shape of a distribution by its symmetry, skew, kurtosis and number of peaks.\nCompute percentiles and percentile ranks from a frequency table by linear interpolation, and read them from an ogive.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html#summary",
+    "href": "IST-002-data-representation/index.html#summary",
+    "title": "2  Data representation",
+    "section": "2.2 Summary",
+    "text": "2.2 Summary\n\nA frequency distribution shows which values of a variable occur and how often; tables and graphs of it are the first step of descriptive analysis.\nA frequency table can add cumulative frequency, relative frequency and cumulative relative frequency columns; the top \\(cf\\) equals \\(n\\), and the relative frequencies add up to one.\nAn ungrouped table has one value per interval; a grouped table has ranges of equal width, named by apparent limits and bounded by real limits half a unit beyond them, with the midpoint halfway between.\nBar and pie graphs suit categories; histograms, frequency polygons and ogives suit numerical scores; a stem-and-leaf display keeps every raw score.\nA distribution’s shape is described by its symmetry, its skew (named after the tail), its kurtosis and its number of peaks.\nA percentile is a score and a percentile rank is a percentage; both can be read from an ogive or computed from a frequency table by linear interpolation, and the quartiles are the percentiles that divide a distribution into fourths.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html#watch",
+    "href": "IST-002-data-representation/index.html#watch",
+    "title": "2  Data representation",
+    "section": "2.3 Watch",
+    "text": "2.3 Watch\n\nFrequency Distribution is a Coin Sorter\nSymmetry is Decalcomania\nSkewness is Boa Constrictor Digesting Elephant\nKurtosis is Mountain Top Campground\nPercentile Rank is Reverse Rank\nHow to Conceive Data Representation (lecture video)\nHow to Conceive Data Representation (ChoiFran’s How video)\nTabular Display of Distribution (lecture video)\nGraphical Display of Distribution (lecture video)\nExercises and Practices: Data Representation (video)\nThoughts and Questions: Data Representation (video)",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html",
+    "href": "IST-003-central-tendency/index.html",
+    "title": "3  Measures of central tendency",
+    "section": "",
+    "text": "3.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html#learning-objectives",
+    "href": "IST-003-central-tendency/index.html#learning-objectives",
+    "title": "3  Measures of central tendency",
+    "section": "",
+    "text": "Compute the mode, the median and the mean of a set of scores, from a list or from a frequency table.\nRead and write summation notation, and distinguish the population mean (\\(\\mu\\)) from the sample mean (\\(\\bar{X}\\)).\nChoose the measures of central tendency that a variable’s level of measurement allows.\nExplain how outliers and skewed distributions affect each measure, and infer the direction of skew from the order of the mean, median and mode.\nReport central tendency in a short results paragraph that answers a descriptive research question.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html#summary",
+    "href": "IST-003-central-tendency/index.html#summary",
+    "title": "3  Measures of central tendency",
+    "section": "3.2 Summary",
+    "text": "3.2 Summary\n\nA measure of central tendency summarizes a set of scores with one typical value. The three common measures are the mode, the median and the mean.\nThe mode is the most frequent score. It works at every level of measurement but may not be unique; report every mode.\nThe median is the middle of the ordered scores, the 50th percentile (Q2). It resists outliers and needs at least ordinal data.\nThe mean is the sum of the scores divided by their number (\\(\\mu\\) for a population, \\(\\bar{X}\\) for a sample). It uses every score, needs interval or ratio data, and is pulled by extreme scores.\nIn a symmetric, unimodal distribution the three agree. In a skewed distribution the mean is pulled toward the long tail, so its position relative to the median signals the direction of skew.\nChoose and interpret the measures with the level of measurement and the distribution’s shape in mind; with skew or outliers, report the median as well as the mean.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html#watch",
+    "href": "IST-003-central-tendency/index.html#watch",
+    "title": "3  Measures of central tendency",
+    "section": "3.3 Watch",
+    "text": "3.3 Watch\n\nMean is the Middle Way\nMedian is the Middle Child\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video, CFH!115 recording)\nThoughts and Questions: Univariate Statistics (video)",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html",
+    "href": "IST-004-dispersion/index.html",
+    "title": "4  Measures of dispersion",
+    "section": "",
+    "text": "4.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html#learning-objectives",
+    "href": "IST-004-dispersion/index.html#learning-objectives",
+    "title": "4  Measures of dispersion",
+    "section": "",
+    "text": "Compute the range and the interquartile range (H spread) of a set of scores, from a list or from a frequency table.\nCompute deviation scores, the sum of squares, the variance and the standard deviation, for a population and for a sample, and explain why a sample divides by \\(n - 1\\).\nExplain why the deviation scores always sum to zero and how the variance and the standard deviation get around that problem.\nChoose the measures of dispersion that a variable’s level of measurement and the presence of extreme scores allow.\nConvert raw scores to deviation scores, \\(z\\) scores and \\(T\\)-scores, and use them to compare scores from different distributions.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html#summary",
+    "href": "IST-004-dispersion/index.html#summary",
+    "title": "4  Measures of dispersion",
+    "section": "4.2 Summary",
+    "text": "4.2 Summary\n\nA measure of dispersion summarizes how spread out the scores are around their center; groups with the same mean can differ greatly in spread.\nThe range is the largest minus the smallest score: simple, but it uses only two scores and is driven by extreme ones.\nThe H spread (interquartile range), Q3 − Q1, is the range of the middle half of the scores; it ignores extreme scores and pairs with the median.\nDeviation scores (\\(X - \\mu\\)) always sum to zero, so they cannot be averaged directly; squaring them gives the sum of squares.\nThe variance is the average of the squared deviation scores (\\(SS/N\\) for a population, \\(SS/(n - 1)\\) for a sample); the standard deviation is its square root, back in the original units.\nThe variance and the standard deviation use every score and need interval or ratio data; there is no measure of dispersion for nominal data.\nA \\(z\\) score expresses a score as its number of standard deviations from the mean; \\(T\\)-scores and stanines rescale the same information for reporting.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html#watch",
+    "href": "IST-004-dispersion/index.html#watch",
+    "title": "4  Measures of dispersion",
+    "section": "4.3 Watch",
+    "text": "4.3 Watch\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video, CFH!117 recording)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html",
+    "href": "IST-005-normal-distributions-standard-scores/index.html",
+    "title": "5  Normal distributions and standard scores",
+    "section": "",
+    "text": "5.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html#learning-objectives",
+    "href": "IST-005-normal-distributions-standard-scores/index.html#learning-objectives",
+    "title": "5  Normal distributions and standard scores",
+    "section": "",
+    "text": "Describe the properties of a normal distribution and explain how its mean and standard deviation set its location and spread.\nConvert raw scores to \\(z\\) scores and back, and between \\(z\\) scores, \\(T\\)-scores and other standard scales.\nFind the proportion of a normally distributed variable that lies below, above or between given scores, using the standard normal table.\nFind the score that corresponds to a given percentile rank or proportion of a normal distribution.\nExplain how a linear transformation changes the mean, the standard deviation and the shape of a distribution, and why the \\(z\\) table applies only to variables that are normally distributed.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html#summary",
+    "href": "IST-005-normal-distributions-standard-scores/index.html#summary",
+    "title": "5  Normal distributions and standard scores",
+    "section": "5.2 Summary",
+    "text": "5.2 Summary\n\nA normal distribution is a symmetric, unimodal, bell-shaped, asymptotic curve, set completely by its mean and standard deviation; its mean, median and mode coincide.\nMany variables are approximately normal, and sample means tend to be normal (the central limit theorem), which is why the curve is central to statistics.\nAbout 68%, 95% and 99.7% of a normal distribution lie within one, two and three standard deviations of the mean.\nThe \\(z\\) score, \\((X - \\mu)/\\sigma\\), turns any normal variable into the standard normal distribution; it changes the mean and standard deviation but not the shape.\nThe \\(z\\) table is a universal percentile-rank table for normal variables: convert to \\(z\\), then read the area below, above or between scores; or read the \\(z\\) for a given area and convert back with \\(X = \\mu + z\\sigma\\).\nA linear transformation \\(Y = a + bX\\) moves the mean the same way, multiplies the standard deviation by \\(|b|\\) and leaves the shape unchanged; \\(T\\)-scores, IQ scores and SAT-type scores are linear transformations of \\(z\\).\n\\(z\\) scores compare scores from different distributions, but only within the meaning of each reference group.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html#watch",
+    "href": "IST-005-normal-distributions-standard-scores/index.html#watch",
+    "title": "5  Normal distributions and standard scores",
+    "section": "5.3 Watch",
+    "text": "5.3 Watch\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nStandard Score is Metrological Unification\nDistribution Table is Vending Machine\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video, CFH!119 recording)\nThoughts and Questions: Normal Distributions and Standard Scores (video)",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html",
+    "href": "IST-006-measures-of-association/index.html",
+    "title": "6  Measures of association",
+    "section": "",
+    "text": "6.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html#learning-objectives",
+    "href": "IST-006-measures-of-association/index.html#learning-objectives",
+    "title": "6  Measures of association",
+    "section": "",
+    "text": "Describe the direction, form and strength of the relationship between two variables from a scatter plot.\nCompute the covariance of two variables as the average of the products of their deviation scores, for a population and for a sample, and explain why its size depends on the units of measurement.\nCompute and interpret the Pearson correlation coefficient as a standardized covariance, and the coefficient of determination as the proportion of variance two variables share.\nExplain how a curved relationship, a restricted range, an extreme score, combined groups and measurement error can mislead a correlation, and why correlation does not establish causation.\nChoose a measure of association that fits the variables’ levels of measurement, and report a correlation in a short results paragraph.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html#summary",
+    "href": "IST-006-measures-of-association/index.html#summary",
+    "title": "6  Measures of association",
+    "section": "6.2 Summary",
+    "text": "6.2 Summary\n\nA measure of association describes two variables together. A scatter plot shows the direction, form and strength of their relationship before any number is computed.\nCovariance is the average of the products of deviation scores. Its sign gives the direction of the relationship, but its size depends on the units and the spread of the scores.\nThe Pearson correlation \\(r\\) is a standardized covariance, the average of the products of \\(z\\) scores. It has no units and runs from \\(-1\\) through \\(0\\) to \\(+1\\); it measures linear relationships between quantitative variables.\nThe coefficient of determination \\(r^2\\) is the proportion of variability two variables share.\nCurves, restricted ranges, extreme scores, pooled groups and measurement error can all make a correlation misleading: always look at the scatter plot.\nCorrelation is not causation. Other levels of measurement call for other measures of association, such as Spearman’s rho for ranks.",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html#watch",
+    "href": "IST-006-measures-of-association/index.html#watch",
+    "title": "6  Measures of association",
+    "section": "6.3 Watch",
+    "text": "6.3 Watch\n\nCovariance is Four Kingdoms War\nCovariance is Also an Average\nPearson Correlation is Standardized Covariance\nCorrelation is also an Average\nHow to Conceive Measures of Association (lecture video)\nHow to Write up Association Modeling (lecture video)\nHow to Write up Association Modeling (lecture video, Korean)\nExercise: Measures of Association (lecture video)",
+    "crumbs": [
+      "Part I — Describing data",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-007-probability-sampling-distributions/index.html",
+    "href": "IST-007-probability-sampling-distributions/index.html",
+    "title": "7  Probability and sampling distributions",
+    "section": "",
+    "text": "7.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probability and sampling distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-007-probability-sampling-distributions/index.html#learning-objectives",
+    "href": "IST-007-probability-sampling-distributions/index.html#learning-objectives",
+    "title": "7  Probability and sampling distributions",
+    "section": "",
+    "text": "Compute the probability of an event from equally likely outcomes, and apply the rules that every probability lies between zero and one and that the probabilities of all possible outcomes sum to one.\nFind the probability that a normally distributed score falls below, above, between or outside given values, as an area under the normal curve.\nDistinguish the distribution of scores from the sampling distribution of the mean, and describe how a simple random sample is drawn.\nCompute the mean and the standard error of the sampling distribution of the mean, and explain how the standard error depends on the population standard deviation and the sample size.\nState the central limit theorem and its conditions, and use it to find the probability of a sample mean and a confidence interval for the population mean.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probability and sampling distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-007-probability-sampling-distributions/index.html#summary",
+    "href": "IST-007-probability-sampling-distributions/index.html#summary",
+    "title": "7  Probability and sampling distributions",
+    "section": "7.2 Summary",
+    "text": "7.2 Summary\n\nA probability is a number from zero to one; with equally likely outcomes it is \\(S / T\\), and the probabilities of all possible outcomes sum to one. Independent events have no memory.\nFor a normal variable, a probability is an area under the curve, found with \\(z\\) and the \\(z\\) table; “or” events that cannot happen together add, and the height of the curve is not a probability.\nInference runs from a population to a random sample, to statistics, and back to the population’s parameters; the gap between a statistic and its parameter is sampling error.\nThe sampling distribution of the mean is the distribution of the means of all possible random samples of size \\(n\\). It is theoretical, but its properties are known.\nIts mean is the population mean, and its standard deviation, the standard error of the mean, is \\(\\sigma / \\sqrt{n}\\): larger for more variable populations, smaller for larger samples.\nBy the central limit theorem, the sampling distribution of the mean is approximately normal for large random samples whatever the population’s shape, so \\(z = (\\bar{X} - \\mu) / \\sigma_{\\bar{X}}\\) gives the probability of a sample mean.\nA confidence interval, \\(\\bar{X} \\pm z \\, \\sigma_{\\bar{X}}\\), turns a point estimate into an interval estimate; the standard error is what makes it possible.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probability and sampling distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-007-probability-sampling-distributions/index.html#watch",
+    "href": "IST-007-probability-sampling-distributions/index.html#watch",
+    "title": "7  Probability and sampling distributions",
+    "section": "7.3 Watch",
+    "text": "7.3 Watch\n\nProbability is the 70% Chance of Rain\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nSampling Distribution is Bitcoin\nStandard Error is also an Average\nCentral Limit Theorem is All-You-Can-Eat Buffet\nHow to Conceive Sampling Distribution (lecture video)\nHow to Conceive Probability and Sampling Distribution: Overview (lecture video)\nBasics of Probability (lecture video)\nSampling Distribution (lecture video)\nProbability exercises (exercise video)\nSampling distribution exercises (exercise video)",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probability and sampling distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-008-hypothesis-testing-z-test/index.html",
+    "href": "IST-008-hypothesis-testing-z-test/index.html",
+    "title": "8  Hypothesis testing and the z test",
+    "section": "",
+    "text": "8.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Hypothesis testing and the z test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-008-hypothesis-testing-z-test/index.html#learning-objectives",
+    "href": "IST-008-hypothesis-testing-z-test/index.html#learning-objectives",
+    "title": "8  Hypothesis testing and the z test",
+    "section": "",
+    "text": "State the null and alternative hypotheses for a research question about one population mean, in symbols and in words, and decide whether the test is two-tailed, upper-tailed or lower-tailed.\nExplain the logic of a hypothesis test: the sampling distribution if the null hypothesis is true, the significance level, the critical values and the regions of rejection and retention.\nCarry out a one-sample \\(z\\) test: compute the standard error and the observed \\(z\\), find the critical value and the \\(p\\) value, and decide to reject or retain the null hypothesis in three equivalent ways.\nCompute a confidence interval for the population mean and use it to reach the same decision as the two-tailed test.\nDistinguish Type I and Type II errors, define power, and tell statistical significance from practical importance.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Hypothesis testing and the z test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-008-hypothesis-testing-z-test/index.html#summary",
+    "href": "IST-008-hypothesis-testing-z-test/index.html#summary",
+    "title": "8  Hypothesis testing and the z test",
+    "section": "8.2 Summary",
+    "text": "8.2 Summary\n\nA hypothesis test decides between two statements about a population. The null hypothesis \\(H_0\\) contains the equal sign; the alternative \\(H_1\\) is its logical opposite and decides whether the test is two-tailed, upper-tailed or lower-tailed.\nThe test assumes \\(H_0\\) and uses the sampling distribution of the mean to ask how unusual the sample mean would be by chance alone.\nThe significance level \\(\\alpha\\), chosen in advance (.10, .05 or .01), and the direction of the test fix the critical values that separate the regions of rejection and retention.\nFor one mean with \\(\\sigma\\) known, the test statistic is \\(z = (\\bar{X} - \\mu_0) / (\\sigma / \\sqrt{n})\\); the \\(p\\) value is the probability, if \\(H_0\\) is true, of a result at least as extreme.\nReject \\(H_0\\) when the sample mean is in the region of rejection, when the observed \\(z\\) exceeds the critical value, or, equivalently, when \\(p &lt; \\alpha\\); otherwise retain it, which does not prove it.\nA \\((1 - \\alpha)\\) confidence interval contains exactly the hypothesized means that the two-tailed test retains.\nRejecting a true \\(H_0\\) is a Type I error (probability \\(\\alpha\\)); retaining a false one is a Type II error (probability \\(\\beta\\)); power is \\(1 - \\beta\\). Statistical significance is not practical importance.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Hypothesis testing and the z test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-008-hypothesis-testing-z-test/index.html#watch",
+    "href": "IST-008-hypothesis-testing-z-test/index.html#watch",
+    "title": "8  Hypothesis testing and the z test",
+    "section": "8.3 Watch",
+    "text": "8.3 Watch\n\nHypothesis Testing is Marriage Proposal\nSignificance Level is Pardon Error Size for Vaccine\nOne vs Two-tailed Test is Catching by the Tail\nP-value is Son-in-law Contest\nErrors of Hypothesis Test is the Princess and the Frog Story\nHow to Conceive Statistical Hypothesis Testing and Z Test (lecture video)\nHow to Conceive Statistical Hypothesis Testing and Z Test (lecture video, second recording)\nStatistical Hypothesis Testing and Z Test Examples (lecture video)\nThoughts and Questions: Statistical Hypothesis Testing (video)\nExercise: Statistical Hypothesis Testing (exercise video)",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Hypothesis testing and the z test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-009-one-sample-t-test/index.html",
+    "href": "IST-009-one-sample-t-test/index.html",
+    "title": "9  One-sample t test, effect sizes and interval estimates",
+    "section": "",
+    "text": "9.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>One-sample t test, effect sizes and interval estimates</span>"
+    ]
+  },
+  {
+    "objectID": "IST-009-one-sample-t-test/index.html#learning-objectives",
+    "href": "IST-009-one-sample-t-test/index.html#learning-objectives",
+    "title": "9  One-sample t test, effect sizes and interval estimates",
+    "section": "",
+    "text": "Explain why the \\(t\\) distribution replaces the normal curve when the population standard deviation is estimated from the sample, and how the degrees of freedom, \\(n - 1\\), shape it.\nCarry out a one-sample \\(t\\) test: compute the estimated standard error and the observed \\(t\\), find the critical value and the \\(p\\) value, and decide to reject or retain the null hypothesis.\nCompute Cohen’s \\(d\\) for one sample and explain how an effect size differs from a test statistic and a \\(p\\) value.\nCompute a confidence interval for a population mean with the \\(t\\) distribution, interpret it correctly and use it to reach the same decision as the two-tailed test.\nState the assumptions of the one-sample \\(t\\) test and write up its result, with the effect size and the interval, in report form.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>One-sample t test, effect sizes and interval estimates</span>"
+    ]
+  },
+  {
+    "objectID": "IST-009-one-sample-t-test/index.html#summary",
+    "href": "IST-009-one-sample-t-test/index.html#summary",
+    "title": "9  One-sample t test, effect sizes and interval estimates",
+    "section": "9.2 Summary",
+    "text": "9.2 Summary\n\nWhen \\(\\sigma\\) is unknown, the estimated standard error \\(s/\\sqrt{n}\\) replaces \\(\\sigma/\\sqrt{n}\\), and the test statistic \\(t = (\\bar{X} - \\mu_0)/s_{\\bar{X}}\\) is judged against the \\(t\\) distribution.\nThe \\(t\\) distribution is bell-shaped and centered at zero with heavier tails than the normal curve; its shape depends on the degrees of freedom, \\(n - 1\\) for one sample, and it approaches the normal curve as the \\(df\\) grow.\nThe steps and decision rules are those of the \\(z\\) test; only the critical values and \\(p\\) values come from the \\(t\\) distribution.\nThe test assumes a quantitative variable, independent randomly sampled observations and a normal population, and is fairly robust to non-normality in moderate or large samples.\nAn effect size says how large an effect is; Cohen’s \\(d = (\\bar{X} - \\mu_0)/s\\) expresses it in standard deviation units, and \\(t = d \\times \\sqrt{n}\\) shows why significance depends on sample size while \\(d\\) does not.\nThe confidence interval \\(\\bar{X} \\pm t_{\\text{crit}} \\times s_{\\bar{X}}\\) gives the plausible values of \\(\\mu\\) and agrees with the two-tailed test at the matching level; report it with the effect size.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>One-sample t test, effect sizes and interval estimates</span>"
+    ]
+  },
+  {
+    "objectID": "IST-009-one-sample-t-test/index.html#watch",
+    "href": "IST-009-one-sample-t-test/index.html#watch",
+    "title": "9  One-sample t test, effect sizes and interval estimates",
+    "section": "9.3 Watch",
+    "text": "9.3 Watch\n\nStudent’s t-Test is Guinness Test\nDegrees of Freedom is Final Wage Statement with Advance\nEffect Size is Unit Price\nInterval Estimation is Hide and Seek\nHow to Conceive One Sample T Test (lecture video)\nHow to Conceive One Sample T Test (lecture video, second recording)\nOne Sample T Test Examples 1 and 2 (lecture video)\nHow to Conceive Effect Sizes and Interval Estimates (lecture video)\nExercise: One Sample T Test (exercise video)",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>One-sample t test, effect sizes and interval estimates</span>"
+    ]
+  },
+  {
+    "objectID": "IST-010-independent-samples-t-test/index.html",
+    "href": "IST-010-independent-samples-t-test/index.html",
+    "title": "10  Independent-samples t test",
+    "section": "",
+    "text": "10.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Independent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-010-independent-samples-t-test/index.html#learning-objectives",
+    "href": "IST-010-independent-samples-t-test/index.html#learning-objectives",
+    "title": "10  Independent-samples t test",
+    "section": "",
+    "text": "Choose between a one-sample test, an independent-samples test and a dependent-samples test from the design of a study, and state the hypotheses of the independent-samples \\(t\\) test in symbols and words.\nDescribe the sampling distribution of the difference between two independent sample means and explain what the standard error of the difference measures.\nCompute the pooled variance, the standard error of the difference, \\(t\\) and its degrees of freedom, and make a decision about the null hypothesis by critical value and by \\(p\\) value.\nCheck the assumption of equal variances, and use the separate-variance (Welch) test when it fails.\nConstruct a confidence interval for \\(\\mu_1 - \\mu_2\\), compute an effect size, and report the result in a short results paragraph.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Independent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-010-independent-samples-t-test/index.html#summary",
+    "href": "IST-010-independent-samples-t-test/index.html#summary",
+    "title": "10  Independent-samples t test",
+    "section": "10.2 Summary",
+    "text": "10.2 Summary\n\nThe independent-samples \\(t\\) test compares the means of two unrelated groups; with paired scores use the dependent-samples test, with one group the one-sample test.\nThe difference between two sample means has a sampling distribution centered at \\(\\mu_1 - \\mu_2\\); its standard deviation, the standard error of the difference, combines the fluctuation of both means.\nWith equal population variances, the two sample variances are pooled, \\(t = (\\bar{X}_1 - \\bar{X}_2) / \\sqrt{s_p^2(1/n_1 + 1/n_2)}\\) and \\(df = n_1 + n_2 - 2\\).\nWith unequal variances, especially with unequal group sizes, Welch’s test uses the variances separately and adjusts the degrees of freedom; Levene’s test checks the equal-variance assumption.\nThe confidence interval \\((\\bar{X}_1 - \\bar{X}_2) \\pm t_{\\text{crit}} \\, s_{\\bar{X}_1 - \\bar{X}_2}\\) and Cohen’s \\(d\\) tell how large the difference is, which the \\(p\\) value alone does not.\nRandom assignment lets a significant difference be read as an effect of the condition; with intact groups, other variables may explain it.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Independent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-010-independent-samples-t-test/index.html#watch",
+    "href": "IST-010-independent-samples-t-test/index.html#watch",
+    "title": "10  Independent-samples t test",
+    "section": "10.3 Watch",
+    "text": "10.3 Watch\n\nIndependent-Samples t-Test is a Blind Taste Test with Two Panels\nHow to Conceive Independent Sample T Test (lecture video)\nHow to Conceive Independent Sample T Test (reference video)\nIndependent Sample T Test Examples (lecture video)\nExercises: Independent Samples T Test (exercise video)",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Independent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-011-dependent-samples-t-test/index.html",
+    "href": "IST-011-dependent-samples-t-test/index.html",
+    "title": "11  Dependent-samples t test",
+    "section": "",
+    "text": "11.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Dependent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-011-dependent-samples-t-test/index.html#learning-objectives",
+    "href": "IST-011-dependent-samples-t-test/index.html#learning-objectives",
+    "title": "11  Dependent-samples t test",
+    "section": "",
+    "text": "Distinguish an independent-groups design from a dependent-groups design, and identify the two ways dependent samples arise: repeated measures and matched pairs.\nCompute difference scores, their mean and standard deviation, and explain why the hypothesis \\(\\mu_1 = \\mu_2\\) becomes \\(\\mu_D = 0\\).\nCarry out the dependent-samples \\(t\\) test, with its standard error and degrees of freedom, and construct a confidence interval for the population mean difference.\nExplain why pairing usually makes the test more powerful than an independent-samples analysis of the same scores, and name the threats to validity that before-and-after designs face.\nCheck the test’s assumptions and report the result, with an effect size, in a short results paragraph.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Dependent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-011-dependent-samples-t-test/index.html#summary",
+    "href": "IST-011-dependent-samples-t-test/index.html#summary",
+    "title": "11  Dependent-samples t test",
+    "section": "11.2 Summary",
+    "text": "11.2 Summary\n\nTwo means are compared with an independent-samples design (unrelated groups) or a dependent-samples design (pairs: the same people measured twice, or matched people).\nThe dependent-samples \\(t\\) test turns each pair into a difference score; testing \\(\\mu_1 = \\mu_2\\) becomes testing \\(\\mu_D = 0\\).\nThe test is a one-sample \\(t\\) test applied to the difference scores: \\(t = \\bar{D} / (s_D / \\sqrt{n})\\), with \\(df = n - 1\\) for \\(n\\) pairs; the interval \\(\\bar{D} \\pm t_{\\text{crit}} s_{\\bar{D}}\\) estimates the mean change.\nPairing removes differences between people from the error term, so a dependent design usually has a smaller standard error and more power than an independent one with the same scores.\nThe test assumes independent pairs and normally distributed differences; it does not assume equal variances.\nA significant change is not proof of a treatment effect: history, maturation, testing, instrumentation and mortality can also change scores between two measurements.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Dependent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-011-dependent-samples-t-test/index.html#watch",
+    "href": "IST-011-dependent-samples-t-test/index.html#watch",
+    "title": "11  Dependent-samples t test",
+    "section": "11.3 Watch",
+    "text": "11.3 Watch\n\nPaired Sample t-Test is Before and After Comparison\nHow to Conceive Dependent Sample T Test (lecture video)\nHow to Conceive Dependent Sample T Test (lecture video, shorter version)\nDependent Sample T Test Examples (lecture video)\nExercises: Dependent Sample T Test (exercise video)",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Dependent-samples t test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-012-power-effect-size-sample-size/index.html",
+    "href": "IST-012-power-effect-size-sample-size/index.html",
+    "title": "12  Statistical power, effect size and sample size",
+    "section": "",
+    "text": "12.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Statistical power, effect size and sample size</span>"
+    ]
+  },
+  {
+    "objectID": "IST-012-power-effect-size-sample-size/index.html#learning-objectives",
+    "href": "IST-012-power-effect-size-sample-size/index.html#learning-objectives",
+    "title": "12  Statistical power, effect size and sample size",
+    "section": "",
+    "text": "Define statistical power as \\(1 - \\beta\\) and explain, with the two kinds of error, why a study can miss an effect that is really there.\nDescribe how the effect size, the sample size, the variability of the scores and the significance level each change the power of a test.\nDistinguish unstandardized, standardized and normalized effect sizes, convert one two-group result into \\(d\\), \\(r\\) and \\(\\eta^2\\), and state what the conventional benchmarks can and cannot tell you.\nPlan the sample size of a one-sample, paired or two-group \\(t\\) test from an expected effect size, \\(\\alpha\\) and a target power, by the normal approximation and by exact computation.\nExplain why “observed” (post hoc) power adds nothing to a reported \\(p\\) value, and report a power analysis and an effect size with its confidence interval.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Statistical power, effect size and sample size</span>"
+    ]
+  },
+  {
+    "objectID": "IST-012-power-effect-size-sample-size/index.html#summary",
+    "href": "IST-012-power-effect-size-sample-size/index.html#summary",
+    "title": "12  Statistical power, effect size and sample size",
+    "section": "12.2 Summary",
+    "text": "12.2 Summary\n\nAn effect size states how large a result is; a test statistic and its \\(p\\) value state whether it is distinguishable from chance, and they grow with the sample size while the effect size does not.\nEffect sizes are unstandardized (original units), standardized (such as Cohen’s \\(d\\), a difference in standard deviations) or normalized (such as \\(r\\), \\(r^2\\) and \\(\\eta^2\\), proportions of a total); for two groups they convert into one another.\nEffect sizes are estimates and need confidence intervals; the conventional benchmarks are rough guides, not measures of importance.\nPower, \\(1 - \\beta\\), is the chance of a correct rejection when the null hypothesis is wrong. It rises with the true effect size, the sample size and \\(\\alpha\\), and falls with the variability of the scores.\nAn a priori power analysis finds the sample size from the design, \\(\\alpha\\), the target power and the smallest effect worth detecting; \\(n\\) grows with \\(1/d^2\\).\nObserved (post hoc) power is a restatement of the \\(p\\) value and explains nothing; report effect sizes with intervals instead.",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Statistical power, effect size and sample size</span>"
+    ]
+  },
+  {
+    "objectID": "IST-012-power-effect-size-sample-size/index.html#watch",
+    "href": "IST-012-power-effect-size-sample-size/index.html#watch",
+    "title": "12  Statistical power, effect size and sample size",
+    "section": "12.3 Watch",
+    "text": "12.3 Watch\n\nStatistical Power is a Police Robot’s Judgment\nEffect Size is Department of Transportation\nHow to Conceive Effect Sizes and Interval Estimates (lecture video)\nConceive Effect Sizes and Interval Estimates: An Overview (video)\nHow to Conceive Effect Sizes and Interval Estimates (Korean lecture video)",
+    "crumbs": [
+      "Part II — From samples to inference",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Statistical power, effect size and sample size</span>"
+    ]
+  },
+  {
+    "objectID": "IST-013-one-way-anova/index.html",
+    "href": "IST-013-one-way-anova/index.html",
+    "title": "13  One-way analysis of variance and multiple comparisons",
+    "section": "",
+    "text": "13.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>One-way analysis of variance and multiple comparisons</span>"
+    ]
+  },
+  {
+    "objectID": "IST-013-one-way-anova/index.html#learning-objectives",
+    "href": "IST-013-one-way-anova/index.html#learning-objectives",
+    "title": "13  One-way analysis of variance and multiple comparisons",
+    "section": "",
+    "text": "Explain why several groups are compared with one analysis of variance rather than many \\(t\\) tests, and compute the familywise error rate of a set of tests.\nPartition the total sum of squares into between-groups and within-groups parts, and compute the mean squares, the \\(F\\) ratio and its degrees of freedom.\nComplete and read an ANOVA table, decide about the null hypothesis by critical \\(F\\) and by \\(p\\) value, and show that with two groups \\(F = t^2\\).\nCompute \\(\\eta^2\\) and check the assumptions of the one-way ANOVA.\nFollow up a significant \\(F\\) with a planned contrast or with post hoc comparisons (Tukey’s HSD, Bonferroni), and write up the analysis to reporting standards.",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>One-way analysis of variance and multiple comparisons</span>"
+    ]
+  },
+  {
+    "objectID": "IST-013-one-way-anova/index.html#summary",
+    "href": "IST-013-one-way-anova/index.html#summary",
+    "title": "13  One-way analysis of variance and multiple comparisons",
+    "section": "13.2 Summary",
+    "text": "13.2 Summary\n\nComparing many pairs of means with \\(t\\) tests inflates the familywise error rate; one-way ANOVA tests \\(H_0\\!: \\mu_1 = \\cdots = \\mu_k\\) with a single \\(F\\) test.\nThe total sum of squares splits into between-groups and within-groups parts; dividing each by its degrees of freedom (\\(k - 1\\) and \\(N - k\\)) gives mean squares, and \\(F = MS_{\\text{between}}/MS_{\\text{within}}\\).\nUnder \\(H_0\\), \\(F\\) follows an \\(F\\) distribution and is near one; the test is upper-tailed. With two groups, \\(F = t^2\\).\n\\(\\eta^2 = SS_{\\text{between}}/SS_{\\text{total}}\\) measures the effect; \\(\\omega^2\\) corrects its small-sample bias.\nThe test assumes independence, normality and equal variances; Welch’s ANOVA relaxes the last.\nA significant \\(F\\) is followed by planned contrasts (for questions set in advance) or post hoc tests such as Tukey’s HSD and Bonferroni, which control the familywise error rate.",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>One-way analysis of variance and multiple comparisons</span>"
+    ]
+  },
+  {
+    "objectID": "IST-013-one-way-anova/index.html#watch",
+    "href": "IST-013-one-way-anova/index.html#watch",
+    "title": "13  One-way analysis of variance and multiple comparisons",
+    "section": "13.3 Watch",
+    "text": "13.3 Watch\n\nANOVA is Tasting Three Branches of One Franchise\nTest Statistic is Department of Education",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>One-way analysis of variance and multiple comparisons</span>"
+    ]
+  },
+  {
+    "objectID": "IST-014-factorial-anova/index.html",
+    "href": "IST-014-factorial-anova/index.html",
+    "title": "14  Factorial analysis of variance and interaction",
+    "section": "",
+    "text": "14.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factorial analysis of variance and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "IST-014-factorial-anova/index.html#learning-objectives",
+    "href": "IST-014-factorial-anova/index.html#learning-objectives",
+    "title": "14  Factorial analysis of variance and interaction",
+    "section": "",
+    "text": "Describe a two-way factorial design and compute its cell means and marginal means.\nDefine main effects and an interaction, read them from an interaction plot, and explain how interaction, moderation and mediation differ.\nPartition the variation in a balanced two-way design into two main effects, an interaction and error, and complete the two-way ANOVA table with its \\(F\\) tests and partial \\(\\eta^2\\).\nFollow up a significant interaction with simple effects, and interpret main effects correctly when an interaction is present.\nConnect the ANOVA interaction to a regression with a product term, explain why centering changes the lower-order coefficients but not the interaction, and write up a factorial result with a graph.",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factorial analysis of variance and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "IST-014-factorial-anova/index.html#summary",
+    "href": "IST-014-factorial-anova/index.html#summary",
+    "title": "14  Factorial analysis of variance and interaction",
+    "section": "14.2 Summary",
+    "text": "14.2 Summary\n\nA two-way factorial design crosses two factors so that every level of one meets every level of the other; it is described by cell means, marginal means and the grand mean.\nIt tests two main effects (each factor averaged over the other) and an interaction (whether one factor’s effect depends on the other), all against \\(MS_{\\text{within}}\\).\nIn a balanced design, \\(SS_{\\text{total}} = SS_A + SS_B + SS_{A \\times B} + SS_{\\text{within}}\\), with \\(df\\) of \\(a - 1\\), \\(b - 1\\), \\((a-1)(b-1)\\) and \\(N - ab\\); partial \\(\\eta^2\\) measures each effect.\nParallel lines in an interaction plot mean no interaction; when the interaction is significant, interpret it first and explain it with simple effects.\nModeration is interaction read in one direction with a theory behind it; mediation is a different question, the path through which an effect works.\nIn regression an interaction is a product term; centering changes the meaning of the lower-order coefficients but not the interaction.",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factorial analysis of variance and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "IST-014-factorial-anova/index.html#watch",
+    "href": "IST-014-factorial-anova/index.html#watch",
+    "title": "14  Factorial analysis of variance and interaction",
+    "section": "14.3 Watch",
+    "text": "14.3 Watch\n\nInteraction Effect is Answering the “When?” Question\nModeration Effect Analysis is Precaution in Taking Medicine\nHow to Conceive Moderation, Interaction and Mediation Modeling (lecture video)\nHow to Write up Moderation Modeling (lecture video)\nHow to Write up Moderation Modeling (Korean video)\nConceive Interaction, Moderation, and Mediation Effects (video)\nConceive Interaction, Moderation, and Mediation Effects (Korean video)",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factorial analysis of variance and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "IST-020-repeated-measures-anova/index.html",
+    "href": "IST-020-repeated-measures-anova/index.html",
+    "title": "15  Repeated-measures analysis of variance",
+    "section": "",
+    "text": "15.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Repeated-measures analysis of variance</span>"
+    ]
+  },
+  {
+    "objectID": "IST-020-repeated-measures-anova/index.html#learning-objectives",
+    "href": "IST-020-repeated-measures-anova/index.html#learning-objectives",
+    "title": "15  Repeated-measures analysis of variance",
+    "section": "",
+    "text": "Describe a repeated-measures (within-subjects) design, its advantages over a between-subjects design, and the threats that come with measuring the same people more than once.\nPartition the total variability of repeated measurements into occasions, subjects and error, compute the repeated-measures \\(F\\), and show that with two occasions it equals the square of the dependent-samples \\(t\\).\nExplain the sphericity assumption, assess it, and apply the Greenhouse-Geisser, Huynh-Feldt and lower-bound corrections to the degrees of freedom.\nReport partial eta squared as the effect size and follow up a significant \\(F\\) with Bonferroni-corrected paired comparisons.\nWrite up a repeated-measures analysis following the reporting standards for these designs, and name the alternatives when its assumptions fail.",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Repeated-measures analysis of variance</span>"
+    ]
+  },
+  {
+    "objectID": "IST-020-repeated-measures-anova/index.html#summary",
+    "href": "IST-020-repeated-measures-anova/index.html#summary",
+    "title": "15  Repeated-measures analysis of variance",
+    "section": "15.2 Summary",
+    "text": "15.2 Summary\n\nA repeated-measures (within-subjects) design measures the same people on every occasion or under every condition. It controls stable individual differences and is efficient, but invites practice, fatigue and carryover effects; counterbalance when the order can vary.\nRepeated-measures ANOVA splits the total sum of squares into occasions, subjects and error (the subject-by-occasion interaction). \\(F = MS_{\\text{occasions}}/MS_{\\text{error}}\\) on \\(k - 1\\) and \\((n - 1)(k - 1)\\) degrees of freedom.\nRemoving the subjects’ variability from the error makes the test far more powerful than an independent-groups analysis when the occasions correlate strongly. With two occasions, \\(F = t^2\\) of the dependent-samples \\(t\\) test.\nSphericity requires equal variances of all pairwise difference scores. When it fails, multiply both degrees of freedom by the Greenhouse-Geisser or Huynh-Feldt epsilon (lower bound \\(1/(k - 1)\\)); do not rely on Mauchly’s test alone.\nReport partial eta squared and follow a significant \\(F\\) with Bonferroni-corrected paired comparisons, each with \\(d_z\\).\nReport the design, sample size, assumption checks and chosen correction, missing data, comparison method, effect sizes and threats to validity. Consider MANOVA, mixed-effects models or the Friedman test when the assumptions fail.",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Repeated-measures analysis of variance</span>"
+    ]
+  },
+  {
+    "objectID": "IST-020-repeated-measures-anova/index.html#watch",
+    "href": "IST-020-repeated-measures-anova/index.html#watch",
+    "title": "15  Repeated-measures analysis of variance",
+    "section": "15.3 Watch",
+    "text": "15.3 Watch\n\nPaired Sample t-Test is Before and After Comparison\nANOVA is Tasting Three Branches of One Franchise",
+    "crumbs": [
+      "Part III — Comparing several groups",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Repeated-measures analysis of variance</span>"
+    ]
+  },
+  {
+    "objectID": "IST-015-chi-square-goodness-of-fit/index.html",
+    "href": "IST-015-chi-square-goodness-of-fit/index.html",
+    "title": "16  Chi-square goodness-of-fit test",
+    "section": "",
+    "text": "16.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Chi-square goodness-of-fit test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-015-chi-square-goodness-of-fit/index.html#learning-objectives",
+    "href": "IST-015-chi-square-goodness-of-fit/index.html#learning-objectives",
+    "title": "16  Chi-square goodness-of-fit test",
+    "section": "",
+    "text": "Recognize a research question about the proportions of one categorical variable, and tell it apart from a question about the association of two categorical variables.\nDerive the expected frequency of each category from hypothesized proportions, equal or unequal, and the sample size.\nCompute the chi-square statistic from observed and expected frequencies, and explain why a large value means a poor fit.\nDescribe the chi-square distribution and its degrees of freedom, and carry out the four steps of a goodness-of-fit test, including which categories contribute most to a significant result.\nCheck the test’s assumptions and report the result in a short results paragraph.",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Chi-square goodness-of-fit test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-015-chi-square-goodness-of-fit/index.html#summary",
+    "href": "IST-015-chi-square-goodness-of-fit/index.html#summary",
+    "title": "16  Chi-square goodness-of-fit test",
+    "section": "16.2 Summary",
+    "text": "16.2 Summary\n\nThe chi-square goodness-of-fit test asks whether the proportions of one categorical variable in a population equal hypothesized proportions, equal or unequal.\nExpected frequencies are the sample size times the hypothesized proportions; observed frequencies are the counts in the sample.\nThe statistic \\(\\chi^2 = \\sum (O - E)^2 / E\\) is zero for a perfect fit and grows as the fit worsens.\nUnder the null hypothesis \\(\\chi^2\\) follows a chi-square distribution with \\(J - 1\\) degrees of freedom: never negative, skewed to the right, and tested in the upper tail only.\nAfter a significant result, the categories’ contributions and standardized residuals show where the misfit lies.\nThe test assumes independent observations, each in exactly one category, and expected frequencies of at least five; it assumes nothing about the shape of a score distribution. With the same proportions, a larger sample gives a larger \\(\\chi^2\\).",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Chi-square goodness-of-fit test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-015-chi-square-goodness-of-fit/index.html#watch",
+    "href": "IST-015-chi-square-goodness-of-fit/index.html#watch",
+    "title": "16  Chi-square goodness-of-fit test",
+    "section": "16.3 Watch",
+    "text": "16.3 Watch\n\nChi-Square Test is Checking a Bag of Candy Against Its Label\nHow to Conceive Chi-Square Goodness of Fit Test (lecture video)\nHow to Conceive Chi-Square Goodness of Fit Test (reference video)\nExercise: Chi-Square Goodness of Fit Test (exercise video)",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Chi-square goodness-of-fit test</span>"
+    ]
+  },
+  {
+    "objectID": "IST-016-chi-square-independence/index.html",
+    "href": "IST-016-chi-square-independence/index.html",
+    "title": "17  Chi-square test of independence",
+    "section": "",
+    "text": "17.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Chi-square test of independence</span>"
+    ]
+  },
+  {
+    "objectID": "IST-016-chi-square-independence/index.html#learning-objectives",
+    "href": "IST-016-chi-square-independence/index.html#learning-objectives",
+    "title": "17  Chi-square test of independence",
+    "section": "",
+    "text": "Read a contingency table of two categorical variables and compute joint, marginal and conditional probabilities from it.\nCompute the frequencies expected in each cell if the two variables were independent, and explain what independence means for the table.\nCompute the chi-square statistic and its degrees of freedom, and decide whether to reject the hypothesis of independence by comparing the statistic with the chi-square distribution.\nDescribe the strength and the pattern of an association with Cramér’s V and the cell residuals, and check the assumptions of the test, including the expected-count rule.\nWrite up a chi-square test of independence as a research question, hypotheses and a short results paragraph.",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Chi-square test of independence</span>"
+    ]
+  },
+  {
+    "objectID": "IST-016-chi-square-independence/index.html#summary",
+    "href": "IST-016-chi-square-independence/index.html#summary",
+    "title": "17  Chi-square test of independence",
+    "section": "17.2 Summary",
+    "text": "17.2 Summary\n\nA contingency table crosses the categories of two variables; its cells hold joint frequencies and its margins hold marginal frequencies. Dividing by \\(n\\) gives joint, marginal and conditional probabilities.\nTwo categorical variables are independent when every conditional distribution equals the marginal one. Under independence, the expected frequency of a cell is its row total times its column total divided by \\(n\\).\nThe chi-square statistic, \\(\\sum (O - E)^2 / E\\), measures how far the observed table departs from independence. It is compared with a chi-square distribution with \\((r - 1)(c - 1)\\) degrees of freedom, and the test is always upper-tailed.\nA significant result says the variables are associated somewhere; Cramér’s V gives the strength and the standardized residuals give the pattern.\nThe test needs one random sample, independent counts, and expected frequencies of at least five.\nThe goodness-of-fit test uses the same statistic for one categorical variable.",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Chi-square test of independence</span>"
+    ]
+  },
+  {
+    "objectID": "IST-016-chi-square-independence/index.html#watch",
+    "href": "IST-016-chi-square-independence/index.html#watch",
+    "title": "17  Chi-square test of independence",
+    "section": "17.3 Watch",
+    "text": "17.3 Watch\n\nChi-Square Test is Checking a Bag of Candy Against Its Label\nHow to Conceive Chi-Square Test of Independence (lecture video)\nExercise: Chi-Square Test of Independence (lecture video)",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Chi-square test of independence</span>"
+    ]
+  },
+  {
+    "objectID": "IST-019-nonparametric-tests/index.html",
+    "href": "IST-019-nonparametric-tests/index.html",
+    "title": "18  Nonparametric tests",
+    "section": "",
+    "text": "18.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Nonparametric tests</span>"
+    ]
+  },
+  {
+    "objectID": "IST-019-nonparametric-tests/index.html#learning-objectives",
+    "href": "IST-019-nonparametric-tests/index.html#learning-objectives",
+    "title": "18  Nonparametric tests",
+    "section": "",
+    "text": "Explain when a rank-based (nonparametric) test is a better choice than a \\(t\\) test, an analysis of variance or a Pearson correlation, and what it gives up.\nRank a set of scores, giving tied scores the mean of the ranks they occupy, and handle zero differences in paired data.\nCarry out the Mann-Whitney \\(U\\) test for two independent groups and the Wilcoxon signed-rank test for paired scores, using the exact distribution for small samples and the normal approximation for larger ones.\nCarry out the Kruskal-Wallis test for three or more independent groups, with follow-up comparisons, and compute Spearman’s rank correlation.\nReport a rank-based test with an effect size and state its hypotheses correctly.",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Nonparametric tests</span>"
+    ]
+  },
+  {
+    "objectID": "IST-019-nonparametric-tests/index.html#summary",
+    "href": "IST-019-nonparametric-tests/index.html#summary",
+    "title": "18  Nonparametric tests",
+    "section": "18.2 Summary",
+    "text": "18.2 Summary\n\nRank-based (nonparametric) tests replace scores by their ranks. They suit ordinal data, strong skew, outliers and small non-normal samples, and they trade a little power for robustness when data are normal.\nTied scores share the mean of their positions; ranks of \\(N\\) scores add up to \\(N(N + 1)/2\\).\nMann-Whitney \\(U\\) compares two independent groups through their rank sums; Wilcoxon signed-rank compares paired scores through the ranks of the absolute differences, after dropping zeros.\nKruskal-Wallis \\(H\\) compares three or more independent groups and is referred to a chi-square distribution with \\(k - 1\\) degrees of freedom; follow a significant result with adjusted pairwise comparisons.\nSpearman’s \\(r_s\\) is the Pearson correlation of ranks and measures monotonic association.\nUse exact distributions for small samples and normal or chi-square approximations for larger ones; report an effect size such as \\(r = |z|/\\sqrt{N}\\), the rank-biserial correlation or \\(\\varepsilon^2\\).",
+    "crumbs": [
+      "Part IV — Categorical and rank-based methods",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Nonparametric tests</span>"
+    ]
+  },
+  {
+    "objectID": "IST-017-simple-linear-regression/index.html",
+    "href": "IST-017-simple-linear-regression/index.html",
+    "title": "19  Simple linear regression",
+    "section": "",
+    "text": "19.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-017-simple-linear-regression/index.html#learning-objectives",
+    "href": "IST-017-simple-linear-regression/index.html#learning-objectives",
+    "title": "19  Simple linear regression",
+    "section": "",
+    "text": "Explain what a regression model adds to a correlation, and identify the independent (predictor) and dependent (outcome) variable in a research question.\nCompute the least-squares slope and intercept of a simple linear regression from summary statistics or raw data, and interpret each in the units of the variables.\nUse the regression equation to make a prediction, and compute and interpret residuals and the standard error of estimate.\nDescribe the strength of a regression model with the coefficient of determination, relate the slope to the correlation and to the standardized (beta) coefficient, and test whether the slope differs from zero.\nCheck the assumptions of simple linear regression and write up a regression analysis as research questions, hypotheses and a results paragraph.",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-017-simple-linear-regression/index.html#summary",
+    "href": "IST-017-simple-linear-regression/index.html#summary",
+    "title": "19  Simple linear regression",
+    "section": "19.2 Summary",
+    "text": "19.2 Summary\n\nCorrelation describes how tightly two variables follow a line; regression describes the line itself and uses it to predict a dependent variable \\(Y\\) from an independent variable \\(X\\).\nThe least-squares line \\(Y' = b_0 + b_1 X\\) minimizes the sum of squared residuals. Its slope is \\(b_1 = r\\,s_Y/s_X\\), the expected change in \\(Y\\) per unit of \\(X\\); its intercept \\(b_0 = \\bar{Y} - b_1\\bar{X}\\) is the prediction at \\(X = 0\\).\nPredictions regress toward the mean; with standardized variables the slope is the beta weight, equal to \\(r\\) in simple regression.\nA residual is \\(Y - Y'\\). The standard error of estimate, the standard deviation of the residuals with \\(n - 2\\) degrees of freedom, is the typical prediction error and gives intervals around predictions.\nThe coefficient of determination \\(r^2\\) is the share of the variance of \\(Y\\) the model explains. The \\(t\\) test of the slope (equivalently, of \\(r\\), or the \\(F\\) test of \\(R^2\\)) asks whether \\(X\\) predicts \\(Y\\) in the population.\nThe model assumes linearity, independence, constant residual variance and normal residuals; it is sensitive to outliers, should not be extrapolated, and does not by itself show cause.",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-017-simple-linear-regression/index.html#watch",
+    "href": "IST-017-simple-linear-regression/index.html#watch",
+    "title": "19  Simple linear regression",
+    "section": "19.3 Watch",
+    "text": "19.3 Watch\n\nRegression Modeling is Salmon Run\nBest Fitting Line is Military Demarcation Line\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nDegree of Linear Relationship is Pressing a Soft Ball\nHow to Conceive Simple Linear Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-018-multiple-regression/index.html",
+    "href": "IST-018-multiple-regression/index.html",
+    "title": "20  Multiple regression",
+    "section": "",
+    "text": "20.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multiple regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-018-multiple-regression/index.html#learning-objectives",
+    "href": "IST-018-multiple-regression/index.html#learning-objectives",
+    "title": "20  Multiple regression",
+    "section": "",
+    "text": "Explain why a research question may need several predictors at once, and interpret a partial regression coefficient as the expected change in the outcome per unit of one predictor with the other predictors held constant.\nDescribe how much of the outcome’s variance a model explains with \\(R^2\\), adjusted \\(R^2\\) and the squared semipartial correlation, and distinguish zero-order, partial and semipartial correlations.\nTest the overall model with the \\(F\\) test, each coefficient with its \\(t\\) test, and a set of added predictors with the \\(F\\) test of the change in \\(R^2\\) between nested models.\nUse a dummy-coded categorical predictor, compare predictors with standardized coefficients, and recognize multicollinearity with the variance inflation factor.\nCheck the assumptions of multiple regression with residual plots and write up a multiple regression as research questions, hypotheses and a results paragraph.",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multiple regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-018-multiple-regression/index.html#summary",
+    "href": "IST-018-multiple-regression/index.html#summary",
+    "title": "20  Multiple regression",
+    "section": "20.2 Summary",
+    "text": "20.2 Summary\n\nMultiple regression uses two or more predictors together to predict a single outcome, \\(Y' = b_0 + b_1 X_1 + \\dots + b_K X_K\\), with coefficients chosen by least squares.\nEach slope is a partial coefficient: the expected change in \\(Y\\) per unit of its predictor with the others held constant. Statistical control is not experimental control; it removes only the confounders that were measured and included.\n\\(R^2\\) is the proportion of the outcome’s variance the predictors explain together; adjusted \\(R^2\\) corrects it for the number of predictors. The squared semipartial correlation is one predictor’s unique share; with correlated predictors part of \\(R^2\\) is shared.\nThe overall \\(F\\) tests \\(R^2\\); each \\(t\\) tests one coefficient given the others; \\(F_{\\text{change}}\\) tests what added predictors explain beyond a nested model.\nDummy variables bring categorical predictors into the model; standardized coefficients compare predictors within a sample; the variance inflation factor detects multicollinearity, which inflates standard errors without harming predictions.\nCheck linearity, independence, constant variance and normality of the residuals with residual plots; measurement error in predictors biases coefficients in observational data.\nReport the purpose, the justification of each predictor, effect sizes with their tests, the assumptions and the limits of causal claims.",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multiple regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-018-multiple-regression/index.html#watch",
+    "href": "IST-018-multiple-regression/index.html#watch",
+    "title": "20  Multiple regression",
+    "section": "20.3 Watch",
+    "text": "20.3 Watch\n\nMultiple Regression is a Home Appraisal\nExplained Variance is Proportion of Pizza Eaten\nMulticollinearity is UN Security Council Resolution\nHow to Conceive Linear Regression Modeling (lecture video)\nHow to Conceive Controlling and Partialing in Modeling (lecture video)\nHow to Write up Linear Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)",
+    "crumbs": [
+      "Part V — Regression",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multiple regression</span>"
+    ]
+  }
+]

@@ -1,0 +1,1034 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Regression Analysis",
+    "section": "",
+    "text": "Regression Analysis\nEDUC 8171\nA graduate textbook on modeling an outcome from one or more predictors and reading what the model says. It starts again from simple regression and moves through statistical control, multiple regression, categorical predictors, assumptions and diagnostics, model building and reporting; then prediction, cross-validation and regularization; moderation, mediation and the limits of causal claims; logistic, ordinal, multinomial and count regression within the generalized linear model, and nonlinear regression; and Bayesian, factor and multilevel models. Written for students who have completed Introduction to Statistics.\nAll books · ChoiFran’s Analogy",
+    "crumbs": [
+      "Regression Analysis"
+    ]
+  },
+  {
+    "objectID": "index.html#contents",
+    "href": "index.html#contents",
+    "title": "Regression Analysis",
+    "section": "Contents",
+    "text": "Contents\n\nPart I — Foundations of regression modeling\n\nModeling and simple linear regression\nStatistical control: partial and part correlation\nMultiple linear regression\nCategorical predictors and dummy coding\n\n\n\nPart II — Building and checking models\n\nRegression assumptions\nDiagnostics: outliers, influence, multicollinearity\nModel building and selection: hierarchical blocks and R² change\nBootstrap and robust regression\nReporting a multiple regression analysis\n\n\n\nPart III — Prediction\n\nPrediction, overfitting and cross-validation\nRegularized regression: ridge and lasso\n\n\n\nPart IV — Interaction, indirect effects and causation\n\nModeration and interaction\nMediation\nCausal inference and the limits of statistical control\n\n\n\nPart V — Generalized linear models\n\nLogistic regression\nOrdinal regression\nMultinomial regression\nThe generalized linear model\nPoisson and count regression\nNonlinear regression\n\n\n\nPart VI — Extensions and bridges\n\nBayesian regression\nFactor models and composite predictors\nMultilevel regression",
+    "crumbs": [
+      "Regression Analysis"
+    ]
+  },
+  {
+    "objectID": "REG-001-modeling-simple-regression/index.html",
+    "href": "REG-001-modeling-simple-regression/index.html",
+    "title": "1  Modeling and simple linear regression",
+    "section": "",
+    "text": "1.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Modeling and simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-001-modeling-simple-regression/index.html#learning-objectives",
+    "href": "REG-001-modeling-simple-regression/index.html#learning-objectives",
+    "title": "1  Modeling and simple linear regression",
+    "section": "",
+    "text": "Explain what a statistical model is, how a regression model separates a systematic part from error, and where regression sits among the purposes of modeling (description, inference, prediction).\nWrite the simple linear regression model in population and sample notation, estimate its intercept and slope by least squares, and interpret both in the units of the variables.\nPartition the variation of the outcome into explained and residual sums of squares, and compute and interpret \\(R^2\\), the residual standard error and the overall \\(F\\) test.\nTest and estimate the slope and intercept with \\(t\\) tests and confidence intervals, and state how these results relate to the correlation.\nDistinguish a confidence interval for the mean response from a prediction interval for a new case, compute both, and explain why each widens away from the mean of the predictor.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Modeling and simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-001-modeling-simple-regression/index.html#summary",
+    "href": "REG-001-modeling-simple-regression/index.html#summary",
+    "title": "1  Modeling and simple linear regression",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\nA statistical model splits data into a systematic part and error; regression serves description, inference and prediction at once, with one variable named as the outcome.\nThe simple linear regression model is \\(Y_i = \\beta_0 + \\beta_1 X_i + \\varepsilon_i\\); least squares estimates \\(b_1 = S_{XY}/S_{XX}\\) and \\(b_0 = \\bar{Y} - b_1\\bar{X}\\), and its residuals sum to zero and are uncorrelated with \\(X\\).\nThe slope compares cases one unit apart on \\(X\\); centering \\(X\\) makes the intercept the prediction at the mean.\n\\(SS_{\\text{total}} = SS_{\\text{reg}} + SS_{\\text{res}}\\); \\(R^2 = SS_{\\text{reg}}/SS_{\\text{total}}\\); the residual standard error \\(s_e\\) estimates \\(\\sigma\\); the \\(F\\) test asks whether the model explains anything.\nEach coefficient has a standard error, a \\(t\\) test on \\(n - 2\\) degrees of freedom and a confidence interval; in simple regression the tests of \\(b_1\\), of \\(r\\) and of \\(F\\) coincide.\nThe confidence interval for a mean response and the prediction interval for a new case answer different questions; both widen away from \\(\\bar{X}\\), and the prediction interval stays wide however large the sample.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Modeling and simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-001-modeling-simple-regression/index.html#watch",
+    "href": "REG-001-modeling-simple-regression/index.html#watch",
+    "title": "1  Modeling and simple linear regression",
+    "section": "1.3 Watch",
+    "text": "1.3 Watch\n\nRegression Modeling is Salmon Run\nLeast Square Method is Strategy for Reducing Tax\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nR Squared is Fitting Room\nHow to Conceive Simple Linear Regression Modeling (lecture video)\nHow to Conceive Modeling (lecture video)",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Modeling and simple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-002-statistical-control/index.html",
+    "href": "REG-002-statistical-control/index.html",
+    "title": "2  Statistical control: partial and part correlation",
+    "section": "",
+    "text": "2.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Statistical control: partial and part correlation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-002-statistical-control/index.html#learning-objectives",
+    "href": "REG-002-statistical-control/index.html#learning-objectives",
+    "title": "2  Statistical control: partial and part correlation",
+    "section": "",
+    "text": "Explain why a zero-order correlation can mislead, distinguishing a spurious relationship produced by a common cause, a relationship transmitted through a mediator, and a relationship masked by a suppressor.\nCompute the partial correlation and the part (semipartial) correlation from three correlations and from residuals, and interpret each.\nRelate the squared part correlation to the unique share of explained variance in a two-predictor model, and use the three-circle diagram while stating its limits.\nTest a partial correlation for significance and distinguish statistical control from control by design.\nRecognize Simpson’s paradox as the extreme case of a relationship that changes when a third variable is controlled, and decide which comparison answers a given research question.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Statistical control: partial and part correlation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-002-statistical-control/index.html#summary",
+    "href": "REG-002-statistical-control/index.html#summary",
+    "title": "2  Statistical control: partial and part correlation",
+    "section": "2.2 Summary",
+    "text": "2.2 Summary\n\nA zero-order correlation can be inflated by a common cause, transmitted by a mediator, or masked by a suppressor; the statistics alone cannot tell a common cause from a mediator.\nThe partial correlation \\(pr_{Y1\\cdot 2}\\) correlates the residuals of \\(Y\\) and \\(X_1\\) after both are regressed on \\(X_2\\); the part correlation \\(sr_{1(2)}\\) removes \\(X_2\\) from \\(X_1\\) only.\nBoth share the numerator \\(r_{Y1} - r_{Y2}r_{12}\\); \\(sr^2_{1(2)} = R^2_{Y\\cdot 12} - r^2_{Y2}\\) is the predictor’s unique share of explained variance, and \\(|sr| \\le |pr|\\).\nA partial correlation is tested with \\(t\\) on \\(n - 2 - k\\) degrees of freedom, the same test as the predictor’s coefficient in multiple regression.\nThe three-circle diagram maps the areas \\(a\\), \\(b\\), \\(c\\), \\(d\\) to these quantities, but fails under suppression, where the shared area is negative.\nStatistical control removes only what was measured, only as well as it was measured, and only sensibly when the controlled variable’s causal role is known; Simpson’s paradox is the extreme case of a relationship that reverses when a third variable is controlled.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Statistical control: partial and part correlation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-002-statistical-control/index.html#watch",
+    "href": "REG-002-statistical-control/index.html#watch",
+    "title": "2  Statistical control: partial and part correlation",
+    "section": "2.3 Watch",
+    "text": "2.3 Watch\n\nConfounding Variable is the Tutor Who Came with the New Textbook\nSimpson’s Paradox is The Strike Back of Average\nHow to Conceive Controlling and Partialing in Modeling (lecture video)\nHow to Conceive Association Modeling (lecture video)\nThoughts and Questions - Partial Correlation Model (video)",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Statistical control: partial and part correlation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-003-multiple-linear-regression/index.html",
+    "href": "REG-003-multiple-linear-regression/index.html",
+    "title": "3  Multiple linear regression",
+    "section": "",
+    "text": "3.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Multiple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-003-multiple-linear-regression/index.html#learning-objectives",
+    "href": "REG-003-multiple-linear-regression/index.html#learning-objectives",
+    "title": "3  Multiple linear regression",
+    "section": "",
+    "text": "Write the multiple linear regression model, and interpret a partial regression coefficient as the expected difference in the outcome between cases that differ by one unit on one predictor and are equal on the others, using the residual-on-residual view to show what “holding constant” means.\nEvaluate the model as a whole with \\(R^2\\), adjusted \\(R^2\\) and the overall \\(F\\) test, and each predictor with its \\(t\\) test, confidence interval and squared part correlation.\nCompare predictors measured on different scales with standardized coefficients, and state the limits of that comparison.\nRecognize multicollinearity with tolerance and the variance inflation factor, and explain what it does and does not harm.\nWrite research questions and statistical hypotheses for a sequence of nested models, test the change in \\(R^2\\) when predictors are added, and report the results.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Multiple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-003-multiple-linear-regression/index.html#summary",
+    "href": "REG-003-multiple-linear-regression/index.html#summary",
+    "title": "3  Multiple linear regression",
+    "section": "3.2 Summary",
+    "text": "3.2 Summary\n\nThe multiple regression model \\(Y = \\beta_0 + \\beta_1X_1 + \\dots + \\beta_KX_K + \\varepsilon\\) relates one outcome to several predictors, for explanation and prediction, and is linear in its parameters.\nA partial coefficient \\(b_k\\) is the expected difference in \\(Y\\) per unit of \\(X_k\\) with the other predictors held constant; it equals the slope of \\(Y\\)’s residuals on \\(X_k\\)’s residuals, and it depends on which other predictors are in the model.\n\\(R^2\\) is the share of variance explained together; adjusted \\(R^2\\) penalizes the number of predictors; the overall \\(F\\) test asks whether any variance is explained.\nEach coefficient has a \\(t\\) test and confidence interval; its squared part correlation is its unique share of variance, and \\(t^2\\) is the \\(F\\) for that share.\nStandardized coefficients compare predictors within a sample; tolerance and VIF measure multicollinearity, which inflates standard errors but not prediction error.\nNested models answer “above and beyond” questions through the \\(F\\) test of \\(\\Delta R^2\\), with the order of entry set by the research question.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Multiple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-003-multiple-linear-regression/index.html#watch",
+    "href": "REG-003-multiple-linear-regression/index.html#watch",
+    "title": "3  Multiple linear regression",
+    "section": "3.3 Watch",
+    "text": "3.3 Watch\n\nMultiple Regression is a Home Appraisal\nBeta Weight is Standardized Weight\nAdjusted R Squared is Amazon Add-on Item\nMulticollinearity is UN Security Council Resolution\nHow to Conceive Multiple Linear Regression Modeling (lecture video)\nHow to Conceive Regression Modeling (lecture video)\nWrite up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)\nThoughts and Questions - Multiple Regression Model (video)",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Multiple linear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-004-categorical-predictors/index.html",
+    "href": "REG-004-categorical-predictors/index.html",
+    "title": "4  Categorical predictors and dummy coding",
+    "section": "",
+    "text": "4.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Categorical predictors and dummy coding</span>"
+    ]
+  },
+  {
+    "objectID": "REG-004-categorical-predictors/index.html#learning-objectives",
+    "href": "REG-004-categorical-predictors/index.html#learning-objectives",
+    "title": "4  Categorical predictors and dummy coding",
+    "section": "",
+    "text": "Code a categorical predictor with \\(g\\) categories as \\(g - 1\\) dummy variables around a chosen reference group, and interpret the intercept and each coefficient as a group mean and a difference between group means.\nShow that a regression on the dummies of one categorical predictor reproduces the one-way analysis of variance, and test a set of dummies jointly with the \\(F\\) test of the change in \\(R^2\\).\nCompare dummy, effect and contrast coding, and state what the intercept and each coefficient estimate under each scheme.\nCombine categorical and quantitative predictors in one model (analysis of covariance as regression), interpret adjusted group differences and adjusted means, and justify the choice of reference group.\nWrite research questions, hypotheses and a results paragraph for a model with categorical predictors.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Categorical predictors and dummy coding</span>"
+    ]
+  },
+  {
+    "objectID": "REG-004-categorical-predictors/index.html#summary",
+    "href": "REG-004-categorical-predictors/index.html#summary",
+    "title": "4  Categorical predictors and dummy coding",
+    "section": "4.2 Summary",
+    "text": "4.2 Summary\n\nA categorical predictor with \\(g\\) categories enters a regression as \\(g - 1\\) dummy variables; the omitted category is the reference group, and coding every category would make the predictors perfectly collinear.\nUnder dummy coding the intercept is the reference group’s mean and each coefficient is a group’s difference from it; with two groups the test is the independent-samples \\(t\\) test.\nA regression on the dummies of one categorical predictor is the one-way analysis of variance: \\(R^2 = \\eta^2\\) and the overall \\(F\\) is the analysis-of-variance \\(F\\).\nEffect coding makes the intercept the unweighted grand mean and the coefficients group effects; contrast coding makes the coefficients answer planned comparisons. Fit and fitted means are the same under every coding.\nWith a covariate the model is the analysis of covariance: the dummy coefficients are adjusted group differences, read as vertical distances between parallel lines, and the adjusted means are predictions at a common covariate value.\nA categorical predictor is tested as a whole with the \\(F\\) test of the change in \\(R^2\\) for its full set of dummies; choose a meaningful, well-populated reference group.",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Categorical predictors and dummy coding</span>"
+    ]
+  },
+  {
+    "objectID": "REG-004-categorical-predictors/index.html#watch",
+    "href": "REG-004-categorical-predictors/index.html#watch",
+    "title": "4  Categorical predictors and dummy coding",
+    "section": "4.3 Watch",
+    "text": "4.3 Watch\n\nDummy Variable is Digital Variable",
+    "crumbs": [
+      "Part I — Foundations of regression modeling",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Categorical predictors and dummy coding</span>"
+    ]
+  },
+  {
+    "objectID": "REG-005-regression-assumptions/index.html",
+    "href": "REG-005-regression-assumptions/index.html",
+    "title": "5  Regression assumptions",
+    "section": "",
+    "text": "5.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Regression assumptions</span>"
+    ]
+  },
+  {
+    "objectID": "REG-005-regression-assumptions/index.html#learning-objectives",
+    "href": "REG-005-regression-assumptions/index.html#learning-objectives",
+    "title": "5  Regression assumptions",
+    "section": "",
+    "text": "State the assumptions of the linear regression model (linearity, independence of errors, constant error variance, normality of errors and error-free measurement of predictors), and explain which conclusions each one protects.\nDistinguish what the model assumes from what it does not: normality of the errors, not of the variables; independence of the errors, not of the predictors.\nCheck each assumption with residual plots and simple statistics, and judge how serious a departure is for the conclusions at hand.\nChoose a remedy for a violation (a transformation, robust or cluster-robust standard errors, a better measure, a different model) and explain what it does and does not fix.\nReport assumption checks and their consequences honestly in a results section, including the limitations they imply.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Regression assumptions</span>"
+    ]
+  },
+  {
+    "objectID": "REG-005-regression-assumptions/index.html#summary",
+    "href": "REG-005-regression-assumptions/index.html#summary",
+    "title": "5  Regression assumptions",
+    "section": "5.2 Summary",
+    "text": "5.2 Summary\n\nThe linear model assumes a correct (linear-in-parameters) form, independent errors, constant error variance, normally distributed errors and predictors measured without error.\nNonlinearity, omitted predictors and unreliable predictors bias the coefficients; dependence and unequal variance leave them unbiased but make the standard errors, tests and intervals wrong; non-normality matters mainly in small samples and for prediction intervals.\nNormality is assumed for the errors, not the variables, and independence for the errors, not the predictors.\nCheck with residuals: standardized residuals against standardized predicted values for linearity and constant variance, a normal Q-Q plot for normality and outliers, residuals by group for dependence, and the design and the instruments’ reliability before any data.\nRemedies include changing the model’s form, transforming the outcome, robust or cluster-robust standard errors, more reliable measures and models for clustered data or measurement error.\nA violation is reported, not hidden: say what was found, what was done and which conclusions need caution.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Regression assumptions</span>"
+    ]
+  },
+  {
+    "objectID": "REG-005-regression-assumptions/index.html#watch",
+    "href": "REG-005-regression-assumptions/index.html#watch",
+    "title": "5  Regression assumptions",
+    "section": "5.3 Watch",
+    "text": "5.3 Watch\n\nAssumption Testing is an Ethics Exam\nHomoscedasticity is Comparing Apples and Oranges\nFour Assumptions of Multiple Regression That Researchers Should Always Test (lecture video)\nConceive Four Assumptions in Linear Regression Modeling (lecture video)",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Regression assumptions</span>"
+    ]
+  },
+  {
+    "objectID": "REG-006-regression-diagnostics/index.html",
+    "href": "REG-006-regression-diagnostics/index.html",
+    "title": "6  Diagnostics: outliers, influence, multicollinearity",
+    "section": "",
+    "text": "6.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diagnostics: outliers, influence, multicollinearity</span>"
+    ]
+  },
+  {
+    "objectID": "REG-006-regression-diagnostics/index.html#learning-objectives",
+    "href": "REG-006-regression-diagnostics/index.html#learning-objectives",
+    "title": "6  Diagnostics: outliers, influence, multicollinearity",
+    "section": "",
+    "text": "Distinguish an outlier in \\(Y\\), a high-leverage case and an influential case, and explain why a case needs both an unusual position and a large residual to move the fitted model.\nCompute and interpret standardized and studentized deleted residuals, leverage (hat values), Cook’s distance, DFFITS and DFBETAS, using conventional cut-offs as guides rather than rules.\nDiagnose multicollinearity with correlations, tolerance, the variance inflation factor, condition indices and variance-decomposition proportions, and explain what it harms and what it does not.\nDecide what to do about an unusual case or a collinear set of predictors (check, correct, keep and report, refit, combine, or change the model), and report the decision and its consequences transparently.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diagnostics: outliers, influence, multicollinearity</span>"
+    ]
+  },
+  {
+    "objectID": "REG-006-regression-diagnostics/index.html#summary",
+    "href": "REG-006-regression-diagnostics/index.html#summary",
+    "title": "6  Diagnostics: outliers, influence, multicollinearity",
+    "section": "6.2 Summary",
+    "text": "6.2 Summary\n\nAn outlier in \\(Y\\) has a large residual; a high-leverage case has unusual predictor values; an influential case changes the estimates when removed, which usually requires both.\nStandardized and studentized deleted residuals judge residual size; hat values measure leverage and average \\(p/n\\); Cook’s distance, DFFITS and DFBETAS measure the effect of deleting a case on all fitted values, on its own fitted value and on each coefficient.\nCut-offs (\\(2p/n\\), \\(4/n\\), \\(2\\sqrt{p/n}\\), \\(2/\\sqrt{n}\\), residuals beyond two or three) are guides for where to look; refitting with and without a case shows what is at stake.\nUnusual cases are checked first, corrected if wrong, kept and reported with a sensitivity analysis if real, and excluded only by a rule about the population, set in advance.\nMulticollinearity is diagnosed with correlations, tolerance and VIF, condition indices and variance-decomposition proportions; it inflates standard errors and destabilizes individual coefficients but does not bias them or harm prediction.\nCollinear predictors are tested jointly; remedies such as dropping or combining predictors change the question, and sometimes the honest conclusion is that the data cannot separate them.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diagnostics: outliers, influence, multicollinearity</span>"
+    ]
+  },
+  {
+    "objectID": "REG-006-regression-diagnostics/index.html#watch",
+    "href": "REG-006-regression-diagnostics/index.html#watch",
+    "title": "6  Diagnostics: outliers, influence, multicollinearity",
+    "section": "6.3 Watch",
+    "text": "6.3 Watch\n\nOutlier is the Odd Month on a Household Budget\nFour Assumptions of Multiple Regression That Researchers Should Always Test (lecture video)",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diagnostics: outliers, influence, multicollinearity</span>"
+    ]
+  },
+  {
+    "objectID": "REG-007-model-building/index.html",
+    "href": "REG-007-model-building/index.html",
+    "title": "7  Model building and selection: hierarchical blocks and R² change",
+    "section": "",
+    "text": "7.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Model building and selection: hierarchical blocks and R² change</span>"
+    ]
+  },
+  {
+    "objectID": "REG-007-model-building/index.html#learning-objectives",
+    "href": "REG-007-model-building/index.html#learning-objectives",
+    "title": "7  Model building and selection: hierarchical blocks and R² change",
+    "section": "",
+    "text": "Distinguish explanation from prediction as purposes of a regression model, and explain how the purpose decides which variables enter a model and how a model is judged.\nBuild a sequence of nested models in theory-ordered blocks, and test each block with the \\(F\\) test of the change in \\(R^2\\).\nDescribe how forward, backward and stepwise selection work, and explain why they inflate \\(R^2\\) and the Type I error rate when used for explanation.\nCompare competing models with adjusted \\(R^2\\), AIC and BIC, and apply the principle of parsimony.\nRecognize overfitting by comparing a model’s fit in the sample used to build it with its fit in new data.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Model building and selection: hierarchical blocks and R² change</span>"
+    ]
+  },
+  {
+    "objectID": "REG-007-model-building/index.html#summary",
+    "href": "REG-007-model-building/index.html#summary",
+    "title": "7  Model building and selection: hierarchical blocks and R² change",
+    "section": "7.2 Summary",
+    "text": "7.2 Summary\n\nA model is built for explanation (testing relationships named in a research question) or prediction (forecasting new cases); the purpose decides how predictors are chosen and how the model is judged.\nHierarchical (blockwise) regression enters theory-ordered blocks of predictors into nested models; each block is tested with the \\(F\\) test of the change in \\(R^2\\), on the same cases throughout.\nForward, backward and stepwise selection let the data choose the predictors; for explanation they inflate \\(R^2\\), make \\(p\\) values too small and ignore confounders.\nAIC and BIC compare models of the same outcome on the same cases by penalizing each coefficient; lower is better, and BIC’s penalty is heavier. Adjusted \\(R^2\\) penalizes least.\nParsimony prefers the simpler of two models that fit about equally well.\nOverfitting shows only in new data: a model that fits the building sample best can predict new cases worst.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Model building and selection: hierarchical blocks and R² change</span>"
+    ]
+  },
+  {
+    "objectID": "REG-007-model-building/index.html#watch",
+    "href": "REG-007-model-building/index.html#watch",
+    "title": "7  Model building and selection: hierarchical blocks and R² change",
+    "section": "7.3 Watch",
+    "text": "7.3 Watch\n\nOver-fitting is Too Much Talker\nMultiple R Squared is Sushi Restaurant\nHow to Conceive Linear Modeling Analysis Results (lecture video; hierarchical multiple regression near the end)\nHow to Write up Linear Regression Modeling (lecture video; variable selection, desideratum 6)",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Model building and selection: hierarchical blocks and R² change</span>"
+    ]
+  },
+  {
+    "objectID": "REG-008-bootstrap-robust-regression/index.html",
+    "href": "REG-008-bootstrap-robust-regression/index.html",
+    "title": "8  Bootstrap and robust regression",
+    "section": "",
+    "text": "8.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Bootstrap and robust regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-008-bootstrap-robust-regression/index.html#learning-objectives",
+    "href": "REG-008-bootstrap-robust-regression/index.html#learning-objectives",
+    "title": "8  Bootstrap and robust regression",
+    "section": "",
+    "text": "Explain the bootstrap principle of resampling cases with replacement, and compute a bootstrap standard error and a percentile confidence interval for a regression slope.\nExplain why unequal error variance makes the usual standard errors wrong, and use heteroscedasticity-consistent (robust) standard errors to correct them.\nDescribe robust regression by M-estimation with Huber weights, and compare it with least squares on data with outliers.\nChoose among the usual analysis, robust standard errors, the bootstrap and robust regression for a given problem in the data, and report the choice.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Bootstrap and robust regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-008-bootstrap-robust-regression/index.html#summary",
+    "href": "REG-008-bootstrap-robust-regression/index.html#summary",
+    "title": "8  Bootstrap and robust regression",
+    "section": "8.2 Summary",
+    "text": "8.2 Summary\n\nThe bootstrap estimates a statistic’s sampling distribution by refitting it to many resamples of the cases drawn with replacement; its standard deviation is the bootstrap standard error and its middle part (for example the middle 95%) the percentile interval.\nCase resampling stays valid when the error variance is not constant; resampling must respect clusters, and no resampling fixes an unrepresentative sample.\nThe jackknife leaves out one case at a time; it reproduces \\(s/\\sqrt{n}\\) for a mean and doubles as an influence check.\nUnder heteroscedasticity the usual standard errors can be far too small; HC3 robust standard errors repair them without changing the coefficients.\nM-estimation with Huber weights limits the pull of outliers in the outcome by down-weighting large residuals through iteratively reweighted least squares; it does not guard against high-leverage cases.\nChoose the remedy from the problem in the data, decide before testing, and report the usual and the robust results together.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Bootstrap and robust regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-008-bootstrap-robust-regression/index.html#watch",
+    "href": "REG-008-bootstrap-robust-regression/index.html#watch",
+    "title": "8  Bootstrap and robust regression",
+    "section": "8.3 Watch",
+    "text": "8.3 Watch\n\nBootstrapping is Data Cloning\nJackknifing is One Stone Handicap Go",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Bootstrap and robust regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-009-reporting-regression/index.html",
+    "href": "REG-009-reporting-regression/index.html",
+    "title": "9  Reporting a multiple regression analysis",
+    "section": "",
+    "text": "9.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Reporting a multiple regression analysis</span>"
+    ]
+  },
+  {
+    "objectID": "REG-009-reporting-regression/index.html#learning-objectives",
+    "href": "REG-009-reporting-regression/index.html#learning-objectives",
+    "title": "9  Reporting a multiple regression analysis",
+    "section": "",
+    "text": "Plan a regression analysis from the research question to the write-up, including a justification of the sample size by power or precision.\nScreen the data and check the assumptions of a multiple regression, and report what was checked, what was found and what was done about it.\nCompute and interpret the effect sizes of a regression: \\(R^2\\), adjusted \\(R^2\\), Cohen’s \\(f^2\\), standardized coefficients and squared part correlations, alongside confidence intervals for the coefficients.\nWrite an APA-style results section and regression table computed from the analysis, and distinguish what a report must include from what it should leave out.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Reporting a multiple regression analysis</span>"
+    ]
+  },
+  {
+    "objectID": "REG-009-reporting-regression/index.html#summary",
+    "href": "REG-009-reporting-regression/index.html#summary",
+    "title": "9  Reporting a multiple regression analysis",
+    "section": "9.2 Summary",
+    "text": "9.2 Summary\n\nA regression report answers a reader’s questions section by section: purpose and predictors in the introduction; measures, effect sizes, assumptions, selection, sample size and missing data in the methods; descriptives, checks and estimates in the results; measurement error, limits and alternatives in the discussion.\nJustify the sample size in advance by power (with Cohen’s \\(f^2\\)) or by the precision of the intervals, for the targeted effect when the question concerns one predictor.\nScreen for missing data (MCAR, MAR, MNAR), impossible values and unusual cases; check linearity, constant variance, normality and independence with plots first, and report what was done.\nReport omnibus effect sizes (\\(R^2\\), adjusted \\(R^2\\), \\(f^2\\)) and targeted ones (\\(b\\) with its confidence interval, \\(\\beta\\), \\(sr^2\\)).\nDo not write \\(p = .000\\), report only standardized coefficients, present stepwise results as confirmatory, report observed power, or use causal language for observational data.\nPrecision grows only with the square root of the sample size: halving an interval takes about four times as many cases.",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Reporting a multiple regression analysis</span>"
+    ]
+  },
+  {
+    "objectID": "REG-009-reporting-regression/index.html#watch",
+    "href": "REG-009-reporting-regression/index.html#watch",
+    "title": "9  Reporting a multiple regression analysis",
+    "section": "9.3 Watch",
+    "text": "9.3 Watch\n\nEffect Size is Unit Price\nExplained Variance is Proportion of Pizza Eaten\nHow to Write up Linear Regression Modeling (lecture video)\nHow to Write up Linear Regression Modeling (lecture video, Korean)\nHow to Conceive Linear Modeling Analysis Results (lecture video)",
+    "crumbs": [
+      "Part II — Building and checking models",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Reporting a multiple regression analysis</span>"
+    ]
+  },
+  {
+    "objectID": "REG-010-prediction-cross-validation/index.html",
+    "href": "REG-010-prediction-cross-validation/index.html",
+    "title": "10  Prediction, overfitting and cross-validation",
+    "section": "",
+    "text": "10.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Prediction, overfitting and cross-validation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-010-prediction-cross-validation/index.html#learning-objectives",
+    "href": "REG-010-prediction-cross-validation/index.html#learning-objectives",
+    "title": "10  Prediction, overfitting and cross-validation",
+    "section": "",
+    "text": "Distinguish prediction from explanation as goals of a regression analysis, and state what each goal asks of a model and of its evaluation.\nExplain why the error of a model in the sample used to fit it understates its error for new cases, and recognize overfitting as a widening gap between the two as a model grows complex relative to the sample size.\nEstimate prediction error with a holdout sample, k-fold cross-validation and leave-one-out cross-validation, and compare their costs, bias and variability.\nCompute and interpret the root mean squared error, the mean absolute error and the cross-validated \\(R^2\\), and relate the shrinkage of \\(R^2\\) to adjusted \\(R^2\\).\nReport the predictive performance of a model honestly, keeping every choice made with the data inside the validation.",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Prediction, overfitting and cross-validation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-010-prediction-cross-validation/index.html#summary",
+    "href": "REG-010-prediction-cross-validation/index.html#summary",
+    "title": "10  Prediction, overfitting and cross-validation",
+    "section": "10.2 Summary",
+    "text": "10.2 Summary\n\nPrediction and explanation are different goals: explanation is judged by coefficients and their meaning, prediction by error for new cases.\nTraining error and \\(R^2\\) always improve as predictors are added; prediction error falls and then rises once added complexity fits noise. That widening gap is overfitting.\nA holdout sample estimates prediction error directly but is wasteful and unstable in small samples; k-fold cross-validation uses every case once as a test case, and leave-one-out cross-validation is its extreme, computed for least squares from one fit through PRESS.\nRMSE and MAE give prediction error in the units of the outcome; cross-validated \\(R^2\\) compares it with forecasting by the mean and can be negative.\nAdjusted \\(R^2\\) estimates population fit with known coefficients; cross-validated \\(R^2\\) estimates the fit of the estimated equation in new data, and is the better guide for prediction.\nEvery data-driven choice belongs inside the validation; a model selected by searching needs a fresh test set or nested cross-validation.",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Prediction, overfitting and cross-validation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-010-prediction-cross-validation/index.html#watch",
+    "href": "REG-010-prediction-cross-validation/index.html#watch",
+    "title": "10  Prediction, overfitting and cross-validation",
+    "section": "10.3 Watch",
+    "text": "10.3 Watch\n\nLearning Analytics Model is a Weather Forecast",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Prediction, overfitting and cross-validation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-011-regularized-regression/index.html",
+    "href": "REG-011-regularized-regression/index.html",
+    "title": "11  Regularized regression: ridge and lasso",
+    "section": "",
+    "text": "11.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Regularized regression: ridge and lasso</span>"
+    ]
+  },
+  {
+    "objectID": "REG-011-regularized-regression/index.html#learning-objectives",
+    "href": "REG-011-regularized-regression/index.html#learning-objectives",
+    "title": "11  Regularized regression: ridge and lasso",
+    "section": "",
+    "text": "Explain the bias-variance trade-off, and why a deliberately biased estimator can predict new cases better than least squares.\nWrite the ridge, lasso and elastic-net criteria, and describe how each penalty shrinks coefficients, including why the lasso sets some exactly to zero.\nJustify standardizing the predictors before penalizing, and choose the penalty by cross-validation with the minimum-error and one-standard-error rules.\nRead a coefficient path and a cross-validation curve, and compare penalized models with least squares on prediction error.\nEvaluate the lasso as a variable-selection tool, stating why its selections are unstable with correlated predictors and why ordinary tests and intervals do not apply after selection.",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Regularized regression: ridge and lasso</span>"
+    ]
+  },
+  {
+    "objectID": "REG-011-regularized-regression/index.html#summary",
+    "href": "REG-011-regularized-regression/index.html#summary",
+    "title": "11  Regularized regression: ridge and lasso",
+    "section": "11.2 Summary",
+    "text": "11.2 Summary\n\nExpected prediction error is irreducible error plus squared bias plus variance; with many or correlated predictors and few cases, least squares has low bias but high variance.\nPenalized regression adds \\(\\lambda P(b)\\) to the least-squares criterion: ridge penalizes squared coefficients and shrinks all smoothly; the lasso penalizes absolute values and sets some exactly to zero; the elastic net mixes the two.\nPredictors are standardized before penalizing (inside each cross-validation fold), and the intercept is not penalized.\nThe penalty is chosen by cross-validation, by the minimum-error or the one-standard-error rule; coefficient paths show how each coefficient responds to the penalty.\nPenalized models typically predict new cases better than least squares when predictors are many, but their coefficients are biased by design.\nThe lasso’s selected set is unstable with correlated predictors and supports no ordinary tests or intervals; use it for prediction, not as a finding about effects.",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Regularized regression: ridge and lasso</span>"
+    ]
+  },
+  {
+    "objectID": "REG-011-regularized-regression/index.html#watch",
+    "href": "REG-011-regularized-regression/index.html#watch",
+    "title": "11  Regularized regression: ridge and lasso",
+    "section": "11.3 Watch",
+    "text": "11.3 Watch\n\nOccam’s Razor is Minimalism",
+    "crumbs": [
+      "Part III — Prediction",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Regularized regression: ridge and lasso</span>"
+    ]
+  },
+  {
+    "objectID": "REG-012-moderation-interaction/index.html",
+    "href": "REG-012-moderation-interaction/index.html",
+    "title": "12  Moderation and interaction",
+    "section": "",
+    "text": "12.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Moderation and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "REG-012-moderation-interaction/index.html#learning-objectives",
+    "href": "REG-012-moderation-interaction/index.html#learning-objectives",
+    "title": "12  Moderation and interaction",
+    "section": "",
+    "text": "Explain moderation as a relationship between a predictor and an outcome that depends on a third variable (a “when” or “for whom” question), distinguish a symmetric interaction from a directional, theory-based moderation, and contrast both with mediation.\nSpecify and estimate a regression with a product term for a continuous moderator and for a dummy-coded categorical moderator, and test the interaction by its coefficient or by the change in \\(R^2\\).\nExplain what centering the predictors changes (the meaning and tests of the lower-order coefficients, their collinearity with the product) and what it does not change (the product term and the fit), and interpret lower-order coefficients as conditional effects.\nProbe an interaction with simple slopes and their tests, the Johnson–Neyman interval and an interaction plot.\nInterpret and report a moderation result in words that link all three variables, state whether the moderator buffers or strengthens the relationship, and avoid causal language the design does not support.",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Moderation and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "REG-012-moderation-interaction/index.html#summary",
+    "href": "REG-012-moderation-interaction/index.html#summary",
+    "title": "12  Moderation and interaction",
+    "section": "12.2 Summary",
+    "text": "12.2 Summary\n\nModeration means the relationship between a predictor and an outcome depends on a third variable (a “when” or “for whom” question); interaction is the symmetric statistical fact, moderation adds a theoretical direction, and both differ from mediation, which asks “how”.\nThe model \\(\\hat{Y} = b_0 + b_1X + b_2M + b_3XM\\) gives the slope of \\(X\\) as \\(b_1 + b_3M\\); \\(b_3\\) is tested by its \\(t\\) or by the change in \\(R^2\\), and lower-order coefficients are conditional effects at zero of the other variable.\nA categorical moderator enters as \\(g - 1\\) dummies and their products with \\(X\\), tested jointly; each group then has its own simple slope.\nCentering changes the meaning of the lower-order coefficients, the intercept and the collinearity with the product, but not the product term, its test or the fit.\nProbe an interaction with simple slopes (at chosen values or for each group), the Johnson–Neyman interval and a plot; graph before interpreting, and keep continuous moderators continuous.\nReport the change in \\(R^2\\), the product coefficient, simple slopes with intervals and a plot; say whether the moderator buffers or strengthens the relationship, and match the language to the design.",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Moderation and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "REG-012-moderation-interaction/index.html#watch",
+    "href": "REG-012-moderation-interaction/index.html#watch",
+    "title": "12  Moderation and interaction",
+    "section": "12.3 Watch",
+    "text": "12.3 Watch\n\nModeration Effect Analysis is Precaution in Taking Medicine\nInteraction Effect is Answering the “When?” Question\nHow to Write up Moderation Modeling (lecture video)\nConceive Interaction, Moderation, and Mediation Effects (lecture video)\nHow to Conceive Moderation, Interaction and Mediation Modeling (lecture video)",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Moderation and interaction</span>"
+    ]
+  },
+  {
+    "objectID": "REG-013-mediation/index.html",
+    "href": "REG-013-mediation/index.html",
+    "title": "13  Mediation",
+    "section": "",
+    "text": "13.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Mediation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-013-mediation/index.html#learning-objectives",
+    "href": "REG-013-mediation/index.html#learning-objectives",
+    "title": "13  Mediation",
+    "section": "",
+    "text": "Distinguish mediation from moderation and interaction, and state a mediation hypothesis as a temporal chain from an independent variable through a mediator to an outcome.\nEstimate the paths \\(a\\), \\(b\\), \\(c\\) and \\(c'\\) of the simple mediation model with three regressions, and decompose the total effect into a direct and an indirect effect.\nExplain the causal-steps approach to mediation and why testing the indirect effect directly replaced it.\nTest the indirect effect with the Sobel test and with a bootstrap confidence interval, and report an effect size for it.\nEvaluate the assumptions of a mediation analysis and the causal claims its design can and cannot support.",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Mediation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-013-mediation/index.html#summary",
+    "href": "REG-013-mediation/index.html#summary",
+    "title": "13  Mediation",
+    "section": "13.2 Summary",
+    "text": "13.2 Summary\n\nMediation asks how \\(X\\) relates to \\(Y\\): a mediator \\(M\\) is changed by \\(X\\) and in turn changes \\(Y\\); moderation and interaction ask when, through a product term.\nThree regressions give the paths: \\(c\\) (total, Model A), \\(a\\) (Model B), and \\(c'\\) (direct) and \\(b\\) (Model C); the indirect effect is \\(ab\\), and \\(c = c' + ab\\).\nThe causal-steps approach (significant \\(c\\), \\(a\\), \\(b\\); partial or full mediation by \\(c'\\)) is still described, but it does not test \\(ab\\), wrongly requires a total effect, and makes full and partial mediation depend on sample size.\nTest the indirect effect directly: the Sobel test uses a delta-method standard error and assumes normality; the percentile bootstrap interval does not and is the current standard.\nReport total, direct and indirect effects with intervals, and a standardized indirect effect as the effect size.\nA mediation claim is causal: it needs temporal order, no unmeasured confounding of any path (including mediator to outcome), and a reliably measured mediator; unreliability moves effect from the indirect to the direct path.",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Mediation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-013-mediation/index.html#watch",
+    "href": "REG-013-mediation/index.html#watch",
+    "title": "13  Mediation",
+    "section": "13.3 Watch",
+    "text": "13.3 Watch\n\nMediation Effect Analysis is Answering the “How?” Question\nConceive Interaction, Moderation, and Mediation Effects (lecture video)\nHow to Conceive Mediation Modeling (lecture video)",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Mediation</span>"
+    ]
+  },
+  {
+    "objectID": "REG-014-causal-inference/index.html",
+    "href": "REG-014-causal-inference/index.html",
+    "title": "14  Causal inference and the limits of statistical control",
+    "section": "",
+    "text": "14.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Causal inference and the limits of statistical control</span>"
+    ]
+  },
+  {
+    "objectID": "REG-014-causal-inference/index.html#learning-objectives",
+    "href": "REG-014-causal-inference/index.html#learning-objectives",
+    "title": "14  Causal inference and the limits of statistical control",
+    "section": "",
+    "text": "Define a causal effect with potential outcomes, and explain why random assignment identifies it while a comparison of self-selected groups does not.\nExplain confounding, and state the conditions under which a regression coefficient adjusted for covariates supports a causal claim.\nUse a directed acyclic graph to classify a third variable as a confounder, a mediator or a collider, and decide which variables to control.\nExplain the logic of instrumental variables, compute a two-stage least-squares estimate, and state the conditions a valid instrument must meet.\nRecognize propensity scores, regression discontinuity and difference-in-differences as designs for causal questions, and name the assumption each rests on.",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Causal inference and the limits of statistical control</span>"
+    ]
+  },
+  {
+    "objectID": "REG-014-causal-inference/index.html#summary",
+    "href": "REG-014-causal-inference/index.html#summary",
+    "title": "14  Causal inference and the limits of statistical control",
+    "section": "14.2 Summary",
+    "text": "14.2 Summary\n\nA causal effect compares potential outcomes, \\(Y(1) - Y(0)\\); only one is observed per case, so effects are estimated for groups, and a naive comparison of self-selected groups adds selection bias to the effect.\nRandom assignment removes selection bias; without it, regression adjustment estimates a causal effect only if all confounders are measured well, the model’s form is right, and treated and untreated cases overlap.\nA causal graph decides the controls: control confounders, do not control mediators when the total effect is wanted, never control colliders (or select the sample on them); model fit is no guide.\nAn instrument moves the treatment, is independent of the confounders and affects the outcome only through the treatment; two-stage least squares uses it to remove the bias of an unmeasured confounder, and with one binary instrument it reduces to the Wald ratio.\nCheck instrument strength in the first stage, argue the exclusion restriction, and use proper 2SLS standard errors.\nPropensity scores, regression discontinuity and difference-in-differences are further designs, resting on no unmeasured confounding, no other change at the cutoff, and parallel trends respectively.",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Causal inference and the limits of statistical control</span>"
+    ]
+  },
+  {
+    "objectID": "REG-014-causal-inference/index.html#watch",
+    "href": "REG-014-causal-inference/index.html#watch",
+    "title": "14  Causal inference and the limits of statistical control",
+    "section": "14.3 Watch",
+    "text": "14.3 Watch\n\nCorrelation and Causation is the Rooster and the Sunrise\nConfounding Variable is the Tutor Who Came with the New Textbook\nExperiment is Kidnapping",
+    "crumbs": [
+      "Part IV — Interaction, indirect effects and causation",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Causal inference and the limits of statistical control</span>"
+    ]
+  },
+  {
+    "objectID": "REG-015-logistic-regression/index.html",
+    "href": "REG-015-logistic-regression/index.html",
+    "title": "15  Logistic regression",
+    "section": "",
+    "text": "15.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Logistic regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-015-logistic-regression/index.html#learning-objectives",
+    "href": "REG-015-logistic-regression/index.html#learning-objectives",
+    "title": "15  Logistic regression",
+    "section": "",
+    "text": "Explain why the linear regression model fails for a binary outcome, and convert between probabilities, odds and log-odds through the logistic function.\nDescribe how maximum likelihood estimates the coefficients of a logistic regression, and why the estimates are found by iteration.\nInterpret logistic regression coefficients as changes in log-odds, as odds ratios and as differences in predicted probabilities.\nTest individual coefficients with the Wald test and nested models with the likelihood-ratio test.\nAssess a model’s fit with the deviance, information criteria, pseudo \\(R^2\\) statistics, a classification table and the ROC curve with its area.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Logistic regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-015-logistic-regression/index.html#summary",
+    "href": "REG-015-logistic-regression/index.html#summary",
+    "title": "15  Logistic regression",
+    "section": "15.2 Summary",
+    "text": "15.2 Summary\n\nA binary outcome is modeled through the probability of the event; a straight line predicts impossible probabilities and violates the regression assumptions.\nProbability, odds \\(p/(1-p)\\) and log-odds \\(\\ln[p/(1-p)]\\) are three scales of the same quantity; the logistic function maps log-odds to probability, and logistic regression makes the log-odds linear in the predictors.\nCoefficients are estimated by maximum likelihood, found by iteration that uses the first and second derivatives of the log-likelihood; ML is a large-sample method.\nA coefficient is a change in log-odds; \\(e^{b}\\) is an odds ratio; predicted probabilities depend on where they are evaluated.\nWald tests check single coefficients; likelihood-ratio tests compare nested models through their deviances.\nFit is judged by several statistics together: deviance, AIC and BIC, pseudo \\(R^2\\), the Hosmer–Lemeshow test, the classification table against the base rate, and the ROC curve and its area; the cutoff for classification is a decision, not part of the model.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Logistic regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-015-logistic-regression/index.html#watch",
+    "href": "REG-015-logistic-regression/index.html#watch",
+    "title": "15  Logistic regression",
+    "section": "15.3 Watch",
+    "text": "15.3 Watch\n\nLogistic Regression is Chicken Sexing Model\nMaximum Likelihood Estimation is Sherpa\nHow to Conceive Logistic Regression Modeling (lecture video)\nHow to Write up Logistic Regression Modeling (write-up video)\nThoughts and Questions: Logistic Regression Modeling, part 1\nThoughts and Questions: Logistic Regression Modeling, part 2",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Logistic regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-016-ordinal-regression/index.html",
+    "href": "REG-016-ordinal-regression/index.html",
+    "title": "16  Ordinal regression",
+    "section": "",
+    "text": "16.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Ordinal regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-016-ordinal-regression/index.html#learning-objectives",
+    "href": "REG-016-ordinal-regression/index.html#learning-objectives",
+    "title": "16  Ordinal regression",
+    "section": "",
+    "text": "Explain why an ordered categorical outcome calls for a model of its own, and describe the outcome by its cumulative probabilities and cumulative logits.\nWrite the cumulative-logit (proportional odds) model with its thresholds and slopes, and interpret a coefficient as a cumulative odds ratio.\nCompute predicted category probabilities for a given profile from the thresholds and coefficients.\nEvaluate the model with the likelihood-ratio test and the test of parallel lines, and choose a link function from the shape of the outcome’s distribution.\nWrite research questions and hypotheses for an ordinal regression and report its results.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Ordinal regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-016-ordinal-regression/index.html#summary",
+    "href": "REG-016-ordinal-regression/index.html#summary",
+    "title": "16  Ordinal regression",
+    "section": "16.2 Summary",
+    "text": "16.2 Summary\n\nAn ordinal outcome has ordered categories with unknown distances; linear regression assumes the distances, and multinomial regression throws away the order.\nOrdinal regression models the \\(J - 1\\) cumulative logits, \\(\\operatorname{logit} P(Y \\le j) = \\theta_j - \\eta\\), with one threshold per cut and one set of slopes for all cuts.\n\\(e^{\\beta_k}\\) is a cumulative odds ratio: the factor by which a one-unit increase multiplies the odds of being in a higher category, the same at every cut; report it with predicted probabilities.\nCategory probabilities are differences of adjacent cumulative probabilities, each the logistic function of a threshold minus the linear predictor.\nThe model is estimated by maximum likelihood and tested with likelihood-ratio and Wald tests; pseudo \\(R^2\\) values are not shares of variance.\nThe parallel lines assumption is supported by a nonsignificant test of parallel lines; small samples and empty cells make the test unreliable.\nChoose the link from the shape of the outcome’s distribution: logit for even, complementary log-log for negatively skewed, negative log-log for positively skewed, cauchit for heavy extremes, probit for a normal latent variable.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Ordinal regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-016-ordinal-regression/index.html#watch",
+    "href": "REG-016-ordinal-regression/index.html#watch",
+    "title": "16  Ordinal regression",
+    "section": "16.3 Watch",
+    "text": "16.3 Watch\n\nHow to Conceive Ordinal Regression Modeling (lecture video, Korean)\nHow to Write up Logistic Regression Modeling (lecture video; link functions and the parallel-lines test for ordinal outcomes)",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Ordinal regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-017-multinomial-regression/index.html",
+    "href": "REG-017-multinomial-regression/index.html",
+    "title": "17  Multinomial regression",
+    "section": "",
+    "text": "17.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Multinomial regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-017-multinomial-regression/index.html#learning-objectives",
+    "href": "REG-017-multinomial-regression/index.html#learning-objectives",
+    "title": "17  Multinomial regression",
+    "section": "",
+    "text": "Recognize an unordered (nominal) outcome with more than two categories and explain why it calls for multinomial rather than ordinal or binary logistic regression.\nWrite the baseline-category logit model, choose a reference category, and derive the comparison between any two non-reference categories from the estimated equations.\nInterpret coefficients as log relative risk ratios and compute predicted category probabilities for a given profile.\nEvaluate the model with likelihood-ratio tests for the whole model and for each predictor, a pseudo \\(R^2\\) and a classification table, and state the independence of irrelevant alternatives assumption.\nWrite research questions and hypotheses for a multinomial regression and report its results.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Multinomial regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-017-multinomial-regression/index.html#summary",
+    "href": "REG-017-multinomial-regression/index.html#summary",
+    "title": "17  Multinomial regression",
+    "section": "17.2 Summary",
+    "text": "17.2 Summary\n\nMultinomial regression models an unordered outcome with \\(J\\) categories through \\(J - 1\\) baseline-category logits, each comparing a category with the reference, each with its own intercept and slopes.\nChoose the reference category for the research question; changing it changes the coefficients printed but not the fit or the predicted probabilities, and comparisons between other categories follow by subtraction.\n\\(e^{\\beta}\\) is a relative risk ratio, the factor by which a predictor multiplies the ratio of a category’s probability to the reference’s; predicted probabilities show the effect on each category.\nTest the model and each predictor with likelihood-ratio tests (\\(J - 1\\) degrees of freedom per predictor), each comparison with Wald tests, and judge classification against the base rate.\nThe model assumes the independence of irrelevant alternatives: the odds of two categories do not depend on the others, which fails when alternatives are close substitutes.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Multinomial regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-017-multinomial-regression/index.html#watch",
+    "href": "REG-017-multinomial-regression/index.html#watch",
+    "title": "17  Multinomial regression",
+    "section": "17.3 Watch",
+    "text": "17.3 Watch\n\nHow to Conceive Multinomial Regression Modeling (lecture video, Korean)\nHow to Write up Logistic Regression Modeling (lecture video; the link function for nominal outcomes)",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Multinomial regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-018-generalized-linear-model/index.html",
+    "href": "REG-018-generalized-linear-model/index.html",
+    "title": "18  The generalized linear model",
+    "section": "",
+    "text": "18.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The generalized linear model</span>"
+    ]
+  },
+  {
+    "objectID": "REG-018-generalized-linear-model/index.html#learning-objectives",
+    "href": "REG-018-generalized-linear-model/index.html#learning-objectives",
+    "title": "18  The generalized linear model",
+    "section": "",
+    "text": "Explain how \\(t\\) tests, analysis of variance and multiple regression are one general linear model, and distinguish fixed from random factors and main effects from interaction.\nIdentify the three parts of a generalized linear model (random component, linear predictor and link function) and show that linear, logistic and Poisson regression are special cases.\nExplain what “linear” means in a generalized linear model: linearity in the parameters on the scale of the link.\nUse maximum likelihood results and deviance to test a generalized linear model and to compare models, and interpret exponentiated coefficients as odds ratios or rate ratios.\nChoose a distribution and link function from the nature of the outcome, and declare the model’s core elements in a write-up.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The generalized linear model</span>"
+    ]
+  },
+  {
+    "objectID": "REG-018-generalized-linear-model/index.html#summary",
+    "href": "REG-018-generalized-linear-model/index.html#summary",
+    "title": "18  The generalized linear model",
+    "section": "18.2 Summary",
+    "text": "18.2 Summary\n\n\\(t\\) tests, ANOVA, ANCOVA and regression are one general linear model; factors are fixed or random, and an interaction is the product of predictors, kept with its main effects.\nA generalized linear model has three parts: a distribution for the outcome, a linear predictor, and a link function with \\(g(\\mu) = \\eta\\).\nLinear (normal, identity), logistic (binomial, logit), Poisson (Poisson, log), ordinal and multinomial regression are special cases.\nGLMs are linear in their parameters on the link scale and curved on the scale of the mean; intrinsically nonlinear models are different.\nEstimation is by maximum likelihood; deviance replaces the residual sum of squares, deviance differences test nested models, and AIC compares non-nested ones; check overdispersion for binomial and Poisson models.\nExponentiated coefficients are odds ratios under the logit link and rate ratios under the log link; show predicted values too.\nChoose the distribution from the nature of the outcome and let the link follow; declare distribution, link and linear component in every report.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The generalized linear model</span>"
+    ]
+  },
+  {
+    "objectID": "REG-018-generalized-linear-model/index.html#watch",
+    "href": "REG-018-generalized-linear-model/index.html#watch",
+    "title": "18  The generalized linear model",
+    "section": "18.3 Watch",
+    "text": "18.3 Watch\n\nLinearity in the Parameter is Fried Rice\nHow to Conceive Linear Modeling (lecture video)\nHow to Write up Logistic Regression Modeling (lecture video; the core elements of a generalized linear model)",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>The generalized linear model</span>"
+    ]
+  },
+  {
+    "objectID": "REG-019-count-regression/index.html",
+    "href": "REG-019-count-regression/index.html",
+    "title": "19  Poisson and count regression",
+    "section": "",
+    "text": "19.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Poisson and count regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-019-count-regression/index.html#learning-objectives",
+    "href": "REG-019-count-regression/index.html#learning-objectives",
+    "title": "19  Poisson and count regression",
+    "section": "",
+    "text": "Explain why counts call for their own regression model, and write the Poisson regression model with its log link.\nInterpret count-regression coefficients as incidence-rate ratios and percent changes, and compute expected counts for given predictor values.\nModel rates rather than counts by entering exposure (time at risk, population size) as an offset.\nDetect overdispersion, explain what it does to Poisson standard errors and tests, and fit and compare a dispersion-adjusted Poisson model and a negative binomial model.\nRecognize excess zeros, distinguish zero-inflated and hurdle models from the negative binomial, and report a count regression for a research question.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Poisson and count regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-019-count-regression/index.html#summary",
+    "href": "REG-019-count-regression/index.html#summary",
+    "title": "19  Poisson and count regression",
+    "section": "19.2 Summary",
+    "text": "19.2 Summary\n\nCounts are nonnegative whole numbers, usually right-skewed, with variance that rises with the mean; Poisson regression models them with a log link, \\(\\log\\mu = \\beta_0 + \\beta_1X_1 + \\dots\\), fitted by maximum likelihood.\n\\(e^{\\beta_k}\\) is an incidence-rate ratio: the factor by which the expected count is multiplied per unit of \\(X_k\\), others held constant; effects multiply over several units.\nWhen counts are observed over unequal exposure, the log of exposure enters as an offset and the coefficients describe rates.\nOverdispersion (variance beyond the mean) makes Poisson standard errors too small and tests too liberal; check the Pearson dispersion and predicted zeros.\nDispersion-adjusted standard errors correct the tests; the negative binomial model, with variance \\(\\mu + \\alpha\\mu^2\\), models the extra variation and reduces to the Poisson when \\(\\alpha = 0\\).\nZero-inflated and hurdle models separate “whether” from “how many” when a distinct process produces extra zeros.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Poisson and count regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-019-count-regression/index.html#watch",
+    "href": "REG-019-count-regression/index.html#watch",
+    "title": "19  Poisson and count regression",
+    "section": "19.3 Watch",
+    "text": "19.3 Watch\n\nHow to Conceive Linear Modeling (lecture video)",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Poisson and count regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-020-nonlinear-regression/index.html",
+    "href": "REG-020-nonlinear-regression/index.html",
+    "title": "20  Nonlinear regression",
+    "section": "",
+    "text": "20.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Nonlinear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-020-nonlinear-regression/index.html#learning-objectives",
+    "href": "REG-020-nonlinear-regression/index.html#learning-objectives",
+    "title": "20  Nonlinear regression",
+    "section": "",
+    "text": "Distinguish intrinsically linear models (transformed predictors, polynomials), models linearized by transforming the whole equation (as generalized linear models are) and intrinsically nonlinear models, using the idea of linearity in the parameters.\nFit and interpret polynomial regressions: the bends each term allows, the slope that changes with \\(X\\), the turning point, and the test of an added term.\nInterpret regressions with a logarithmic predictor or outcome, and describe how a spline bends a regression line at chosen knots.\nFit an intrinsically nonlinear model (an asymptotic curve, logistic growth) by nonlinear least squares, interpret its parameters (asymptotes, rate, midpoint), and explain why starting values matter.\nChoose among curved models on theoretical grounds and fit, and distinguish prediction within the range of the data from forecasting beyond it.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Nonlinear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-020-nonlinear-regression/index.html#summary",
+    "href": "REG-020-nonlinear-regression/index.html#summary",
+    "title": "20  Nonlinear regression",
+    "section": "20.2 Summary",
+    "text": "20.2 Summary\n\nCurved relationships can be modeled three ways: transform the predictors (intrinsically linear, as in polynomial regression), transform the whole equation (linearized, as in generalized linear models), or fit an intrinsically nonlinear model iteratively.\nThe first two are linear in the parameters, so ordinary least squares or maximum likelihood applies and coefficients keep a per-unit reading; intrinsically nonlinear parameters describe features of the curve.\nIn a polynomial, each degree allows one more bend; the slope \\(b_1 + 2b_2X\\) changes with \\(X\\), and a parabola forces a turning point that may be an artifact.\nA log predictor gives effects per doubling, a log outcome gives percent changes; splines bend a line at chosen knots.\nAsymptotic and logistic-growth curves are fitted by nonlinear least squares; their asymptotes, rates and midpoints are interpreted directly, and their fits depend on good starting values.\nChoose curves for theoretical reasons first; models that agree within the data can disagree sharply when they forecast beyond it.",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Nonlinear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-020-nonlinear-regression/index.html#watch",
+    "href": "REG-020-nonlinear-regression/index.html#watch",
+    "title": "20  Nonlinear regression",
+    "section": "20.3 Watch",
+    "text": "20.3 Watch\n\nLogistic Equation is Growth Model\nAsymptote is a Monster Rat with an Endless Tail\nHow to Conceive Nonlinear Regression Modeling (lecture video)",
+    "crumbs": [
+      "Part V — Generalized linear models",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Nonlinear regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-021-bayesian-regression/index.html",
+    "href": "REG-021-bayesian-regression/index.html",
+    "title": "21  Bayesian regression",
+    "section": "",
+    "text": "21.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Bayesian regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-021-bayesian-regression/index.html#learning-objectives",
+    "href": "REG-021-bayesian-regression/index.html#learning-objectives",
+    "title": "21  Bayesian regression",
+    "section": "",
+    "text": "Explain Bayes’ theorem for a parameter and identify the prior, the likelihood and the posterior in a regression analysis.\nCompute and interpret the posterior distribution of regression coefficients under reference and conjugate priors, and contrast a credible interval with a confidence interval.\nDistinguish the posterior mean (EAP) and the posterior mode (MAP) as point estimates, and explain when they differ.\nDescribe how Markov chain Monte Carlo approximates a posterior, and check a chain with a trace plot, burn-in, thinning, autocorrelation and the effective sample size.\nConduct a prior sensitivity analysis, interpret a Bayes factor, and report a Bayesian regression.",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Bayesian regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-021-bayesian-regression/index.html#summary",
+    "href": "REG-021-bayesian-regression/index.html#summary",
+    "title": "21  Bayesian regression",
+    "section": "21.2 Summary",
+    "text": "21.2 Summary\n\nBayesian inference treats parameters as uncertain and describes them by probability distributions: the posterior is proportional to the likelihood times the prior.\nUnder a reference prior, the posterior of a regression coefficient is a \\(t\\) distribution centered on the least-squares estimate, and credible intervals equal confidence intervals numerically, though they are read differently.\nA conjugate Normal-Inverse-Gamma prior gives the posterior in closed form; the posterior mean is a precision-weighted compromise between the prior and the data.\nThe posterior mean (EAP) and mode (MAP) coincide for symmetric posteriors and differ for skewed ones, such as that of a variance.\nWhen no closed form exists, Markov chain Monte Carlo simulates draws from the posterior; trace plots, burn-in, autocorrelation, effective sample size and several chains are the checks.\nPriors must be stated and justified, and their influence checked by a sensitivity analysis; Bayes factors compare models and change prior odds into posterior odds.",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Bayesian regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-021-bayesian-regression/index.html#watch",
+    "href": "REG-021-bayesian-regression/index.html#watch",
+    "title": "21  Bayesian regression",
+    "section": "21.3 Watch",
+    "text": "21.3 Watch\n\nBayesian Inference is Finding the Father\nPrior Probability is the Amazons\nPosterior Distribution is Seasoning Kimchi Fried Rice\nMarkov Chain is “Live Nice”\nHow to Conceive Random Coefficient Modeling within Bayesian Framework (lecture video)",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Bayesian regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-022-factor-models/index.html",
+    "href": "REG-022-factor-models/index.html",
+    "title": "22  Factor models and composite predictors",
+    "section": "",
+    "text": "22.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Factor models and composite predictors</span>"
+    ]
+  },
+  {
+    "objectID": "REG-022-factor-models/index.html#learning-objectives",
+    "href": "REG-022-factor-models/index.html#learning-objectives",
+    "title": "22  Factor models and composite predictors",
+    "section": "",
+    "text": "Distinguish a composite score built under an emergent measurement model from a factor score estimated under a latent measurement model, and judge which model suits a given instrument.\nWrite the common factor model as a set of regressions of observed indicators on unobserved factors, and interpret loadings, communalities and unique variances.\nCarry out the decisions of an exploratory factor analysis (extraction, number of factors, rotation) and distinguish factor analysis from principal component analysis.\nSpecify a confirmatory factor model and evaluate its fit with the chi-square test and approximate fit indices.\nEstimate the reliability of a composite with coefficient alpha and omega, and explain how measurement error weakens regression coefficients and how factor models address it.",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Factor models and composite predictors</span>"
+    ]
+  },
+  {
+    "objectID": "REG-022-factor-models/index.html#summary",
+    "href": "REG-022-factor-models/index.html#summary",
+    "title": "22  Factor models and composite predictors",
+    "section": "22.2 Summary",
+    "text": "22.2 Summary\n\nA composite score adds items under an emergent measurement model; a factor score estimates a latent variable under a latent measurement model. Which model fits depends on whether the items are parts of a whole or reflections of one construct.\nThe common factor model is a set of regressions of observed indicators on unobserved factors; loadings are the regression weights, a communality is an indicator’s \\(R^2\\), and the uniqueness is the rest.\nFactor analysis explains shared variance with latent factors; principal component analysis summarizes total variance with weighted composites.\nAn exploratory analysis chooses an extraction method, a number of factors (parallel analysis and theory, not the eigenvalue-greater-than-one rule alone) and a rotation (oblique when the factors are expected to correlate).\nA confirmatory analysis fixes the structure in advance and is judged by the chi-square test, CFI, RMSEA and SRMR, and by its loadings.\nCoefficient alpha equals reliability only for equally good items; omega uses the factor loadings. Measurement error attenuates correlations and regression coefficients, and latent-variable models estimate relationships among the constructs themselves.",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Factor models and composite predictors</span>"
+    ]
+  },
+  {
+    "objectID": "REG-022-factor-models/index.html#watch",
+    "href": "REG-022-factor-models/index.html#watch",
+    "title": "22  Factor models and composite predictors",
+    "section": "22.3 Watch",
+    "text": "22.3 Watch\n\nFactor Analysis is “Proud to be a Humanities Major”\nLatent Variable Model is Two-Story House Building\nConstruct is a Constellation\nHow to Conceive Factor Modeling (lecture video)\nHow to Conceive Factor Modeling, second lecture (video)\nHow to Write up Exploratory Factor Analysis Modeling (lecture video)\nHow to Conceive Item Analysis (lecture video)",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Factor models and composite predictors</span>"
+    ]
+  },
+  {
+    "objectID": "REG-023-multilevel-regression/index.html",
+    "href": "REG-023-multilevel-regression/index.html",
+    "title": "23  Multilevel regression",
+    "section": "",
+    "text": "23.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Multilevel regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-023-multilevel-regression/index.html#learning-objectives",
+    "href": "REG-023-multilevel-regression/index.html#learning-objectives",
+    "title": "23  Multilevel regression",
+    "section": "",
+    "text": "Recognize nested data and explain how a single-level regression of nested data misleads, through dependent residuals, too-small standard errors and effects confused across levels.\nCompute and interpret the intraclass correlation, the design effect and the effective sample size from a null multilevel model.\nWrite random-intercept and random-slope models as level-1 and level-2 equations and as one combined equation, and distinguish their fixed effects from their random effects.\nChoose between grand-mean and group-mean centering, and separate within-group, between-group and contextual effects of a level-1 predictor.\nBuild a sequence of multilevel models, compare them with deviance tests and proportional reduction in variance, and report the results.",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Multilevel regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-023-multilevel-regression/index.html#summary",
+    "href": "REG-023-multilevel-regression/index.html#summary",
+    "title": "23  Multilevel regression",
+    "section": "23.2 Summary",
+    "text": "23.2 Summary\n\nStudents in the same school, patients of the same clinician and measurements of the same person are not independent. Ignoring the nesting makes standard errors of group-level effects too small; aggregating to group means confuses between-group with within-group relationships.\nThe null model splits the variance into between-group (\\(\\tau_{00}\\)) and within-group (\\(\\sigma^2\\)) parts; the intraclass correlation is the between share, and the design effect \\(1 + (\\bar n - 1)\\rho\\) measures the cost of clustering.\nA random-intercept model gives each group its own intercept; a random-slope model also gives each group its own slope. The \\(\\gamma\\)s are fixed effects; the \\(u\\)s and \\(r\\)s are random effects described by variances.\nGroup-mean centering with the group mean at level two separates the within, between and contextual effects of a level-1 predictor; grand-mean centering estimates the contextual effect directly.\nModels are built in sequence (null, level-1, level-2, random slopes and cross-level interactions), compared by deviance (with a boundary correction for variances) and summarized by conditional ICC and proportional reduction in variance.\nEmpirical Bayes predictions shrink group estimates toward the overall mean, more for small groups; the number of groups limits what a multilevel model can estimate.",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Multilevel regression</span>"
+    ]
+  },
+  {
+    "objectID": "REG-023-multilevel-regression/index.html#watch",
+    "href": "REG-023-multilevel-regression/index.html#watch",
+    "title": "23  Multilevel regression",
+    "section": "23.3 Watch",
+    "text": "23.3 Watch\n\nMultilevel Model is Trouble-solver for Regression Model\nRandom Coefficient Model is Bascule Bridge\nHow to Conceive Rationales of Multilevel Modeling (lecture video)\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)\nHow to Conceive Three-Level Modeling (lecture video)\nHow to Conceive Multilevel Logistic Modeling (lecture video)\nHow to Write up Multilevel Modeling (lecture video)",
+    "crumbs": [
+      "Part VI — Extensions and bridges",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Multilevel regression</span>"
+    ]
+  }
+]

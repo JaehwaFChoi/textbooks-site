@@ -1,0 +1,891 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction to Quantitative Research",
+    "section": "",
+    "text": "Introduction to Quantitative Research\nEDUC 6114\nHow quantitative research is planned, carried out and reported: describing data (shared with Introduction to Statistics), research ethics, design, validity and control, the literature review, problems, variables and hypotheses, experimental, quasi-experimental, correlational and survey designs, measurement quality, data preparation, choosing an analysis, and writing the proposal and report.\nAll books · ChoiFran’s Analogy",
+    "crumbs": [
+      "Introduction to Quantitative Research"
+    ]
+  },
+  {
+    "objectID": "index.html#contents",
+    "href": "index.html#contents",
+    "title": "Introduction to Quantitative Research",
+    "section": "Contents",
+    "text": "Contents\n\nPart I — Describing data (shared with IST)\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — Foundations of quantitative research\n\nQualities of quantitative research\nResearch ethics and protection of participants\nQuantitative research design, validity and control\nMastering the literature review\nResearch problems, variables and hypotheses\n\n\n\nPart III — Research designs\n\nExperimental design and validity\nQuasi-experimental and non-experimental designs\nCorrelational and causal-comparative research\nSurvey and sampling design\n\n\n\nPart IV — Measurement\n\nAssessment, measurement and testing\nMeasurement quality: validity, reliability and instruments\n\n\n\nPart V — Analysis and reporting\n\nData collection and preparation\nFrom question to analysis: inferential statistics for researchers\nWriting the research proposal and report",
+    "crumbs": [
+      "Introduction to Quantitative Research"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html",
+    "href": "IST-001-introduction-to-statistics/index.html",
+    "title": "1  Introduction to statistics",
+    "section": "",
+    "text": "1.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html#learning-objectives",
+    "href": "IST-001-introduction-to-statistics/index.html#learning-objectives",
+    "title": "1  Introduction to statistics",
+    "section": "",
+    "text": "Explain what statistics is for, and distinguish descriptive from inferential statistics.\nDefine population, sample, parameter and statistic, and compare ways of drawing a sample (convenience, simple random, stratified and cluster sampling) by the sampling error and bias each invites.\nClassify the variables in a study: variable or constant, discrete or continuous, categorical or numerical, independent or dependent, and the construct behind an operational definition.\nIdentify the level of measurement of a variable (nominal, ordinal, interval or ratio) and say what it allows.\nCompute sums with summation notation and its three simplifying rules.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html#summary",
+    "href": "IST-001-introduction-to-statistics/index.html#summary",
+    "title": "1  Introduction to statistics",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\nStatistics is the science of collecting, organizing, analyzing and presenting data; it lets us see the world more accurately by separating signal from noise and stating uncertainty honestly.\nDescriptive statistics summarize the data in hand; inferential statistics use a sample to draw conclusions about a population.\nA population is the whole group a researcher defines; a sample is a subset of it. A parameter describes a population; a statistic describes a sample. Sampling error is the natural gap between them, and it shrinks as random samples grow.\nConvenience samples are the least generalizable; simple random, stratified and cluster samples use random selection. A sampling frame that misses part of the population causes selection bias.\nVariables differ from constants; they may be discrete or continuous, categorical or numerical; in a theory they take the roles of independent and dependent variable. Constructs are measured through operational definitions and instruments.\nThe four levels of measurement (nominal, ordinal, interval, ratio) each add a property to the last, and the level decides which analyses make sense.\nSummation notation (\\(\\sum\\)) and its three rules (addition, constants, multiplying by a constant) organize the arithmetic of statistics; mind the order of operations.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-001-introduction-to-statistics/index.html#watch",
+    "href": "IST-001-introduction-to-statistics/index.html#watch",
+    "title": "1  Introduction to statistics",
+    "section": "1.3 Watch",
+    "text": "1.3 Watch\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html",
+    "href": "IST-002-data-representation/index.html",
+    "title": "2  Data representation",
+    "section": "",
+    "text": "2.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html#learning-objectives",
+    "href": "IST-002-data-representation/index.html#learning-objectives",
+    "title": "2  Data representation",
+    "section": "",
+    "text": "Explain why data are summarized in tables and graphs, and choose between an ungrouped and a grouped frequency table.\nConstruct a frequency table with cumulative, relative and cumulative relative frequencies, giving each interval’s apparent limits, real limits, width and midpoint.\nChoose and draw a graph that suits the variable’s level of measurement: a bar or pie graph, a histogram, a frequency polygon, a cumulative percent curve (ogive) or a stem-and-leaf display.\nDescribe the shape of a distribution by its symmetry, skew, kurtosis and number of peaks.\nCompute percentiles and percentile ranks from a frequency table by linear interpolation, and read them from an ogive.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html#summary",
+    "href": "IST-002-data-representation/index.html#summary",
+    "title": "2  Data representation",
+    "section": "2.2 Summary",
+    "text": "2.2 Summary\n\nA frequency distribution shows which values of a variable occur and how often; tables and graphs of it are the first step of descriptive analysis.\nA frequency table can add cumulative frequency, relative frequency and cumulative relative frequency columns; the top \\(cf\\) equals \\(n\\), and the relative frequencies add up to one.\nAn ungrouped table has one value per interval; a grouped table has ranges of equal width, named by apparent limits and bounded by real limits half a unit beyond them, with the midpoint halfway between.\nBar and pie graphs suit categories; histograms, frequency polygons and ogives suit numerical scores; a stem-and-leaf display keeps every raw score.\nA distribution’s shape is described by its symmetry, its skew (named after the tail), its kurtosis and its number of peaks.\nA percentile is a score and a percentile rank is a percentage; both can be read from an ogive or computed from a frequency table by linear interpolation, and the quartiles are the percentiles that divide a distribution into fourths.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-002-data-representation/index.html#watch",
+    "href": "IST-002-data-representation/index.html#watch",
+    "title": "2  Data representation",
+    "section": "2.3 Watch",
+    "text": "2.3 Watch\n\nFrequency Distribution is a Coin Sorter\nSymmetry is Decalcomania\nSkewness is Boa Constrictor Digesting Elephant\nKurtosis is Mountain Top Campground\nPercentile Rank is Reverse Rank\nHow to Conceive Data Representation (lecture video)\nHow to Conceive Data Representation (ChoiFran’s How video)\nTabular Display of Distribution (lecture video)\nGraphical Display of Distribution (lecture video)\nExercises and Practices: Data Representation (video)\nThoughts and Questions: Data Representation (video)",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html",
+    "href": "IST-003-central-tendency/index.html",
+    "title": "3  Measures of central tendency",
+    "section": "",
+    "text": "3.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html#learning-objectives",
+    "href": "IST-003-central-tendency/index.html#learning-objectives",
+    "title": "3  Measures of central tendency",
+    "section": "",
+    "text": "Compute the mode, the median and the mean of a set of scores, from a list or from a frequency table.\nRead and write summation notation, and distinguish the population mean (\\(\\mu\\)) from the sample mean (\\(\\bar{X}\\)).\nChoose the measures of central tendency that a variable’s level of measurement allows.\nExplain how outliers and skewed distributions affect each measure, and infer the direction of skew from the order of the mean, median and mode.\nReport central tendency in a short results paragraph that answers a descriptive research question.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html#summary",
+    "href": "IST-003-central-tendency/index.html#summary",
+    "title": "3  Measures of central tendency",
+    "section": "3.2 Summary",
+    "text": "3.2 Summary\n\nA measure of central tendency summarizes a set of scores with one typical value. The three common measures are the mode, the median and the mean.\nThe mode is the most frequent score. It works at every level of measurement but may not be unique; report every mode.\nThe median is the middle of the ordered scores, the 50th percentile (Q2). It resists outliers and needs at least ordinal data.\nThe mean is the sum of the scores divided by their number (\\(\\mu\\) for a population, \\(\\bar{X}\\) for a sample). It uses every score, needs interval or ratio data, and is pulled by extreme scores.\nIn a symmetric, unimodal distribution the three agree. In a skewed distribution the mean is pulled toward the long tail, so its position relative to the median signals the direction of skew.\nChoose and interpret the measures with the level of measurement and the distribution’s shape in mind; with skew or outliers, report the median as well as the mean.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-003-central-tendency/index.html#watch",
+    "href": "IST-003-central-tendency/index.html#watch",
+    "title": "3  Measures of central tendency",
+    "section": "3.3 Watch",
+    "text": "3.3 Watch\n\nMean is the Middle Way\nMedian is the Middle Child\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video, CFH!115 recording)\nThoughts and Questions: Univariate Statistics (video)",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html",
+    "href": "IST-004-dispersion/index.html",
+    "title": "4  Measures of dispersion",
+    "section": "",
+    "text": "4.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html#learning-objectives",
+    "href": "IST-004-dispersion/index.html#learning-objectives",
+    "title": "4  Measures of dispersion",
+    "section": "",
+    "text": "Compute the range and the interquartile range (H spread) of a set of scores, from a list or from a frequency table.\nCompute deviation scores, the sum of squares, the variance and the standard deviation, for a population and for a sample, and explain why a sample divides by \\(n - 1\\).\nExplain why the deviation scores always sum to zero and how the variance and the standard deviation get around that problem.\nChoose the measures of dispersion that a variable’s level of measurement and the presence of extreme scores allow.\nConvert raw scores to deviation scores, \\(z\\) scores and \\(T\\)-scores, and use them to compare scores from different distributions.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html#summary",
+    "href": "IST-004-dispersion/index.html#summary",
+    "title": "4  Measures of dispersion",
+    "section": "4.2 Summary",
+    "text": "4.2 Summary\n\nA measure of dispersion summarizes how spread out the scores are around their center; groups with the same mean can differ greatly in spread.\nThe range is the largest minus the smallest score: simple, but it uses only two scores and is driven by extreme ones.\nThe H spread (interquartile range), Q3 − Q1, is the range of the middle half of the scores; it ignores extreme scores and pairs with the median.\nDeviation scores (\\(X - \\mu\\)) always sum to zero, so they cannot be averaged directly; squaring them gives the sum of squares.\nThe variance is the average of the squared deviation scores (\\(SS/N\\) for a population, \\(SS/(n - 1)\\) for a sample); the standard deviation is its square root, back in the original units.\nThe variance and the standard deviation use every score and need interval or ratio data; there is no measure of dispersion for nominal data.\nA \\(z\\) score expresses a score as its number of standard deviations from the mean; \\(T\\)-scores and stanines rescale the same information for reporting.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-004-dispersion/index.html#watch",
+    "href": "IST-004-dispersion/index.html#watch",
+    "title": "4  Measures of dispersion",
+    "section": "4.3 Watch",
+    "text": "4.3 Watch\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video, CFH!117 recording)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html",
+    "href": "IST-005-normal-distributions-standard-scores/index.html",
+    "title": "5  Normal distributions and standard scores",
+    "section": "",
+    "text": "5.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html#learning-objectives",
+    "href": "IST-005-normal-distributions-standard-scores/index.html#learning-objectives",
+    "title": "5  Normal distributions and standard scores",
+    "section": "",
+    "text": "Describe the properties of a normal distribution and explain how its mean and standard deviation set its location and spread.\nConvert raw scores to \\(z\\) scores and back, and between \\(z\\) scores, \\(T\\)-scores and other standard scales.\nFind the proportion of a normally distributed variable that lies below, above or between given scores, using the standard normal table.\nFind the score that corresponds to a given percentile rank or proportion of a normal distribution.\nExplain how a linear transformation changes the mean, the standard deviation and the shape of a distribution, and why the \\(z\\) table applies only to variables that are normally distributed.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html#summary",
+    "href": "IST-005-normal-distributions-standard-scores/index.html#summary",
+    "title": "5  Normal distributions and standard scores",
+    "section": "5.2 Summary",
+    "text": "5.2 Summary\n\nA normal distribution is a symmetric, unimodal, bell-shaped, asymptotic curve, set completely by its mean and standard deviation; its mean, median and mode coincide.\nMany variables are approximately normal, and sample means tend to be normal (the central limit theorem), which is why the curve is central to statistics.\nAbout 68%, 95% and 99.7% of a normal distribution lie within one, two and three standard deviations of the mean.\nThe \\(z\\) score, \\((X - \\mu)/\\sigma\\), turns any normal variable into the standard normal distribution; it changes the mean and standard deviation but not the shape.\nThe \\(z\\) table is a universal percentile-rank table for normal variables: convert to \\(z\\), then read the area below, above or between scores; or read the \\(z\\) for a given area and convert back with \\(X = \\mu + z\\sigma\\).\nA linear transformation \\(Y = a + bX\\) moves the mean the same way, multiplies the standard deviation by \\(|b|\\) and leaves the shape unchanged; \\(T\\)-scores, IQ scores and SAT-type scores are linear transformations of \\(z\\).\n\\(z\\) scores compare scores from different distributions, but only within the meaning of each reference group.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-005-normal-distributions-standard-scores/index.html#watch",
+    "href": "IST-005-normal-distributions-standard-scores/index.html#watch",
+    "title": "5  Normal distributions and standard scores",
+    "section": "5.3 Watch",
+    "text": "5.3 Watch\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nStandard Score is Metrological Unification\nDistribution Table is Vending Machine\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video, CFH!119 recording)\nThoughts and Questions: Normal Distributions and Standard Scores (video)",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html",
+    "href": "IST-006-measures-of-association/index.html",
+    "title": "6  Measures of association",
+    "section": "",
+    "text": "6.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html#learning-objectives",
+    "href": "IST-006-measures-of-association/index.html#learning-objectives",
+    "title": "6  Measures of association",
+    "section": "",
+    "text": "Describe the direction, form and strength of the relationship between two variables from a scatter plot.\nCompute the covariance of two variables as the average of the products of their deviation scores, for a population and for a sample, and explain why its size depends on the units of measurement.\nCompute and interpret the Pearson correlation coefficient as a standardized covariance, and the coefficient of determination as the proportion of variance two variables share.\nExplain how a curved relationship, a restricted range, an extreme score, combined groups and measurement error can mislead a correlation, and why correlation does not establish causation.\nChoose a measure of association that fits the variables’ levels of measurement, and report a correlation in a short results paragraph.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html#summary",
+    "href": "IST-006-measures-of-association/index.html#summary",
+    "title": "6  Measures of association",
+    "section": "6.2 Summary",
+    "text": "6.2 Summary\n\nA measure of association describes two variables together. A scatter plot shows the direction, form and strength of their relationship before any number is computed.\nCovariance is the average of the products of deviation scores. Its sign gives the direction of the relationship, but its size depends on the units and the spread of the scores.\nThe Pearson correlation \\(r\\) is a standardized covariance, the average of the products of \\(z\\) scores. It has no units and runs from \\(-1\\) through \\(0\\) to \\(+1\\); it measures linear relationships between quantitative variables.\nThe coefficient of determination \\(r^2\\) is the proportion of variability two variables share.\nCurves, restricted ranges, extreme scores, pooled groups and measurement error can all make a correlation misleading: always look at the scatter plot.\nCorrelation is not causation. Other levels of measurement call for other measures of association, such as Spearman’s rho for ranks.",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IST-006-measures-of-association/index.html#watch",
+    "href": "IST-006-measures-of-association/index.html#watch",
+    "title": "6  Measures of association",
+    "section": "6.3 Watch",
+    "text": "6.3 Watch\n\nCovariance is Four Kingdoms War\nCovariance is Also an Average\nPearson Correlation is Standardized Covariance\nCorrelation is also an Average\nHow to Conceive Measures of Association (lecture video)\nHow to Write up Association Modeling (lecture video)\nHow to Write up Association Modeling (lecture video, Korean)\nExercise: Measures of Association (lecture video)",
+    "crumbs": [
+      "Part I — Describing data (shared with IST)",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-001-qualities-of-quantitative-research/index.html",
+    "href": "IQR-001-qualities-of-quantitative-research/index.html",
+    "title": "7  Qualities of quantitative research",
+    "section": "",
+    "text": "7.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Qualities of quantitative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-001-qualities-of-quantitative-research/index.html#learning-objectives",
+    "href": "IQR-001-qualities-of-quantitative-research/index.html#learning-objectives",
+    "title": "7  Qualities of quantitative research",
+    "section": "",
+    "text": "Define research as a systematic process of collecting and analyzing data for a purpose, distinguish a research article from a newspaper article, and contrast quantitative with qualitative research.\nDescribe the steps of systematic research, from identifying a problem to drawing conclusions.\nDistinguish internal validity (how well a causal conclusion holds) from external validity (how far a conclusion generalizes), and pose the questions a critic would ask about each.\nDistinguish internal reliability (consistency within a study) from external reliability (replicability of the whole study).\nExplain why reliability is a prerequisite for validity but does not guarantee it.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Qualities of quantitative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-001-qualities-of-quantitative-research/index.html#summary",
+    "href": "IQR-001-qualities-of-quantitative-research/index.html#summary",
+    "title": "7  Qualities of quantitative research",
+    "section": "7.2 Summary",
+    "text": "7.2 Summary\n\nResearch is a systematic process of collecting and analyzing data for a purpose; its rationale is part of the definition, and its systematic steps set it apart from news reporting.\nGood research has three qualities: it is systematic, valid and reliable.\nSystematic research moves from a problem through a literature review (and a hypothesis or research question) to data collection, analysis and conclusions.\nValidity is the degree to which conclusions can be justified. Internal validity concerns causal conclusions; external validity concerns generalizability to other people, settings and times.\nReliability is consistency. Internal reliability concerns consistent procedures within a study; external reliability is replicability of the whole study.\nReliability is a prerequisite for validity, but it does not guarantee it.\nQuantitative research answers questions with numerical data and statistics; qualitative research studies words, observations and contexts in depth.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Qualities of quantitative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-001-qualities-of-quantitative-research/index.html#watch",
+    "href": "IQR-001-qualities-of-quantitative-research/index.html#watch",
+    "title": "7  Qualities of quantitative research",
+    "section": "7.3 Watch",
+    "text": "7.3 Watch\n\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nQualities of Quantitative Research (lecture presentation video)",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Qualities of quantitative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-002-research-ethics/index.html",
+    "href": "IQR-002-research-ethics/index.html",
+    "title": "8  Research ethics and protection of participants",
+    "section": "",
+    "text": "8.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Research ethics and protection of participants</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-002-research-ethics/index.html#learning-objectives",
+    "href": "IQR-002-research-ethics/index.html#learning-objectives",
+    "title": "8  Research ethics and protection of participants",
+    "section": "",
+    "text": "Explain the three ethical principles of research with human participants (respect for persons, beneficence and justice) and trace the main rules of research ethics back to them.\nDescribe what informed consent requires, how assent and parental permission work for minors, and when deception is acceptable and how debriefing repairs it.\nDistinguish confidentiality from anonymity, and apply basic data-protection steps, including checking whether small groups in a data set or report make participants identifiable.\nDescribe the role of an institutional review board, the general levels of review, and the additional protections that apply to research in schools.\nRecognize research misconduct (fabrication, falsification, plagiarism) and questionable research practices (selective reporting, \\(p\\)-hacking), and explain how they damage the research record.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Research ethics and protection of participants</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-002-research-ethics/index.html#summary",
+    "href": "IQR-002-research-ethics/index.html#summary",
+    "title": "8  Research ethics and protection of participants",
+    "section": "8.2 Summary",
+    "text": "8.2 Summary\n\nResearch ethics rests on three principles: respect for persons (informed consent), beneficence (minimizing risk relative to benefit) and justice (fair selection of participants).\nInformed consent needs information, comprehension and voluntariness; minors need parental permission and their own assent.\nAnonymity means no one can link data to a person; confidentiality means the researcher can but will not. Combinations of background answers can identify people in small groups, so data are de-identified and small cells suppressed.\nDeception is acceptable only when necessary and low in risk, and is followed by debriefing.\nAn institutional review board approves research before it begins, at exempt, expedited or full-board level depending mainly on risk; schools add their own approvals and record protections.\nFabrication, falsification and plagiarism are misconduct; selective reporting and \\(p\\)-hacking distort the research record, and preregistration and complete reporting guard against them.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Research ethics and protection of participants</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-003-research-design-validity-control/index.html",
+    "href": "IQR-003-research-design-validity-control/index.html",
+    "title": "9  Quantitative research design, validity and control",
+    "section": "",
+    "text": "9.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Quantitative research design, validity and control</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-003-research-design-validity-control/index.html#learning-objectives",
+    "href": "IQR-003-research-design-validity-control/index.html#learning-objectives",
+    "title": "9  Quantitative research design, validity and control",
+    "section": "",
+    "text": "Explain the purpose of a research design: a plan for answering research questions in a systematic, reliable and valid way.\nDefine a spurious effect (the influence of extraneous or confounding variables) and explain how failing to control it threatens internal and external validity.\nDescribe the four methods of control (holding factors constant, building them into the design, randomization and statistical control) and weigh what each gains and costs.\nDistinguish a random process from mere uncertainty, and random sampling (which serves external validity) from random assignment (which serves internal validity).\nExplain why random assignment balances groups only when enough participants are assigned, and why the randomized controlled design is both the gold standard and expensive.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Quantitative research design, validity and control</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-003-research-design-validity-control/index.html#summary",
+    "href": "IQR-003-research-design-validity-control/index.html#summary",
+    "title": "9  Quantitative research design, validity and control",
+    "section": "9.2 Summary",
+    "text": "9.2 Summary\n\nA research design is the blueprint for answering research questions in a systematic, reliable and valid way; its main work is protecting validity.\nA spurious effect is the influence on the dependent variable of a variable other than the independent variable of interest (an extraneous or confounding variable). Uncontrolled, it weakens internal and sometimes external validity.\nThere are four methods of control: holding factors constant (gains internal validity, costs generalizability), building factors into the design (accounts for them, costs simplicity), randomization, and statistical control.\nA random process has known outcomes and known probabilities; uncertainty does not.\nRandom sampling serves external validity; random assignment serves internal validity.\nRandom assignment makes groups equivalent on measured and unmeasured characteristics, but only with enough participants; the randomized controlled design is the gold standard and expensive.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Quantitative research design, validity and control</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-003-research-design-validity-control/index.html#watch",
+    "href": "IQR-003-research-design-validity-control/index.html#watch",
+    "title": "9  Quantitative research design, validity and control",
+    "section": "9.3 Watch",
+    "text": "9.3 Watch\n\nInternal and External Validity is a Car Tested on the Track and on the Road\nConfounding Variable is the Tutor Who Came with the New Textbook\nRandom Assignment is Drawing Team Names from a Hat\nQuantitative Research Design, Validity, and Control (lecture presentation video)",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Quantitative research design, validity and control</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-004-literature-review/index.html",
+    "href": "IQR-004-literature-review/index.html",
+    "title": "10  Mastering the literature review",
+    "section": "",
+    "text": "10.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Mastering the literature review</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-004-literature-review/index.html#learning-objectives",
+    "href": "IQR-004-literature-review/index.html#learning-objectives",
+    "title": "10  Mastering the literature review",
+    "section": "",
+    "text": "Explain what a literature review does for a study: it supports the significance and novelty of the research question, justifies the hypothesis and the factors involved, and justifies the instruments.\nPlan a search: choose keywords, reliable sources and databases, and distinguish primary from secondary sources.\nEvaluate individual studies critically: their consistency, the validity and reliability of their measures, their generalizability and replicability, and their limitations.\nSynthesize a body of literature rather than summarize it: group sources into categories, identify conflicts and consistent patterns, and state the gap a new study fills.\nOrganize and write a literature review, and cite its sources properly.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Mastering the literature review</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-004-literature-review/index.html#summary",
+    "href": "IQR-004-literature-review/index.html#summary",
+    "title": "10  Mastering the literature review",
+    "section": "10.2 Summary",
+    "text": "10.2 Summary\n\nA literature review backs up a study’s claims: the significance and novelty of its question, the reasoning behind its hypothesis and factors, and the choice of its instruments.\nA search starts from keywords and their synonyms, uses reliable scholarly sources found through academic databases, and aims to find every relevant, up-to-date study.\nPrimary sources report original work; secondary sources describe others’ work. Rely on and cite primary sources.\nAn annotated bibliography summarizes and evaluates each source; sources are then grouped into categories.\nEach study is critiqued for consistency, measures, validity, generalizability, replicability and limitations.\nSynthesis, not summary, is the heart of a review: it identifies conflicts, patterns and the gap a new study fills.\nWrite the review by idea, from broad to narrow, and credit every source (APA style in education and psychology).",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Mastering the literature review</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-004-literature-review/index.html#watch",
+    "href": "IQR-004-literature-review/index.html#watch",
+    "title": "10  Mastering the literature review",
+    "section": "10.3 Watch",
+    "text": "10.3 Watch\n\nMastering the Literature Review (lecture presentation video)",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Mastering the literature review</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-005-problems-variables-hypotheses/index.html",
+    "href": "IQR-005-problems-variables-hypotheses/index.html",
+    "title": "11  Research problems, variables and hypotheses",
+    "section": "",
+    "text": "11.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Research problems, variables and hypotheses</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-005-problems-variables-hypotheses/index.html#learning-objectives",
+    "href": "IQR-005-problems-variables-hypotheses/index.html#learning-objectives",
+    "title": "11  Research problems, variables and hypotheses",
+    "section": "",
+    "text": "Identify a research problem worth studying and evaluate its value by its intellectual merit and its broad impact.\nWrite a research statement and distinguish it from a research question and a research hypothesis; translate a research hypothesis into statistical hypotheses.\nClassify the characteristics in a study as constants or variables, and the variables as categorical (including dichotomous) or numerical (discrete or continuous).\nIdentify the independent, dependent, extraneous, mediating and moderating variables in a study.\nWrite an operational definition for a construct and explain why the validity of the instrument decides the quality of the data.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Research problems, variables and hypotheses</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-005-problems-variables-hypotheses/index.html#summary",
+    "href": "IQR-005-problems-variables-hypotheses/index.html#summary",
+    "title": "11  Research problems, variables and hypotheses",
+    "section": "11.2 Summary",
+    "text": "11.2 Summary\n\nResearch starts with a problem: something wrong that matters to someone and can be addressed. Its value is judged by intellectual merit (academic novelty) and broad impact (practical use).\nA research statement says what the study will do, first in one sentence of fewer than 30 words. A research question asks; a research hypothesis must state the expected relationship between variables.\nStatistical hypotheses (\\(H_0\\) and \\(H_1\\)) restate a research hypothesis as claims about population values that a test can decide.\nA variable takes different values in a study; a constant takes one. Variables are categorical (including dichotomous) or numerical (discrete or continuous).\nThe independent variable influences the dependent variable; extraneous variables compete with it, mediating variables carry its effect, and moderating variables change its strength.\nAn operational definition turns a construct into numbers through an instrument. The validity of the instrument decides the quality of the data and of every conclusion drawn from them.",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Research problems, variables and hypotheses</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-005-problems-variables-hypotheses/index.html#watch",
+    "href": "IQR-005-problems-variables-hypotheses/index.html#watch",
+    "title": "11  Research problems, variables and hypotheses",
+    "section": "11.3 Watch",
+    "text": "11.3 Watch\n\nIV and DV Identification is Paternity Confirmation\nIdentifying Research Problems, Variables, and Hypotheses (lecture presentation video)",
+    "crumbs": [
+      "Part II — Foundations of quantitative research",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Research problems, variables and hypotheses</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-006-experimental-design/index.html",
+    "href": "IQR-006-experimental-design/index.html",
+    "title": "12  Experimental design and validity",
+    "section": "",
+    "text": "12.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Experimental design and validity</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-006-experimental-design/index.html#learning-objectives",
+    "href": "IQR-006-experimental-design/index.html#learning-objectives",
+    "title": "12  Experimental design and validity",
+    "section": "",
+    "text": "Define an experiment, an experimental (independent) variable and an experimental design, and read a design written in the notation of random assignment, treatment and observation.\nExplain internal, external, construct and statistical conclusion validity, and state the three conditions needed before one variable can be said to cause another.\nIdentify the threats to internal validity (history, maturation, regression toward the mean, mortality, testing, instrumentation and selection bias) in a described study, and explain how random assignment and a control group protect against them.\nCompare the posttest-only, pretest–posttest, Solomon four-group, factorial and repeated-measures designs, and choose one that fits a research question and its practical limits.\nInterpret the results of an experiment by comparing group averages, name the analysis that matches the design, and write up the result with its design.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Experimental design and validity</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-006-experimental-design/index.html#summary",
+    "href": "IQR-006-experimental-design/index.html#summary",
+    "title": "12  Experimental design and validity",
+    "section": "12.2 Summary",
+    "text": "12.2 Summary\n\nAn experiment deliberately manipulates at least one independent variable; the experimental design arranges the groups, the assignment and the observations, written with \\(R\\), \\(X\\) and \\(O\\).\nInternal validity is the tenability of the causal conclusion; external validity is its generality; construct validity concerns the measures; statistical conclusion validity concerns the analysis.\nA causal claim needs a relationship, the right time order and no alternative explanation; confounding variables are the alternative explanations.\nHistory, maturation, regression toward the mean, mortality, testing, instrumentation and selection bias each can mimic a treatment effect.\nRandom assignment equates groups on average, better with larger groups; with a control group it protects against most threats.\nPosttest-only, pretest–posttest, Solomon four-group, factorial and repeated-measures designs trade simplicity, information and cost.\nResults are read by comparing group averages, with the test that fits the design.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Experimental design and validity</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-006-experimental-design/index.html#watch",
+    "href": "IQR-006-experimental-design/index.html#watch",
+    "title": "12  Experimental design and validity",
+    "section": "12.3 Watch",
+    "text": "12.3 Watch\n\nExperiment is Kidnapping\nExperimental Design and Validity (lecture video)\nExperimental Design and Validity (lecture note overview video)\nHow to Conceive Threats in Experimental Design (lecture video)",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Experimental design and validity</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-007-quasi-and-non-experimental-designs/index.html",
+    "href": "IQR-007-quasi-and-non-experimental-designs/index.html",
+    "title": "13  Quasi-experimental and non-experimental designs",
+    "section": "",
+    "text": "13.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Quasi-experimental and non-experimental designs</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-007-quasi-and-non-experimental-designs/index.html#learning-objectives",
+    "href": "IQR-007-quasi-and-non-experimental-designs/index.html#learning-objectives",
+    "title": "13  Quasi-experimental and non-experimental designs",
+    "section": "",
+    "text": "Distinguish quasi-experimental research from true experimental and non-experimental research, and explain why the lack of random assignment weakens causal claims.\nDescribe the posttest-only and pretest–posttest nonequivalent control group designs, time series designs and single-subject (A-B and A-B-A) designs, and choose among them for a given situation.\nExplain how a pretest or background variable can be used for statistical control of pre-existing group differences, and interpret an adjusted group difference.\nClassify non-experimental studies as ex post facto, correlational or causal-comparative, and distinguish census, cross-sectional, longitudinal, panel, trend and cohort data collection.\nApply the main guidelines for survey items, response rates and missing data when a non-experimental study collects data by questionnaire or interview.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Quasi-experimental and non-experimental designs</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-007-quasi-and-non-experimental-designs/index.html#summary",
+    "href": "IQR-007-quasi-and-non-experimental-designs/index.html#summary",
+    "title": "13  Quasi-experimental and non-experimental designs",
+    "section": "13.2 Summary",
+    "text": "13.2 Summary\n\nQuasi-experiments assign treatments to intact groups without random assignment; they are practical but threaten internal and external validity.\nThe posttest-only nonequivalent control group design is weak; adding a pretest shows where groups started and allows statistical control.\nStatistical control compares groups as if they started alike, but only on variables that were measured.\nTime series designs reveal trajectories and lasting effects; a control group checks natural growth and outside events.\nSingle-subject A-B-A designs separate a treatment effect from natural change better than A-B designs.\nNon-experimental research observes variables without manipulation: ex post facto, correlational and causal-comparative studies; surveys are a data-collection method usable in any design.\nCensus, cross-sectional, longitudinal, panel, trend and cohort designs differ in whom they measure and when.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Quasi-experimental and non-experimental designs</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-007-quasi-and-non-experimental-designs/index.html#watch",
+    "href": "IQR-007-quasi-and-non-experimental-designs/index.html#watch",
+    "title": "13  Quasi-experimental and non-experimental designs",
+    "section": "13.3 Watch",
+    "text": "13.3 Watch\n\nConfounding Variable is the Tutor Who Came with the New Textbook\nQuasi-Experimental Design (lecture video)\nQuasi-Experimental Design (lecture note overview video)\nNon-Experimental Design (lecture video)\nNon-Experimental Design (lecture note overview video)",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Quasi-experimental and non-experimental designs</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-014-correlational-causal-comparative/index.html",
+    "href": "IQR-014-correlational-causal-comparative/index.html",
+    "title": "14  Correlational and causal-comparative research",
+    "section": "",
+    "text": "14.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Correlational and causal-comparative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-014-correlational-causal-comparative/index.html#learning-objectives",
+    "href": "IQR-014-correlational-causal-comparative/index.html#learning-objectives",
+    "title": "14  Correlational and causal-comparative research",
+    "section": "",
+    "text": "Distinguish correlational, causal-comparative and experimental research by whether the researcher manipulates the independent variable and whether a theory names the independent and dependent variables.\nExplain why a correlation does not establish causation, and name the rival explanations for an observed relationship: a common cause, reverse causation, indirect paths and chance.\nIdentify the main threats to causal conclusions in non-experimental designs (third variables, reverse causation and selection) and describe the controls that reduce them: matching, homogeneous groups, stratification and statistical control.\nChoose an analysis for a correlational or causal-comparative question and interpret a relationship before and after a third variable is controlled.\nWrite conclusions from non-experimental data with causal language that matches the design, stating its limits.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Correlational and causal-comparative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-014-correlational-causal-comparative/index.html#summary",
+    "href": "IQR-014-correlational-causal-comparative/index.html#summary",
+    "title": "14  Correlational and causal-comparative research",
+    "section": "14.2 Summary",
+    "text": "14.2 Summary\n\nCorrelational and causal-comparative designs are ex post facto: they study variables as they already occur, with no manipulation and no assignment, trading internal validity for feasibility.\nCorrelational research describes or uses relationships (relationship and prediction studies); causal-comparative research compares existing groups on an outcome, with a theory naming the independent and dependent variables.\nA correlation fits several causal stories: \\(X\\) causes \\(Y\\), \\(Y\\) causes \\(X\\), both, indirect paths, a common cause (spurious correlation) or chance.\nThe main threats are third variables, reverse causation and selection; matching, homogeneous groups, stratification and statistical control reduce them, but only for confounders that were measured.\nA common cause alone can produce a strong correlation; controlling it can make the relationship vanish (foot length and reading) or shrink (preschool and reading).\nFindings are reported in the language of association, with the controls used and the rival explanations that remain.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Correlational and causal-comparative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-014-correlational-causal-comparative/index.html#watch",
+    "href": "IQR-014-correlational-causal-comparative/index.html#watch",
+    "title": "14  Correlational and causal-comparative research",
+    "section": "14.3 Watch",
+    "text": "14.3 Watch\n\nCorrelation and Causation is the Rooster and the Sunrise\nNon-experimental Design (lecture presentation video; ex post facto, correlational and causal-comparative research in the first eleven minutes)",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Correlational and causal-comparative research</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-008-survey-and-sampling-design/index.html",
+    "href": "IQR-008-survey-and-sampling-design/index.html",
+    "title": "15  Survey and sampling design",
+    "section": "",
+    "text": "15.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Survey and sampling design</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-008-survey-and-sampling-design/index.html#learning-objectives",
+    "href": "IQR-008-survey-and-sampling-design/index.html#learning-objectives",
+    "title": "15  Survey and sampling design",
+    "section": "",
+    "text": "Explain why survey design decides data quality, and apply the guidelines for writing questionnaire items and choosing item formats.\nCompute and interpret a response rate and response quality, and evaluate ways of handling nonresponse, incomplete or dishonest responses and missing data.\nDistinguish random sampling from random assignment, and sampling variation and sampling error from sampling bias.\nDescribe simple random, stratified, cluster, multistage and systematic sampling, and choose a design using the criteria of goal orientation, measurability, practicality and economy.\nExplain the factors that determine sample size, including power, effect size, model complexity and the risk of an overly powerful study.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Survey and sampling design</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-008-survey-and-sampling-design/index.html#summary",
+    "href": "IQR-008-survey-and-sampling-design/index.html#summary",
+    "title": "15  Survey and sampling design",
+    "section": "15.2 Summary",
+    "text": "15.2 Summary\n\nA survey is a data-collection method; its design decides the quality of the data and so the validity of the study.\nGood items are relevant, clear, single-concept, neutral, short and simple, with exhaustive options; pilot the questionnaire.\nResponse rate counts returns, response quality counts completeness; nonresponse, incomplete and dishonest answers and missing data must be examined, not assumed away.\nRandom sampling serves external validity; random assignment serves internal validity.\nSampling variation and sampling error come from chance and shrink with sample size; sampling bias comes from the method and does not.\nSimple random, stratified, cluster, multistage and systematic sampling trade representativeness against practicality, guided by goal orientation, measurability, practicality and economy.\nSample size balances power and effect size against cost and the risk of an overly powerful study.",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Survey and sampling design</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-008-survey-and-sampling-design/index.html#watch",
+    "href": "IQR-008-survey-and-sampling-design/index.html#watch",
+    "title": "15  Survey and sampling design",
+    "section": "15.3 Watch",
+    "text": "15.3 Watch\n\nRandom Sampling is the Business of the Office of Registrar\nSurvey Design (lecture video)\nSurvey Design (lecture note overview video)\nSampling Design (lecture video)\nSampling Design (lecture note overview video)",
+    "crumbs": [
+      "Part III — Research designs",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Survey and sampling design</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-009-assessment-measurement-testing/index.html",
+    "href": "IQR-009-assessment-measurement-testing/index.html",
+    "title": "16  Assessment, measurement and testing",
+    "section": "",
+    "text": "16.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Assessment, measurement and testing</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-009-assessment-measurement-testing/index.html#learning-objectives",
+    "href": "IQR-009-assessment-measurement-testing/index.html#learning-objectives",
+    "title": "16  Assessment, measurement and testing",
+    "section": "",
+    "text": "Describe the history of testing through its key figures and turning points.\nDistinguish assessment, measurement and testing, a variable from data, and an emergent from a latent measurement model.\nCompare what different kinds of tests measure (achievement, personality, aptitude, ability, vocation) and why each is used (selection, placement, diagnosis, hypothesis testing, classification).\nCompute item scores, total scores and scale scores from an item-score table, and interpret them in a norm-referenced and a criterion-referenced way.\nExplain the constraints on using assessments, including context, misuse and the role of reliability and validity.",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Assessment, measurement and testing</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-009-assessment-measurement-testing/index.html#summary",
+    "href": "IQR-009-assessment-measurement-testing/index.html#summary",
+    "title": "16  Assessment, measurement and testing",
+    "section": "16.2 Summary",
+    "text": "16.2 Summary\n\nTesting runs from ancient Chinese civil-service examinations through Galton and the founders, wartime group testing, computers and the internet.\nMeasurement is the systematic assignment of numbers to attributes; assessment gathers and interprets evidence; a test samples behavior under defined conditions.\nWe test for selection, placement, diagnosis, hypothesis testing and classification, and we measure achievement, aptitude, ability, personality and vocation.\nPsychological attributes are latent; scaling them assumes a continuum and raises questions of order, distance and origin.\nEmergent models build the construct from its parts; latent models treat observed scores as true score plus error.\nItem scores sum to total scores; scale scores and cut scores make them interpretable, in a norm-referenced or a criterion-referenced way.\nScores must be read in context and can be misused; reliability and validity (Measurement quality: validity, reliability and instruments) judge their quality.",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Assessment, measurement and testing</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-009-assessment-measurement-testing/index.html#watch",
+    "href": "IQR-009-assessment-measurement-testing/index.html#watch",
+    "title": "16  Assessment, measurement and testing",
+    "section": "16.3 Watch",
+    "text": "16.3 Watch\n\nTrinity of Assessment\nTest is Inferential Statistics\nAssessment Literacy is 5th Grade\nHow to Conceive Assessment, Measurement, and Testing (lecture video)\nAssessment, Measurement, and Testing (lecture note overview video)",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Assessment, measurement and testing</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-010-measurement-quality/index.html",
+    "href": "IQR-010-measurement-quality/index.html",
+    "title": "17  Measurement quality: validity, reliability and instruments",
+    "section": "",
+    "text": "17.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Measurement quality: validity, reliability and instruments</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-010-measurement-quality/index.html#learning-objectives",
+    "href": "IQR-010-measurement-quality/index.html#learning-objectives",
+    "title": "17  Measurement quality: validity, reliability and instruments",
+    "section": "",
+    "text": "Trace the measurement chain from a construct to the interpretation and use of a score, and explain where reliability and validity enter it.\nDefine reliability in classical test theory (\\(X = T + E\\)), distinguish test-retest, parallel-forms, internal-consistency and inter-rater evidence, and compute coefficient alpha, a split-half coefficient, a test-retest correlation and an index of rater agreement.\nCompute the standard error of measurement, build a score band around an observed score, and explain why reliability limits validity.\nDescribe validity as an argument about the interpretation and use of scores, built from evidence based on content, response processes, internal structure, relations to other variables and consequences, and relate it to the older content, criterion and construct vocabulary.\nChoose, adapt or write an instrument, including attitude (Likert, Thurstone and Guttman) items that follow sound writing guidelines, and reverse code negatively worded items.",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Measurement quality: validity, reliability and instruments</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-010-measurement-quality/index.html#summary",
+    "href": "IQR-010-measurement-quality/index.html#summary",
+    "title": "17  Measurement quality: validity, reliability and instruments",
+    "section": "17.2 Summary",
+    "text": "17.2 Summary\n\nA score is the end of a chain from construct to interpretation and use. Reliability asks whether scores are consistent across replications; validity asks whether evidence and theory support an interpretation of the scores for a use.\nIn classical test theory \\(X = T + E\\), and reliability is the share of observed-score variance that is true-score variance. It is estimated by test-retest, parallel-forms, internal-consistency (split-half, coefficient alpha, KR-20) and inter-rater evidence, each counting different error.\nIn the worked example, alpha was .84, the two-week test-retest correlation .87 and the SEM 1.53 points; reverse coding and item analysis mattered.\nThe SEM turns one score into a band; reliability depends on the group and conditions, and raising it means more and better items, standard conditions and consistent scoring.\nReliability limits validity, but high reliability does not guarantee it: a measure can be consistently wrong.\nValidity is an argument about interpretation and use, built from evidence based on content, response processes, internal structure, relations to other variables and consequences, and grounded in a theory of the construct; it depends on context and can change over time.\nNon-cognitive instruments measure typical performance by self-report; Thurstone, Likert and Guttman scaling differ in rigor and cost, and attitude statements must be clear, single-minded, present-tense opinions that spread respondents across the continuum.",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Measurement quality: validity, reliability and instruments</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-010-measurement-quality/index.html#watch",
+    "href": "IQR-010-measurement-quality/index.html#watch",
+    "title": "17  Measurement quality: validity, reliability and instruments",
+    "section": "17.3 Watch",
+    "text": "17.3 Watch\n\nValidity of Tool, Knife is Innocent\nReliability is Image Stabilizer\nStandard Error of Measurement is also an Average\nHow to Conceive Reliability Modeling (lecture video)\nHow to Conceive Reliability Modeling, Part 1 (lecture video, Korean)\nHow to Conceive Reliability Modeling, Part 2 (lecture video, Korean)\nHow to Conceive Validity (lecture video)\nHow to Conceive Writing Noncognitive Items (lecture video)",
+    "crumbs": [
+      "Part IV — Measurement",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Measurement quality: validity, reliability and instruments</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-013-data-collection-preparation/index.html",
+    "href": "IQR-013-data-collection-preparation/index.html",
+    "title": "18  Data collection and preparation",
+    "section": "",
+    "text": "18.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Data collection and preparation</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-013-data-collection-preparation/index.html#learning-objectives",
+    "href": "IQR-013-data-collection-preparation/index.html#learning-objectives",
+    "title": "18  Data collection and preparation",
+    "section": "",
+    "text": "Build a codebook for an instrument: variable names, labels, codes and their levels of measurement, legal ranges, missing-value codes and reverse-keyed items.\nScreen a data file for duplicate cases, double-entry disagreements, undeclared missing codes and impossible values, and document every change in a cleaning log.\nDescribe the three missing-data mechanisms (MCAR, MAR and MNAR) in plain terms, compare listwise and pairwise deletion, and explain why mean substitution is a poor remedy and what multiple imputation does instead.\nDetect outliers with \\(z\\) scores and boxplot fences, decide what to do with each one, and report how much the results depend on it.\nReverse-score negatively worded items and form scale scores with a rule, fixed in advance, for items left unanswered.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Data collection and preparation</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-013-data-collection-preparation/index.html#summary",
+    "href": "IQR-013-data-collection-preparation/index.html#summary",
+    "title": "18  Data collection and preparation",
+    "section": "18.2 Summary",
+    "text": "18.2 Summary\n\nA codebook, written before data entry, records each variable’s name, label, codes, level of measurement, legal range, missing-value code and direction.\nDouble entry with resolution against the original forms catches most typing errors; online data need their own checks for duplicates and implausible answers.\nScreening checks cases, missing codes, legal ranges, plausibility and distributions; every change goes into a cleaning log, and the raw file is never overwritten.\nMissing data are MCAR, MAR or MNAR depending on whether missingness is unrelated to anything, related to measured variables, or related to the missing values themselves; the data cannot prove which.\nListwise deletion loses cases, pairwise deletion mixes subsets, and mean substitution shrinks the variance and weakens correlations; multiple imputation fills each gap several times and keeps the uncertainty.\nOutliers are flagged by \\(z\\) scores or boxplot fences, then checked: errors are corrected, impossible values set to missing, genuine values kept and their influence reported.\nNegatively worded items are reversed before scale scores are formed, by a rule for unanswered items fixed in advance.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Data collection and preparation</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-013-data-collection-preparation/index.html#watch",
+    "href": "IQR-013-data-collection-preparation/index.html#watch",
+    "title": "18  Data collection and preparation",
+    "section": "18.3 Watch",
+    "text": "18.3 Watch\n\nOutlier is the Odd Month on a Household Budget",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Data collection and preparation</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-011-question-to-analysis/index.html",
+    "href": "IQR-011-question-to-analysis/index.html",
+    "title": "19  From question to analysis: inferential statistics for researchers",
+    "section": "",
+    "text": "19.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>From question to analysis: inferential statistics for researchers</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-011-question-to-analysis/index.html#learning-objectives",
+    "href": "IQR-011-question-to-analysis/index.html#learning-objectives",
+    "title": "19  From question to analysis: inferential statistics for researchers",
+    "section": "",
+    "text": "Explain why researchers analyze data with statistical models: to separate signal from noise, at the descriptive, inferential, predictive and generative levels.\nTranslate a research question into an analysis by naming its purpose, its variables with their levels of measurement, and whether its groups are independent or related, and select the matching analysis from the decision table.\nCheck the assumptions of a chosen analysis and decide what to do when they fail, including when to use a rank-based alternative.\nReport an effect size and a confidence interval alongside every \\(p\\) value, and explain why \\(p\\) alone is not enough.\nPlan the sample size of a study with a power analysis before collecting data.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>From question to analysis: inferential statistics for researchers</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-011-question-to-analysis/index.html#summary",
+    "href": "IQR-011-question-to-analysis/index.html#summary",
+    "title": "19  From question to analysis: inferential statistics for researchers",
+    "section": "19.2 Summary",
+    "text": "19.2 Summary\n\nStatistical models separate signal from noise; most of the tests in introductory statistics are special cases of the regression model, the gateway to more advanced models.\nModels serve different purposes: descriptive, inferential, predictive, generative and evolutionary. Most research questions in this book are descriptive and inferential.\nA research question points to its analysis through its purpose, its variables and their levels of measurement, and whether its groups are independent or related; the decision table links each case to the statistics Unit that teaches it.\nEvery analysis has assumptions. Check them, choose a robust or rank-based alternative when they fail badly, and report what was found and done.\nReport an effect size and a confidence interval with every \\(p\\) value: in the worked example, \\(d\\) = 0.91 with an interval from 0.12 to 1.68 showed how imprecise a small study is.\nPlan the sample size before collecting data: a medium effect needs about 64 per group for power .80 in a two-group comparison.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>From question to analysis: inferential statistics for researchers</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-011-question-to-analysis/index.html#watch",
+    "href": "IQR-011-question-to-analysis/index.html#watch",
+    "title": "19  From question to analysis: inferential statistics for researchers",
+    "section": "19.3 Watch",
+    "text": "19.3 Watch\n\nLevel of Measurement is Measuring Running\nAssumption Testing is an Ethics Exam\nHow to Conceive Modeling (lecture video)",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>From question to analysis: inferential statistics for researchers</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-012-proposal-and-report/index.html",
+    "href": "IQR-012-proposal-and-report/index.html",
+    "title": "20  Writing the research proposal and report",
+    "section": "",
+    "text": "20.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Writing the research proposal and report</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-012-proposal-and-report/index.html#learning-objectives",
+    "href": "IQR-012-proposal-and-report/index.html#learning-objectives",
+    "title": "20  Writing the research proposal and report",
+    "section": "",
+    "text": "Describe the sections of a quantitative research proposal and of a research report (title, abstract, introduction and problem, literature review, method, results, discussion, references) and what each must do.\nExplain what changes when a proposal becomes a report, and revise a proposal passage into a report passage.\nWrite research questions and statistical hypotheses that match a planned model, including nested regression models, effects “above and beyond” other predictors, moderation and mediation.\nWrite a results section in APA style, with every statistic computed and reported completely (descriptive statistics, test statistic, degrees of freedom, exact \\(p\\), effect size and confidence interval), and build a table and a figure that support it.\nIdentify and correct common errors in proposals and reports.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Writing the research proposal and report</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-012-proposal-and-report/index.html#summary",
+    "href": "IQR-012-proposal-and-report/index.html#summary",
+    "title": "20  Writing the research proposal and report",
+    "section": "20.2 Summary",
+    "text": "20.2 Summary\n\nA proposal describes a study to be done; a report describes a study that was done. They share a structure: title, abstract, introduction and problem, literature review, method, results, discussion and references.\nThe method must let readers judge and repeat the study; the results report findings without interpretation; the discussion interprets them, states limitations and does not claim more than the design allows.\nFrom proposal to report: future tense becomes past tense, deviations and dropouts are reported, results and discussion are added, and unplanned analyses are labeled exploratory.\nResearch questions and hypotheses must match the model: overall fit, one predictor’s effect, effects above and beyond other predictors (nested models), moderation and mediation each have their own hypothesis and test.\nIn APA style, each test is reported with its degrees of freedom, exact \\(p\\), effect size and confidence interval; in the worked example, t(20) = 3.53, \\(p\\) = .002, d = 1.51.\nTables and figures are numbered, titled and referred to in the text, and figures of means show their uncertainty.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Writing the research proposal and report</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-012-proposal-and-report/index.html#watch",
+    "href": "IQR-012-proposal-and-report/index.html#watch",
+    "title": "20  Writing the research proposal and report",
+    "section": "20.3 Watch",
+    "text": "20.3 Watch\n\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video, Korean)",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Writing the research proposal and report</span>"
+    ]
+  }
+]
