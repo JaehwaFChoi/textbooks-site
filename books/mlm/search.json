@@ -57,7 +57,7 @@
     "href": "MLM-001-why-multilevel/index.html#watch",
     "title": "1  Why multilevel models?",
     "section": "1.3 Watch",
-    "text": "1.3 Watch\n\nMultilevel Model is Trouble-solver for Regression Model\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)",
+    "text": "1.3 Watch\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why multilevel models?</span>"
@@ -222,7 +222,7 @@
     "href": "MLM-005-two-level-model/index.html#watch",
     "title": "5  Elements of the two-level model",
     "section": "5.3 Watch",
-    "text": "5.3 Watch\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "text": "5.3 Watch\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Elements of the two-level model</span>"
@@ -266,7 +266,7 @@
     "href": "MLM-006-estimation-inference/index.html#watch",
     "title": "6  Estimation and inference",
     "section": "6.3 Watch",
-    "text": "6.3 Watch\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance",
+    "text": "6.3 Watch\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Estimation and inference</span>"
@@ -442,7 +442,7 @@
     "href": "MLM-010-model-building/index.html#watch",
     "title": "10  Model building, comparison and explained variance",
     "section": "10.3 Watch",
-    "text": "10.3 Watch\n\nOccam’s Razor is Minimalism\nAdjusted R Squared is Amazon Add-on Item\nOver-fitting is Too Much Talker",
+    "text": "10.3 Watch\n\nOccam’s Razor is Minimalism\nDegrees of Freedom is Final Wage Statement with Advance\nAdjusted R Squared is Amazon Add-on Item\nOver-fitting is Too Much Talker",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Model building, comparison and explained variance</span>"
@@ -530,7 +530,7 @@
     "href": "MLM-012-three-level/index.html#watch",
     "title": "12  Three-level models",
     "section": "12.3 Watch",
-    "text": "12.3 Watch\n\nHow to Conceive Three-Level Modeling (lecture video)",
+    "text": "12.3 Watch\n\nInteraction Effect is Answering the “When?” Question\nHow to Conceive Three-Level Modeling (lecture video)",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Three-level models</span>"
@@ -662,7 +662,7 @@
     "href": "MLM-015-growth-2/index.html#watch",
     "title": "15  Growth models II: predictors, nonlinearity and residual structure",
     "section": "15.3 Watch",
-    "text": "15.3 Watch\n\nSecond-order Growth Model is Noise-Canceling Device\nLogistic Equation is Growth Model",
+    "text": "15.3 Watch\n\nGrowth Curve Modeling is “How tall am I?” Story\nInteraction Effect is Answering the “When?” Question\nLogistic Equation is Growth Model\nSecond-order Growth Model is Noise-Canceling Device",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Growth models II: predictors, nonlinearity and residual structure</span>"
