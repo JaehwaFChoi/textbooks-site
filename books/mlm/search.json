@@ -53,11 +53,11 @@
     ]
   },
   {
-    "objectID": "MLM-001-why-multilevel/index.html#watch",
-    "href": "MLM-001-why-multilevel/index.html#watch",
+    "objectID": "MLM-001-why-multilevel/index.html#explore-further",
+    "href": "MLM-001-why-multilevel/index.html#explore-further",
     "title": "1  Why multilevel models?",
-    "section": "1.3 Watch",
-    "text": "1.3 Watch\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)",
+    "section": "1.3 Explore further",
+    "text": "1.3 Explore further\n\nAnalogies\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\n\n\n\nVideos and labs\n\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why multilevel models?</span>"
@@ -97,11 +97,11 @@
     ]
   },
   {
-    "objectID": "MLM-002-regression-to-mixed-model/index.html#watch",
-    "href": "MLM-002-regression-to-mixed-model/index.html#watch",
+    "objectID": "MLM-002-regression-to-mixed-model/index.html#explore-further",
+    "href": "MLM-002-regression-to-mixed-model/index.html#explore-further",
     "title": "2  From regression to the linear mixed model",
-    "section": "2.3 Watch",
-    "text": "2.3 Watch\n\nRegression Modeling is Salmon Run\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nHow to Conceive Modeling (lecture video)\nHow to Conceive Linear Modeling, English lecture (video)\nHow to Conceive Linear Modeling (lecture video)\nHow to Conceive Linear Modeling Analysis Results (lecture video)",
+    "section": "2.3 Explore further",
+    "text": "2.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)\nHow to Conceive Linear Modeling, English lecture (video)\nHow to Conceive Linear Modeling (lecture video)\nHow to Conceive Linear Modeling Analysis Results (lecture video)\nCFH Analyze: How to Analyze Regression Modeling Assumptions (software lab video)\n\n\n\nPlay\n\nOnly a handful of students took the test at this school. Do you trust its average? Draft · Learning Objectives 3 and 5",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>From regression to the linear mixed model</span>"
@@ -174,11 +174,11 @@
     ]
   },
   {
-    "objectID": "MLM-004-null-model-icc/index.html#watch",
-    "href": "MLM-004-null-model-icc/index.html#watch",
+    "objectID": "MLM-004-null-model-icc/index.html#explore-further",
+    "href": "MLM-004-null-model-icc/index.html#explore-further",
     "title": "4  The null model and the intraclass correlation",
-    "section": "4.3 Watch",
-    "text": "4.3 Watch\n\nExplained Variance is Proportion of Pizza Eaten\nHow to Conceive Elements of Multilevel Modeling (lecture video; the null model and the intraclass correlation)",
+    "section": "4.3 Explore further",
+    "text": "4.3 Explore further\n\nAnalogies\n\nExplained Variance is Proportion of Pizza Eaten\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video; the null model and the intraclass correlation)\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet\nCFH Analyze: Simple Linear Regression using Google Sheet (additional resource)",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>The null model and the intraclass correlation</span>"
@@ -218,11 +218,11 @@
     ]
   },
   {
-    "objectID": "MLM-005-two-level-model/index.html#watch",
-    "href": "MLM-005-two-level-model/index.html#watch",
+    "objectID": "MLM-005-two-level-model/index.html#explore-further",
+    "href": "MLM-005-two-level-model/index.html#explore-further",
     "title": "5  Elements of the two-level model",
-    "section": "5.3 Watch",
-    "text": "5.3 Watch\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "section": "5.3 Explore further",
+    "text": "5.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Elements of the two-level model</span>"
@@ -262,11 +262,11 @@
     ]
   },
   {
-    "objectID": "MLM-006-estimation-inference/index.html#watch",
-    "href": "MLM-006-estimation-inference/index.html#watch",
+    "objectID": "MLM-006-estimation-inference/index.html#explore-further",
+    "href": "MLM-006-estimation-inference/index.html#explore-further",
     "title": "6  Estimation and inference",
-    "section": "6.3 Watch",
-    "text": "6.3 Watch\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning",
+    "section": "6.3 Explore further",
+    "text": "6.3 Explore further\n\nAnalogies\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning\n\n\n\nVideos and labs\n\nCFH Analyze: Maximum Likelihood Estimation using Google Sheet (lecture video)",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Estimation and inference</span>"
@@ -306,11 +306,11 @@
     ]
   },
   {
-    "objectID": "MLM-007-centering/index.html#watch",
-    "href": "MLM-007-centering/index.html#watch",
+    "objectID": "MLM-007-centering/index.html#explore-further",
+    "href": "MLM-007-centering/index.html#explore-further",
     "title": "7  Centering and within/between effects",
-    "section": "7.3 Watch",
-    "text": "7.3 Watch\n\nDeviation is Relative Grading\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "section": "7.3 Explore further",
+    "text": "7.3 Explore further\n\nAnalogies\n\nDeviation is Relative Grading\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Centering and within/between effects</span>"
@@ -350,11 +350,11 @@
     ]
   },
   {
-    "objectID": "MLM-008-random-slopes/index.html#watch",
-    "href": "MLM-008-random-slopes/index.html#watch",
+    "objectID": "MLM-008-random-slopes/index.html#explore-further",
+    "href": "MLM-008-random-slopes/index.html#explore-further",
     "title": "8  Random slopes and cross-level interactions",
-    "section": "8.3 Watch",
-    "text": "8.3 Watch\n\nRandom Coefficient Model is Bascule Bridge\nInteraction Effect is Answering the “When?” Question\nSoftware lab (web appendix): How to Visualize Intercept and Slope as Outcome Model using Google Sheet (video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "section": "8.3 Explore further",
+    "text": "8.3 Explore further\n\nAnalogies\n\nRandom Coefficient Model is Bascule Bridge\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nSoftware lab (web appendix): How to Visualize Intercept and Slope as Outcome Model using Google Sheet (video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Random slopes and cross-level interactions</span>"
@@ -394,11 +394,11 @@
     ]
   },
   {
-    "objectID": "MLM-009-contextual-effects/index.html#watch",
-    "href": "MLM-009-contextual-effects/index.html#watch",
+    "objectID": "MLM-009-contextual-effects/index.html#explore-further",
+    "href": "MLM-009-contextual-effects/index.html#explore-further",
     "title": "9  Contextual and compositional effects",
-    "section": "9.3 Watch",
-    "text": "9.3 Watch\n\nSimpson’s Paradox is The Strike Back of Average\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)",
+    "section": "9.3 Explore further",
+    "text": "9.3 Explore further\n\nAnalogies\n\nSimpson’s Paradox is The Strike Back of Average\n\n\n\nVideos and labs\n\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Contextual and compositional effects</span>"
@@ -438,11 +438,11 @@
     ]
   },
   {
-    "objectID": "MLM-010-model-building/index.html#watch",
-    "href": "MLM-010-model-building/index.html#watch",
+    "objectID": "MLM-010-model-building/index.html#explore-further",
+    "href": "MLM-010-model-building/index.html#explore-further",
     "title": "10  Model building, comparison and explained variance",
-    "section": "10.3 Watch",
-    "text": "10.3 Watch\n\nOccam’s Razor is Minimalism\nDegrees of Freedom is Final Wage Statement with Advance\nAdjusted R Squared is Amazon Add-on Item\nOver-fitting is Too Much Talker",
+    "section": "10.3 Explore further",
+    "text": "10.3 Explore further\n\nAnalogies\n\nOccam’s Razor is Minimalism\nDegrees of Freedom is Final Wage Statement with Advance\nAdjusted R Squared is Amazon Add-on Item\nOver-fitting is Too Much Talker",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Model building, comparison and explained variance</span>"
@@ -482,11 +482,11 @@
     ]
   },
   {
-    "objectID": "MLM-011-diagnostics/index.html#watch",
-    "href": "MLM-011-diagnostics/index.html#watch",
+    "objectID": "MLM-011-diagnostics/index.html#explore-further",
+    "href": "MLM-011-diagnostics/index.html#explore-further",
     "title": "11  Assumptions, diagnostics and robust inference",
-    "section": "11.3 Watch",
-    "text": "11.3 Watch\n\nAssumption Testing is an Ethics Exam\nOutlier is the Odd Month on a Household Budget\nHomoscedasticity is Comparing Apples and Oranges",
+    "section": "11.3 Explore further",
+    "text": "11.3 Explore further\n\nAnalogies\n\nAssumption Testing is an Ethics Exam\nOutlier is the Odd Month on a Household Budget\nHomoscedasticity is Comparing Apples and Oranges",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Assumptions, diagnostics and robust inference</span>"
@@ -526,11 +526,11 @@
     ]
   },
   {
-    "objectID": "MLM-012-three-level/index.html#watch",
-    "href": "MLM-012-three-level/index.html#watch",
+    "objectID": "MLM-012-three-level/index.html#explore-further",
+    "href": "MLM-012-three-level/index.html#explore-further",
     "title": "12  Three-level models",
-    "section": "12.3 Watch",
-    "text": "12.3 Watch\n\nInteraction Effect is Answering the “When?” Question\nHow to Conceive Three-Level Modeling (lecture video)",
+    "section": "12.3 Explore further",
+    "text": "12.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nHow to Conceive Three-Level Modeling (lecture video)\nCFH Analyze: How to Analyze Three-level Models using HLM Windows",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Three-level models</span>"
@@ -570,11 +570,11 @@
     ]
   },
   {
-    "objectID": "MLM-013-cross-classified/index.html#watch",
-    "href": "MLM-013-cross-classified/index.html#watch",
+    "objectID": "MLM-013-cross-classified/index.html#explore-further",
+    "href": "MLM-013-cross-classified/index.html#explore-further",
     "title": "13  Cross-classified and multiple-membership models",
-    "section": "13.3 Watch",
-    "text": "13.3 Watch\n\nHow to Analyze Cross-classified Random Effect Models (lecture video with an HLM for Windows walkthrough)",
+    "section": "13.3 Explore further",
+    "text": "13.3 Explore further\n\nVideos and labs\n\nHow to Analyze Cross-classified Random Effect Models (lecture video with an HLM for Windows walkthrough)",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>Cross-classified and multiple-membership models</span>"
@@ -614,11 +614,11 @@
     ]
   },
   {
-    "objectID": "MLM-014-growth-1/index.html#watch",
-    "href": "MLM-014-growth-1/index.html#watch",
+    "objectID": "MLM-014-growth-1/index.html#explore-further",
+    "href": "MLM-014-growth-1/index.html#explore-further",
     "title": "14  Growth models I: individual change",
-    "section": "14.3 Watch",
-    "text": "14.3 Watch\n\nGrowth Curve Modeling is “How tall am I?” Story\nHow to Conceive Growth Modeling (lecture video, Korean)\nLiterature review: Multilevel Regression Growth Models (lecture video)",
+    "section": "14.3 Explore further",
+    "text": "14.3 Explore further\n\nAnalogies\n\nGrowth Curve Modeling is “How tall am I?” Story\n\n\n\nVideos and labs\n\nHow to Conceive Growth Modeling (lecture video, Korean)\nLiterature review: Multilevel Regression Growth Models (lecture video)\nCFH: How to Restructure Data for Growth Curve Models using SPSS",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Growth models I: individual change</span>"
@@ -658,11 +658,11 @@
     ]
   },
   {
-    "objectID": "MLM-015-growth-2/index.html#watch",
-    "href": "MLM-015-growth-2/index.html#watch",
+    "objectID": "MLM-015-growth-2/index.html#explore-further",
+    "href": "MLM-015-growth-2/index.html#explore-further",
     "title": "15  Growth models II: predictors, nonlinearity and residual structure",
-    "section": "15.3 Watch",
-    "text": "15.3 Watch\n\nGrowth Curve Modeling is “How tall am I?” Story\nInteraction Effect is Answering the “When?” Question\nLogistic Equation is Growth Model\nSecond-order Growth Model is Noise-Canceling Device",
+    "section": "15.3 Explore further",
+    "text": "15.3 Explore further\n\nAnalogies\n\nGrowth Curve Modeling is “How tall am I?” Story\nInteraction Effect is Answering the “When?” Question\nLogistic Equation is Growth Model\nSecond-order Growth Model is Noise-Canceling Device\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Growth Models using HLM Windows\nCFH Analyze: How to Analyze Random Coefficient Models using SPSS with Growth Data\nCFH Analyze: Nonlinear Regression Modeling using SPSS\nCFH Analyze: Soft-data Approach for Multilevel Modeling using Google Sheet\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Growth models II: predictors, nonlinearity and residual structure</span>"
@@ -735,11 +735,11 @@
     ]
   },
   {
-    "objectID": "MLM-017-multilevel-logistic/index.html#watch",
-    "href": "MLM-017-multilevel-logistic/index.html#watch",
+    "objectID": "MLM-017-multilevel-logistic/index.html#explore-further",
+    "href": "MLM-017-multilevel-logistic/index.html#explore-further",
     "title": "17  Multilevel logistic regression",
-    "section": "17.3 Watch",
-    "text": "17.3 Watch\n\nLogistic Regression is Chicken Sexing Model\nHow to Conceive Multilevel Logistic Modeling (lecture video)",
+    "section": "17.3 Explore further",
+    "text": "17.3 Explore further\n\nAnalogies\n\nLogistic Regression is Chicken Sexing Model\n\n\n\nVideos and labs\n\nHow to Conceive Multilevel Logistic Modeling (lecture video)\nCFH Analyze: How to Analyze Multilevel Logistic Regression Models using HLM Windows",
     "crumbs": [
       "Part V — Non-normal outcomes",
       "<span class='chapter-number'>17</span>  <span class='chapter-title'>Multilevel logistic regression</span>"
@@ -812,11 +812,11 @@
     ]
   },
   {
-    "objectID": "MLM-019-multilevel-factor/index.html#watch",
-    "href": "MLM-019-multilevel-factor/index.html#watch",
+    "objectID": "MLM-019-multilevel-factor/index.html#explore-further",
+    "href": "MLM-019-multilevel-factor/index.html#explore-further",
     "title": "19  Multilevel factor models",
-    "section": "19.3 Watch",
-    "text": "19.3 Watch\n\nFactor Analysis is “Proud to be a Humanities Major”\nLatent Variable Model is Two-Story House Building\nConstruct is a Constellation",
+    "section": "19.3 Explore further",
+    "text": "19.3 Explore further\n\nAnalogies\n\nFactor Analysis is “Proud to be a Humanities Major”\nLatent Variable Model is Two-Story House Building\nConstruct is a Constellation\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Factor Models within Multilevel Modeling Framework (lecture video)",
     "crumbs": [
       "Part VI — Latent variables and measurement",
       "<span class='chapter-number'>19</span>  <span class='chapter-title'>Multilevel factor models</span>"
@@ -856,11 +856,11 @@
     ]
   },
   {
-    "objectID": "MLM-020-multilevel-irt/index.html#watch",
-    "href": "MLM-020-multilevel-irt/index.html#watch",
+    "objectID": "MLM-020-multilevel-irt/index.html#explore-further",
+    "href": "MLM-020-multilevel-irt/index.html#explore-further",
     "title": "20  Multilevel item response models",
-    "section": "20.3 Watch",
-    "text": "20.3 Watch\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Modeling is Multilevel Modeling",
+    "section": "20.3 Explore further",
+    "text": "20.3 Explore further\n\nAnalogies\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Modeling is Multilevel Modeling\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Item Response Theory Models within Multilevel Modeling Framework (lecture video)",
     "crumbs": [
       "Part VI — Latent variables and measurement",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multilevel item response models</span>"
@@ -900,11 +900,11 @@
     ]
   },
   {
-    "objectID": "MLM-021-bayesian-multilevel/index.html#watch",
-    "href": "MLM-021-bayesian-multilevel/index.html#watch",
+    "objectID": "MLM-021-bayesian-multilevel/index.html#explore-further",
+    "href": "MLM-021-bayesian-multilevel/index.html#explore-further",
     "title": "21  Bayesian multilevel modeling",
-    "section": "21.3 Watch",
-    "text": "21.3 Watch\n\nBayesian Inference is Finding the Father\nPrior Probability is the Amazons\nPosterior Distribution is Seasoning Kimchi Fried Rice\nMarkov Chain is “Live Nice”\nHow to Conceive Random Coefficient Modeling within Bayesian Framework (lecture video)",
+    "section": "21.3 Explore further",
+    "text": "21.3 Explore further\n\nAnalogies\n\nBayesian Inference is Finding the Father\nPrior Probability is the Amazons\nPosterior Distribution is Seasoning Kimchi Fried Rice\nMarkov Chain is “Live Nice”\n\n\n\nVideos and labs\n\nHow to Conceive Random Coefficient Modeling within Bayesian Framework (lecture video)",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>21</span>  <span class='chapter-title'>Bayesian multilevel modeling</span>"
@@ -944,11 +944,11 @@
     ]
   },
   {
-    "objectID": "MLM-022-power-simulation/index.html#watch",
-    "href": "MLM-022-power-simulation/index.html#watch",
+    "objectID": "MLM-022-power-simulation/index.html#explore-further",
+    "href": "MLM-022-power-simulation/index.html#explore-further",
     "title": "22  Power, sample size and simulation-based design",
-    "section": "22.3 Watch",
-    "text": "22.3 Watch\n\nStatistical Power is a Police Robot’s Judgment\nMonte Carlo Method is “Have You Tried It?”",
+    "section": "22.3 Explore further",
+    "text": "22.3 Explore further\n\nAnalogies\n\nStatistical Power is a Police Robot’s Judgment\nMonte Carlo Method is “Have You Tried It?”",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>22</span>  <span class='chapter-title'>Power, sample size and simulation-based design</span>"
@@ -988,11 +988,11 @@
     ]
   },
   {
-    "objectID": "MLM-023-missing-weights-lsa/index.html#watch",
-    "href": "MLM-023-missing-weights-lsa/index.html#watch",
+    "objectID": "MLM-023-missing-weights-lsa/index.html#explore-further",
+    "href": "MLM-023-missing-weights-lsa/index.html#explore-further",
     "title": "23  Missing data, sampling weights and large-scale assessment data",
-    "section": "23.3 Watch",
-    "text": "23.3 Watch\n\nRandom Sampling is the Business of the Office of Registrar\nHow to Conduct Secondary Data Analysis using Large Scale Datasets (lecture video)",
+    "section": "23.3 Explore further",
+    "text": "23.3 Explore further\n\nAnalogies\n\nRandom Sampling is the Business of the Office of Registrar\n\n\n\nVideos and labs\n\nHow to Conduct Secondary Data Analysis using Large Scale Datasets (lecture video)",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>23</span>  <span class='chapter-title'>Missing data, sampling weights and large-scale assessment data</span>"
@@ -1032,11 +1032,11 @@
     ]
   },
   {
-    "objectID": "MLM-024-causal-ml-clustered/index.html#watch",
-    "href": "MLM-024-causal-ml-clustered/index.html#watch",
+    "objectID": "MLM-024-causal-ml-clustered/index.html#explore-further",
+    "href": "MLM-024-causal-ml-clustered/index.html#explore-further",
     "title": "24  Causal inference and machine learning with clustered data",
-    "section": "24.3 Watch",
-    "text": "24.3 Watch\n\nCorrelation and Causation is the Rooster and the Sunrise\nConfounding Variable is the Tutor Who Came with the New Textbook\nOver-fitting is Too Much Talker",
+    "section": "24.3 Explore further",
+    "text": "24.3 Explore further\n\nAnalogies\n\nCorrelation and Causation is the Rooster and the Sunrise\nConfounding Variable is the Tutor Who Came with the New Textbook\nOver-fitting is Too Much Talker",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>24</span>  <span class='chapter-title'>Causal inference and machine learning with clustered data</span>"
@@ -1076,11 +1076,11 @@
     ]
   },
   {
-    "objectID": "MLM-025-reporting/index.html#watch",
-    "href": "MLM-025-reporting/index.html#watch",
+    "objectID": "MLM-025-reporting/index.html#explore-further",
+    "href": "MLM-025-reporting/index.html#explore-further",
     "title": "25  Reporting multilevel analyses",
-    "section": "25.3 Watch",
-    "text": "25.3 Watch\n\nHow to Write up Multilevel Modeling (lecture video)\nHow to Write up Multilevel Modeling, Korean lecture (video)\nHow to Write up Growth Modeling (lecture video)\nHow to Write up Growth Modeling, Korean lecture (video)",
+    "section": "25.3 Explore further",
+    "text": "25.3 Explore further\n\nVideos and labs\n\nHow to Write up Multilevel Modeling (lecture video)\nHow to Write up Multilevel Modeling, Korean lecture (video)\nHow to Write up Growth Modeling (lecture video)\nHow to Write up Growth Modeling, Korean lecture (video)\n\n\n\nPlay\n\nWhich school is really the best? Draft · Learning Objectives 4 and 5",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>25</span>  <span class='chapter-title'>Reporting multilevel analyses</span>"

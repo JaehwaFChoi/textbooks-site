@@ -1,0 +1,1 @@
+function e(e,t,n,r,i=0,a=6){let o=i?Math.max(1,Math.ceil(a/(i*n)))*i:a/n,s=new Map,c=i?0:.5,l=e.map(e=>Math.round(e/o-c+1e-7)),u=l.map(e=>{let t=s.get(e)??0;return s.set(e,t+1),t}),d=Math.max(1,...s.values()),f=Math.min(o*n,a*1.6),p=Math.min(f,r/d);return{x:l.map(e=>t((e+c)*o)),up:u.map(e=>(e+.5)*p),radius:Math.max(1.3,Math.max(p,.62*f)/2-.4),column:o*n,rise:p}}export{e as t};
