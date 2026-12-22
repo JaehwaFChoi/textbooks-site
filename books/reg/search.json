@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Regression Analysis",
     "section": "",
-    "text": "Regression Analysis\nEDUC 8171\nA graduate textbook on modeling an outcome from one or more predictors and reading what the model says. It starts again from simple regression and moves through statistical control, multiple regression, categorical predictors, assumptions and diagnostics, model building and reporting; then prediction, cross-validation and regularization; moderation, mediation and the limits of causal claims; logistic, ordinal, multinomial and count regression within the generalized linear model, and nonlinear regression; and Bayesian, factor and multilevel models. Written for students who have completed Introduction to Statistics.\nAll books · ChoiFran’s Analogy",
+    "text": "Regression Analysis\nA graduate textbook on modeling an outcome from one or more predictors and reading what the model says. It starts again from simple regression and moves through statistical control, multiple regression, categorical predictors, assumptions and diagnostics, model building and reporting; then prediction, cross-validation and regularization; moderation, mediation and the limits of causal claims; logistic, ordinal, multinomial and count regression within the generalized linear model, and nonlinear regression; and Bayesian, factor and multilevel models. Written for students who have completed Introduction to Statistics.\nAll books · ChoiFran’s Analogy",
     "crumbs": [
       "Regression Analysis"
     ]

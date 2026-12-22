@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Multilevel Modeling",
     "section": "",
-    "text": "Multilevel Modeling\nEDUC 8174\nA graduate textbook for doctoral students who have had regression, on modeling data that come in groups: students in schools, measurements within persons, item responses within persons. It builds the linear mixed model from regression, then treats the null model and the intraclass correlation, estimation and inference, centering, random slopes and cross-level interactions, contextual effects, model building, explained variance and diagnostics; three-level, cross-classified and multiple-membership structures; growth models and population-averaged models for longitudinal data; logistic, count, ordinal and multinomial outcomes; multilevel factor and item response models; and modern practice: Bayesian multilevel models, simulation-based power, missing data and sampling weights in large-scale assessments, causal inference and machine learning with clustered data, and reporting. Every worked example is shown and run in Python.\nAll books · ChoiFran’s Analogy",
+    "text": "Multilevel Modeling\nA graduate textbook for doctoral students who have had regression, on modeling data that come in groups: students in schools, measurements within persons, item responses within persons. It builds the linear mixed model from regression, then treats the null model and the intraclass correlation, estimation and inference, centering, random slopes and cross-level interactions, contextual effects, model building, explained variance and diagnostics; three-level, cross-classified and multiple-membership structures; growth models and population-averaged models for longitudinal data; logistic, count, ordinal and multinomial outcomes; multilevel factor and item response models; and modern practice: Bayesian multilevel models, simulation-based power, missing data and sampling weights in large-scale assessments, causal inference and machine learning with clustered data, and reporting. Every worked example is shown and run in Python.\nAll books · ChoiFran’s Analogy",
     "crumbs": [
       "Multilevel Modeling"
     ]
@@ -618,7 +618,7 @@
     "href": "MLM-014-growth-1/index.html#watch",
     "title": "14  Growth models I: individual change",
     "section": "14.3 Watch",
-    "text": "14.3 Watch\n\nGrowth Curve Modeling is “How tall am I?” Story\nGrowth Curve Modeling is a Video\nHow to Conceive Growth Modeling (lecture video, Korean)\nLiterature review: Multilevel Regression Growth Models (lecture video)",
+    "text": "14.3 Watch\n\nGrowth Curve Modeling is “How tall am I?” Story\nHow to Conceive Growth Modeling (lecture video, Korean)\nLiterature review: Multilevel Regression Growth Models (lecture video)",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Growth models I: individual change</span>"

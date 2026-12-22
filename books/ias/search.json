@@ -1,0 +1,1023 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Foundations of Assessment",
+    "section": "",
+    "text": "Foundations of Assessment\nA textbook for master’s students in education on how tests and other assessments are built, checked, interpreted and used. It assumes no course in statistics and asks for nothing beyond a calculator. Seven parts build on one another: the language of assessment and the tools for reading scores; developing a test, from its plan to cognitive and noncognitive items, performance tasks and rubrics, and item analysis; reliability, from classical test theory to generalizability theory; validity, factor analysis and fairness; standard setting, equating, item response theory and the main kinds of tests; classroom assessment, grading and feedback, and the ethics, law and professional standards of testing; and computer-based, adaptive and AI-based assessment.\nAll books · ChoiFran’s Analogy",
+    "crumbs": [
+      "Foundations of Assessment"
+    ]
+  },
+  {
+    "objectID": "index.html#contents",
+    "href": "index.html#contents",
+    "title": "Foundations of Assessment",
+    "section": "Contents",
+    "text": "Contents\n\nPart I — Foundations\n\nFoundations of assessment, testing and measurement\nDescribing test scores: central tendency and dispersion\nCorrelation for measurement\nNorms and standardized scores\n\n\n\nPart II — Developing tests\n\nThe test development process\nWriting cognitive items\nWriting noncognitive items\nPerformance assessment and scoring rubrics\nItem analysis\n\n\n\nPart III — Reliability\n\nThe classical test theory model\nMethods of assessing reliability\nGeneralizability theory\n\n\n\nPart IV — Validity and fairness\n\nValidity of assessment\nFactor analysis and test structure\nFairness, bias and differential item functioning\n\n\n\nPart V — Scores and decisions\n\nStandard setting\nTest equating and linking\nItem response theory: an introduction\nKinds of tests: achievement, aptitude, intelligence, personality and interests\n\n\n\nPart VI — Assessment in practice\n\nClassroom and formative assessment, grading and feedback\nEthics, law and the testing Standards\n\n\n\nPart VII — Digital and AI-based assessment\n\nComputer-based, adaptive and digital assessment\nAI in assessment: automated scoring, item generation and generative AI",
+    "crumbs": [
+      "Foundations of Assessment"
+    ]
+  },
+  {
+    "objectID": "IAS-001-foundations/index.html",
+    "href": "IAS-001-foundations/index.html",
+    "title": "1  Foundations of assessment, testing and measurement",
+    "section": "",
+    "text": "1.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Foundations of assessment, testing and measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-001-foundations/index.html#learning-objectives",
+    "href": "IAS-001-foundations/index.html#learning-objectives",
+    "title": "1  Foundations of assessment, testing and measurement",
+    "section": "",
+    "text": "Distinguish assessment, measurement, testing and evaluation, and say how they fit together in one decision.\nMatch an assessment to its purpose: instruction, diagnosis, placement, selection, accountability or research.\nExplain how a construct is connected to observable indicators, and tell a composite built from its parts from a latent trait that shows itself in behavior.\nClassify data by the four levels of measurement, and decide which comparisons and averages each level supports.\nContrast norm-referenced with criterion-referenced interpretation, and maximum with typical performance.\nDescribe the turning points in the history of testing, and what the 2014 Standards do and do not provide.\nJudge a use of test scores with the questions an assessment-literate teacher asks.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Foundations of assessment, testing and measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-001-foundations/index.html#summary",
+    "href": "IAS-001-foundations/index.html#summary",
+    "title": "1  Foundations of assessment, testing and measurement",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\nTesting samples behavior; measurement assigns numbers by a rule; assessment gathers and interprets evidence for a purpose; evaluation judges worth.\nAn assessment is good for a purpose. Instruction, diagnosis, placement, selection, accountability and research ask different things of a score.\nConstructs are not observed. They are reached through indicators and an operational definition; the parts of a composite define it, while the indicators of a latent trait reflect it, with error.\nNominal, ordinal, interval and ratio scales support more and more statements. A statement is meaningful if it survives every change of numbers the scale allows.\nNorm-referenced interpretation compares a person with people, criterion-referenced interpretation with a standard. The label belongs to the interpretation, not to the test.\nMaximum performance asks for a person’s best; typical performance asks for the usual. They mislead in different ways.\nTesting grew out of the needs of governments, schools and armies, and its history includes serious misuse.\nThe 2014 Standards are the field’s shared guidance on evidence. They are not a law, a certificate or a checklist.\nAssessment literacy is the habit of asking what a score means, for whom, compared with what, how certainly, and to what end.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Foundations of assessment, testing and measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-001-foundations/index.html#watch",
+    "href": "IAS-001-foundations/index.html#watch",
+    "title": "1  Foundations of assessment, testing and measurement",
+    "section": "1.3 Watch",
+    "text": "1.3 Watch\n\nPsychometrics is Psychometry\nLevel of Measurement is Measuring Running\nAssessment Literacy is 5th Grade\nTypes of Tests is a Dog’s Tricks, Learning Speed and Temperament\nNorm-Referenced Interpretation is a Child’s Growth Chart\nCriterion-Referenced Interpretation is a Driving Test\nHow to Conceive Assessment, Measurement, and Testing (lecture video)\nHow to Conceive Statistics: basic concepts and levels of measurement (lecture video)\nHow to Conceive Statistics (lecture video, second recording)\nFoundations of Assessment: course overview (lecture video)\nModule 1 Exercises: Introduction (exercise video)\nModule 2 Exercises: Levels of Measurement and Their Importance (exercise video)",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Foundations of assessment, testing and measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-002-describing-scores/index.html",
+    "href": "IAS-002-describing-scores/index.html",
+    "title": "2  Describing test scores: central tendency and dispersion",
+    "section": "",
+    "text": "2.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Describing test scores: central tendency and dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-002-describing-scores/index.html#learning-objectives",
+    "href": "IAS-002-describing-scores/index.html#learning-objectives",
+    "title": "2  Describing test scores: central tendency and dispersion",
+    "section": "",
+    "text": "Organize a set of test scores into a frequency distribution, and read a histogram of it.\nCompute the mean, median and mode, and choose among them when scores are skewed, contain an outlier, or pile up at a ceiling or floor.\nCompute the range, interquartile range, variance and standard deviation by hand, and say what each one tells a reader.\nFind percentiles and percentile ranks under a stated convention, and recognize results that follow another convention.\nDescribe the shape of a score distribution in words: symmetry, skewness, tails and number of peaks.\nWrite a short, honest description of a set of scores for a report.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Describing test scores: central tendency and dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-002-describing-scores/index.html#summary",
+    "href": "IAS-002-describing-scores/index.html#summary",
+    "title": "2  Describing test scores: central tendency and dispersion",
+    "section": "2.2 Summary",
+    "text": "2.2 Summary\n\nA frequency distribution and its histogram come first; they show peaks, tails, gaps and pile-ups that summary numbers hide.\nThe mean is the balance point and uses every score. The median is the middle score and resists extremes. The mode is the most frequent score and mainly describes shape.\nOutliers, skewness, ceilings, floors and mixed groups are the usual reasons for a misleading mean.\nThe range uses two scores; the interquartile range covers the middle half; the variance is the average squared deviation, and the standard deviation is its square root.\nThis book divides by \\(n\\) to describe a group; \\(n - 1\\) is for estimating a population’s variance from a sample.\nA percentile is a score, and a percentile rank is a percentage. This book counts everyone below plus half of those at the score.\nSkew is named for the tail. Kurtosis is about extreme scores, not about the peak.\nReal test scores are seldom normal. Describe the shape you have.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Describing test scores: central tendency and dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-002-describing-scores/index.html#watch",
+    "href": "IAS-002-describing-scores/index.html#watch",
+    "title": "2  Describing test scores: central tendency and dispersion",
+    "section": "2.3 Watch",
+    "text": "2.3 Watch\n\nMean is the Middle Way\nMedian is the Middle Child\nStandard Deviation is a Knockoff Average\nFrequency Distribution is a Coin Sorter\nHistogram and Bar Chart is Jars of Candy and Children in Height Bands\nQuartile is 25 Cents\nPercentile Rank is Reverse Rank\nSymmetry is Decalcomania\nSkewness is Boa Constrictor Digesting Elephant\nKurtosis is Mountain Top Campground\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video, CFH!115 recording)\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video, CFH!117 recording)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Measures of Central Tendency and Dispersion (video)",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Describing test scores: central tendency and dispersion</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-003-correlation/index.html",
+    "href": "IAS-003-correlation/index.html",
+    "title": "3  Correlation for measurement",
+    "section": "",
+    "text": "3.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Correlation for measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-003-correlation/index.html#learning-objectives",
+    "href": "IAS-003-correlation/index.html#learning-objectives",
+    "title": "3  Correlation for measurement",
+    "section": "",
+    "text": "Explain why reliability and validity evidence is so often reported as a correlation.\nRead a scatter plot of two sets of scores: direction, form, strength and unusual cases.\nCompute a covariance and a Pearson correlation by hand, and explain the correlation as the average product of \\(z\\) scores.\nPredict how a curved relationship, an outlier, a restricted range and unreliable scores change a correlation.\nDistinguish a correlation from evidence of causation, and name other explanations for it.\nChoose among the Pearson, Spearman, point-biserial and phi coefficients, and read an item-total correlation.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Correlation for measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-003-correlation/index.html#summary",
+    "href": "IAS-003-correlation/index.html#summary",
+    "title": "3  Correlation for measurement",
+    "section": "3.2 Summary",
+    "text": "3.2 Summary\n\nReliability and validity coefficients are mostly correlations between two sets of scores from the same people.\nPlot first: direction, form, strength, unusual cases.\nThe covariance is the average product of deviation scores. The Pearson correlation is the average product of \\(z\\) scores, or the covariance divided by the two standard deviations.\n\\(r\\) lies between \\(-1\\) and \\(+1\\), has no units, and describes only linear association.\nCurvature hides a relationship, an outlier can create one, a restricted range shrinks it, and measurement error pulls it toward zero.\nCorrelation is not causation: consider reverse influence, common causes, selection and chance.\nSpearman’s coefficient is for ranks, the point-biserial for an item and a score, and phi for two items. Each is Pearson’s formula applied to special numbers.\nAn item-total correlation shows whether an item goes with the test; take the item out of the total first.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Correlation for measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-003-correlation/index.html#watch",
+    "href": "IAS-003-correlation/index.html#watch",
+    "title": "3  Correlation for measurement",
+    "section": "3.3 Watch",
+    "text": "3.3 Watch\n\nPearson Correlation is Standardized Covariance\nCovariance is Four Kingdoms War\nCorrelation and Causation is the Rooster and the Sunrise\nTest-Retest Reliability is Photographing the Same Mountain on Two Days\nCriterion-Related Validity Evidence is Preseason Stats Predicting the Season\nDegree of Linear Relationship is Pressing a Soft Ball\nOutlier is the Odd Month on a Household Budget\nItem Discrimination is a Metal Detector\nHow to Conceive Association Modeling (lecture video)\nHow to Conceive Association Modeling: overview (lecture video)\nHow to Conceive Measures of Association (lecture video)\nHow to Compare Variance, Covariance, and Correlation (mini lecture)\nHow to Write up Association Modeling (lecture video)\nExercise: Measures of Association (video)",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Correlation for measurement</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-004-norms-standard-scores/index.html",
+    "href": "IAS-004-norms-standard-scores/index.html",
+    "title": "4  Norms and standardized scores",
+    "section": "",
+    "text": "4.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Norms and standardized scores</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-004-norms-standard-scores/index.html#learning-objectives",
+    "href": "IAS-004-norms-standard-scores/index.html#learning-objectives",
+    "title": "4  Norms and standardized scores",
+    "section": "",
+    "text": "Explain why a raw score needs a frame of reference, and evaluate whether a norm group is representative, recent and relevant.\nCompute \\(z\\) and \\(T\\) scores, and explain what a linear transformation changes and what it leaves alone.\nUse the normal curve to go from a \\(z\\) score to a percentage of people and back.\nDistinguish percentile ranks, normalized \\(T\\) scores, normal curve equivalents and stanines from linear standard scores, and say which of them have equal units.\nInterpret grade and age equivalents, and correct their common misuses.\nRead a norm-referenced score report, and explain it to a parent in plain words.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Norms and standardized scores</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-004-norms-standard-scores/index.html#summary",
+    "href": "IAS-004-norms-standard-scores/index.html#summary",
+    "title": "4  Norms and standardized scores",
+    "section": "4.2 Summary",
+    "text": "4.2 Summary\n\nA raw score needs a frame of reference. Norms compare a person with a defined group; criteria compare the performance with a standard.\nA norm group should be representative, recent, relevant and clearly described. The same score has a different standing in a different group.\n\\(z\\) is distance from the mean in standard deviations. \\(T\\) and similar scores relabel \\(z\\). Linear transformations keep the shape.\nWith a normal distribution, \\(z\\) can be turned into a percentage of people. Otherwise, count.\nPercentile ranks are easy to explain but have unequal units: do not average or subtract them.\nNormalized \\(T\\) scores, NCEs and stanines start from the percentile rank and the normal curve. Stanines are coarse, and their end bands are open.\nA grade equivalent is the grade whose median student earned that raw score. It is not a placement.\nA good report names the group, uses plain words, admits imprecision and says what the scores do not show.",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Norms and standardized scores</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-004-norms-standard-scores/index.html#watch",
+    "href": "IAS-004-norms-standard-scores/index.html#watch",
+    "title": "4  Norms and standardized scores",
+    "section": "4.3 Watch",
+    "text": "4.3 Watch\n\nPercentile Rank is Reverse Rank\nStanine Score is Combat Rations\nNorm-Referenced Interpretation is a Child’s Growth Chart\nStandard Score is Boxing Combo\nDistribution Table is Vending Machine\nProbability Distribution is One Bag of Sand Spread Over the Garden Beds\nStandard Error of Measurement is also an Average\nHow to Conceive Norms and Standardized Scores (lecture video)\nHow to Conceive Scale Scores (lecture video)\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video, CFH!119 recording)\nModule 5 Exercises: Norms and Percentiles (exercise video)",
+    "crumbs": [
+      "Part I — Foundations",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Norms and standardized scores</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-005-test-development/index.html",
+    "href": "IAS-005-test-development/index.html",
+    "title": "5  The test development process",
+    "section": "",
+    "text": "5.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The test development process</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-005-test-development/index.html#learning-objectives",
+    "href": "IAS-005-test-development/index.html#learning-objectives",
+    "title": "5  The test development process",
+    "section": "",
+    "text": "Explain the stages of test development, what decision each stage makes, and why the process returns to earlier stages.\nWrite a statement of purpose and a construct definition that fix the intended interpretation, uses and population of a test.\nConstruct a table of specifications, and derive from it the number of items per cell and the number of items to write.\nPlan the review and field testing of items, including content review, bias and sensitivity review, and the size and composition of the field-test sample.\nDescribe how a form is assembled, how a cut score is set and reported, and what must be documented to support the intended uses.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The test development process</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-005-test-development/index.html#summary",
+    "href": "IAS-005-test-development/index.html#summary",
+    "title": "5  The test development process",
+    "section": "5.2 Summary",
+    "text": "5.2 Summary\n\nTest development runs from purpose through construct definition, specifications, item writing and review, field testing, assembly, standard setting and reporting to documentation, and it returns to earlier stages whenever the evidence requires.\nThe intended interpretation and uses come first. Validity evidence is gathered for them, so a test without a stated use cannot be evaluated.\nA table of specifications fixes the number of items for each content area and cognitive level. Totals follow from the weights; cells are judgments.\nWrite more items than needed: about \\(k/s\\) for a form of \\(k\\) items when a proportion \\(s\\) survives, plus a margin, and check the pool cell by cell.\nReview shows whether items are right and fair in content; a field test shows how they work. Neither replaces the other.\nField-test samples must resemble the population. Small samples give unstable statistics and uniform samples give misleading ones, but a tryout also costs learning time.\nA cut score is a documented judgment, not a discovery.\nWhat is not documented cannot be evaluated by anyone else.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The test development process</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-005-test-development/index.html#watch",
+    "href": "IAS-005-test-development/index.html#watch",
+    "title": "5  The test development process",
+    "section": "5.3 Watch",
+    "text": "5.3 Watch\n\nAssessment Reverse Engineering is a Chef Recreating a Dish from Its Taste\nConstruct is a Constellation\nEvidence-Centered Design is a Detective Deciding What Clues Would Prove the Case\nPilot Study is a Dress Rehearsal Before Opening Night\nStandard Setting is Masters Deciding What Earns a Black Belt\nHow to Conceive Test Development Process (lecture video)\nArticle Reading: Test Design and Development (lecture video)",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>The test development process</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-006-cognitive-items/index.html",
+    "href": "IAS-006-cognitive-items/index.html",
+    "title": "6  Writing cognitive items",
+    "section": "",
+    "text": "6.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Writing cognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-006-cognitive-items/index.html#learning-objectives",
+    "href": "IAS-006-cognitive-items/index.html#learning-objectives",
+    "title": "6  Writing cognitive items",
+    "section": "",
+    "text": "Align a test item with the content and the cognitive process named in a learning outcome, using a taxonomy of cognitive processes.\nCompare selected-response and constructed-response formats, and choose a format that fits the outcome, the time and the scoring resources.\nWrite and revise multiple-choice, true-false and matching items that follow sound item-writing guidelines.\nBuild distractors from known errors, and judge from a tryout whether each distractor works.\nWrite completion, short-answer and essay items, score essays with an analytic or a holistic guide, and reduce rater effects.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Writing cognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-006-cognitive-items/index.html#summary",
+    "href": "IAS-006-cognitive-items/index.html#summary",
+    "title": "6  Writing cognitive items",
+    "section": "6.2 Summary",
+    "text": "6.2 Summary\n\nAn item is written for one outcome, which names both content and cognitive process. The situation must be new to the student for an item to reach beyond recall.\nSelected-response formats sample much content and are scored by key; constructed-response formats show production and reasoning, at a cost in time and scoring. A well-written multiple-choice item is the benchmark against which other formats are judged.\nDistractors decide the quality of a multiple-choice item. Build each from a known error, drop those that attract nobody, and read the choices as a diagnosis.\nTrue-false items suffer most from guessing, and matching items mostly measure associations; both improve when attached to new material or when students must correct or explain.\nCompletion and short-answer items need a key that can grow; essays need a defined task and a scoring guide written before scoring.\nSeverity, central tendency, halo and order effects are properties of raters, not of students. Guides, sample papers, hidden names and second readings reduce them.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Writing cognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-006-cognitive-items/index.html#watch",
+    "href": "IAS-006-cognitive-items/index.html#watch",
+    "title": "6  Writing cognitive items",
+    "section": "6.3 Watch",
+    "text": "6.3 Watch\n\nDistractor in Multiple-Choice Items is Granted Entrapment\nItem Modeling for Multiple-Choice Items is Distractor Modeling\nConstructed-Response Item is Cooking the Dish Yourself\nInter-Rater Reliability is Two Radiologists Reading the Same Scan\nHow to Conceive Writing Cognitive Items (lecture video)\nFrameworks for learning and thinking (lecture video)\nShort-answer items: exercise discussion (video)\nMatching items: exercise discussion (video)\nTrue-false items: exercise discussion (video)\nEssay items: exercise discussion (video)\nMultiple-choice items: exercise discussion (video)",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Writing cognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-007-noncognitive-items/index.html",
+    "href": "IAS-007-noncognitive-items/index.html",
+    "title": "7  Writing noncognitive items",
+    "section": "",
+    "text": "7.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Writing noncognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-007-noncognitive-items/index.html#learning-objectives",
+    "href": "IAS-007-noncognitive-items/index.html#learning-objectives",
+    "title": "7  Writing noncognitive items",
+    "section": "",
+    "text": "Distinguish noncognitive from cognitive measurement, and describe the main noncognitive constructs and the limits of self-report.\nCompare Likert, Thurstone, Guttman and semantic differential scaling, and score a respondent on each.\nWrite and critique statements for an attitude scale, applying rules on content, wording, length, negation and keying.\nChoose the number and labels of the response options, and justify the use or omission of a neutral midpoint.\nRecognize acquiescence, social desirability and extreme responding, and select design remedies for each.\nReverse-score items, form a scale score, and interpret the item statistics of a scale.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Writing noncognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-007-noncognitive-items/index.html#summary",
+    "href": "IAS-007-noncognitive-items/index.html#summary",
+    "title": "7  Writing noncognitive items",
+    "section": "7.2 Summary",
+    "text": "7.2 Summary\n\nCognitive items ask for maximum performance; noncognitive items ask what is typical of a person: attitudes, interests, values, personality and beliefs about oneself.\nAnswering requires comprehension, retrieval, judgment and response; good statements make each part easy.\nLikert scales sum graded agreement; Thurstone scales locate statements by judges’ ratings; Guttman scales are cumulative; the semantic differential rates one object on pairs of opposite adjectives.\nWrite one idea per statement, in short plain words, about opinions rather than facts, without negations or universals, covering the whole range of the attitude.\nFour to seven fully labeled options serve most purposes. A neutral midpoint is a choice to be justified, and “does not apply” is not a midpoint.\nBalanced keying cancels acquiescence in the total score. Social desirability needs anonymity and careful wording instead.\nReverse-score unfavorable statements with \\((L + H) - x\\) before combining them, and check the signs of the correlations.\nItem statistics flag statements; the decision to revise or drop one rests on its content.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Writing noncognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-007-noncognitive-items/index.html#watch",
+    "href": "IAS-007-noncognitive-items/index.html#watch",
+    "title": "7  Writing noncognitive items",
+    "section": "7.3 Watch",
+    "text": "7.3 Watch\n\nTypes of Tests is a Dog’s Tricks, Learning Speed and Temperament\nQuestionnaire Item Writing is Ordering at a Drive-Through Speaker\nSocial Desirability and Acquiescence is the Dentist’s ‘You Floss Every Day, Right?’\nHow to Conceive Writing Noncognitive Items (lecture video)\nHow to Conceive Measurement Scaling Methods (lecture video)",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Writing noncognitive items</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-008-performance-assessment/index.html",
+    "href": "IAS-008-performance-assessment/index.html",
+    "title": "8  Performance assessment and scoring rubrics",
+    "section": "",
+    "text": "8.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Performance assessment and scoring rubrics</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-008-performance-assessment/index.html#learning-objectives",
+    "href": "IAS-008-performance-assessment/index.html#learning-objectives",
+    "title": "8  Performance assessment and scoring rubrics",
+    "section": "",
+    "text": "Decide whether a learning outcome needs a performance assessment, and whether the performance should be scored at all.\nDesign a performance task with a clear purpose, a realistic situation, complete directions and an adequate sample of the skill.\nBuild an analytic or a holistic rubric with observable criteria and distinct levels, supported by anchor papers.\nCompute and interpret percent agreement and Cohen’s kappa for two raters, and explain why more tasks usually help more than more raters.\nPlan a portfolio with a stated purpose, contents and evaluation, and judge the validity and fairness of a performance assessment.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Performance assessment and scoring rubrics</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-008-performance-assessment/index.html#summary",
+    "href": "IAS-008-performance-assessment/index.html#summary",
+    "title": "8  Performance assessment and scoring rubrics",
+    "section": "8.2 Summary",
+    "text": "8.2 Summary\n\nUse a performance assessment when the outcome is a doing. Design the task from the claim, with an authentic but fair situation and complete directions.\nFeedback comes first. Do not score performances meant for learning or enjoyment; when a decision depends on a performance, score it with a rubric, trained raters and evidence of agreement.\nAnalytic rubrics give profiles and feedback; holistic rubrics are quick and respect the whole. Both need levels described by what can be observed, and anchor papers that show what the words mean.\nPercent agreement ignores luck; Cohen’s kappa corrects for it, but depends on how the levels are distributed.\nDifferences from task to task are usually a larger source of error than differences between raters, so sample more tasks.\nA portfolio needs a purpose, planned contents, reflection and an evaluation decided in advance. Its strength is the conversation about the work, and its limit is the time it takes.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Performance assessment and scoring rubrics</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-008-performance-assessment/index.html#watch",
+    "href": "IAS-008-performance-assessment/index.html#watch",
+    "title": "8  Performance assessment and scoring rubrics",
+    "section": "8.3 Watch",
+    "text": "8.3 Watch\n\nInter-Rater Reliability is Two Radiologists Reading the Same Scan\nPortfolios: exercise discussion (video)",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Performance assessment and scoring rubrics</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-009-item-analysis/index.html",
+    "href": "IAS-009-item-analysis/index.html",
+    "title": "9  Item analysis",
+    "section": "",
+    "text": "9.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Item analysis</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-009-item-analysis/index.html#learning-objectives",
+    "href": "IAS-009-item-analysis/index.html#learning-objectives",
+    "title": "9  Item analysis",
+    "section": "",
+    "text": "Compute and interpret the difficulty of an item as the proportion correct, and judge it against the purpose of the test.\nCompute and interpret the discrimination index \\(D\\) from upper and lower groups and the corrected item-total correlation.\nAnalyze how each response option works, and diagnose a wrong key, an implausible distractor and an ambiguous item.\nRead an item analysis table and decide, with reasons, whether to keep, revise or drop an item.\nExplain how difficulty and discrimination affect the spread and reliability of total scores.\nUse the pre-post difference index for criterion-referenced tests, and state how item response theory extends classical item analysis.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Item analysis</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-009-item-analysis/index.html#summary",
+    "href": "IAS-009-item-analysis/index.html#summary",
+    "title": "9  Item analysis",
+    "section": "9.2 Summary",
+    "text": "9.2 Summary\n\nDifficulty is the proportion correct, \\(p\\): high means easy. Its best value depends on the purpose; for ranking students, items of middling difficulty carry the most information, since the item variance is \\(p(1-p)\\).\nDiscrimination is the item’s power to separate stronger from weaker students: \\(D = p_U - p_L\\), or the corrected item-total correlation, which leaves the item out of the total.\n\\(D\\) has a ceiling that depends on \\(p\\), so one cutoff cannot fit every item.\nDistractor analysis compares the options chosen by the upper and lower groups. It reveals wrong keys, ambiguous items and options nobody uses.\nStatistics flag items; reading them decides whether to keep, revise or drop. Check the key first, and prefer revising to dropping.\nThe total’s standard deviation is the sum of \\(s_j r_{jX}\\): items with spread and agreement build reliability.\nFor mastery tests, the pre-post difference index shows whether an item is sensitive to instruction.\nClassical item statistics depend on the group tested; item response theory is designed to reduce that dependence.",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Item analysis</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-009-item-analysis/index.html#watch",
+    "href": "IAS-009-item-analysis/index.html#watch",
+    "title": "9  Item analysis",
+    "section": "9.3 Watch",
+    "text": "9.3 Watch\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Analysis is a Choir Director Listening to Each Voice\nDistractor in Multiple-Choice Items is Granted Entrapment\nItem Response Theory is a Golf Handicap and a Course Rating\nHow to Conceive Item Analysis (lecture video)",
+    "crumbs": [
+      "Part II — Developing tests",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Item analysis</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-010-classical-test-theory/index.html",
+    "href": "IAS-010-classical-test-theory/index.html",
+    "title": "10  The classical test theory model",
+    "section": "",
+    "text": "10.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The classical test theory model</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-010-classical-test-theory/index.html#learning-objectives",
+    "href": "IAS-010-classical-test-theory/index.html#learning-objectives",
+    "title": "10  The classical test theory model",
+    "section": "",
+    "text": "Explain the model \\(X = T + E\\), including the definition of a true score as an average over replications and the assumptions made about error.\nCompute a reliability coefficient from true-score, error and observed-score variances, and relate it to the correlation between observed and true scores and to the correlation between parallel forms.\nDistinguish parallel, tau-equivalent, essentially tau-equivalent and congeneric measures.\nCompute the standard error of measurement, build a score band around an observed score, and judge whether two scores really differ.\nPredict the reliability of a longer or shorter test, and correct a correlation for attenuation.\nJudge when the classical model is good enough and when its limits matter.",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The classical test theory model</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-010-classical-test-theory/index.html#summary",
+    "href": "IAS-010-classical-test-theory/index.html#summary",
+    "title": "10  The classical test theory model",
+    "section": "10.2 Summary",
+    "text": "10.2 Summary\n\nClassical test theory writes every observed score as a true score plus error, \\(X = T + E\\). Only \\(X\\) is ever seen. The true score is the average over endless replications of the same test, not the person’s real ability.\nRandom error averages out and concerns reliability. Systematic error does not, stays in the true score, and concerns validity.\nBecause errors are uncorrelated with true scores, variances add. Reliability is the true-score share of the observed variance, which is also the squared correlation between observed and true scores and the correlation between parallel forms.\nParallel, tau-equivalent, essentially tau-equivalent and congeneric measures are increasingly loose degrees of likeness, and each reliability method assumes one of them.\nThe SEM turns reliability into a margin of error in score points. In the worked example a reliability of .80 left an SEM of 4.04 points, and a gap of 6 points between two examinees could not be interpreted.\nLengthening a test with parallel items raises reliability, with smaller and smaller gains. Error weakens correlations, and the correction for attenuation estimates what they would be without it.\nThe model’s results depend on the group and the items, it has a single error term, and it gives everyone the same SEM. Later chapters loosen each of these limits.",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The classical test theory model</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-010-classical-test-theory/index.html#watch",
+    "href": "IAS-010-classical-test-theory/index.html#watch",
+    "title": "10  The classical test theory model",
+    "section": "10.3 Watch",
+    "text": "10.3 Watch\n\nX = T + E is Job Experience Dilemma\nMeasurement Error is a Bathroom Scale That Wobbles\nStandard Error of Measurement is also an Average\nReliability is Image Stabilizer\nParallel Forms is Two Charity-Run Courses of Equal Length and Climb\nItem Response Theory is a Golf Handicap and a Course Rating\nHow to Conceive Classical Test Theory Model (lecture video)\nHow to Conceive Reliability Modeling (lecture video)",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>The classical test theory model</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-011-reliability-methods/index.html",
+    "href": "IAS-011-reliability-methods/index.html",
+    "title": "11  Methods of assessing reliability",
+    "section": "",
+    "text": "11.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Methods of assessing reliability</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-011-reliability-methods/index.html#learning-objectives",
+    "href": "IAS-011-reliability-methods/index.html#learning-objectives",
+    "title": "11  Methods of assessing reliability",
+    "section": "",
+    "text": "Match each way of estimating reliability to the sources of inconsistency it counts as error, and choose a method that fits the use of the scores.\nCompute and interpret a test-retest correlation, a split-half coefficient with the Spearman-Brown step, coefficient alpha and KR-20.\nAssess the consistency of raters with percent agreement, Cohen’s kappa and, in outline, the intraclass correlation.\nExplain how test length, the likeness of the items, the spread of the group and time limits change a reliability coefficient, and judge how high it must be for a given decision.\nEvaluate the reliability of difference scores and the consistency of pass-fail decisions.\nReport reliability evidence in a way that follows professional standards.",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Methods of assessing reliability</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-011-reliability-methods/index.html#summary",
+    "href": "IAS-011-reliability-methods/index.html#summary",
+    "title": "11  Methods of assessing reliability",
+    "section": "11.2 Summary",
+    "text": "11.2 Summary\n\nReliability is estimated by measuring again. What changes between the two measurements is counted as error; what stays the same cannot be seen.\nTest-retest shows stability over time but suffers from memory. Alternate forms avoid memory but are costly. Split-half and alpha need one administration and show only internal consistency.\nIn the worked example the same scores had estimates from .77 to .87, depending on the method. Each answers a different question.\nAlpha and KR-20 compare the sum of the item variances with the variance of the total. Alpha is usually a lower bound, says nothing about time or raters, and does not show that a test measures one thing.\nFor raters, percent agreement is inflated by chance and kappa corrects for it. Correlations and consistency ICCs ignore severity; agreement ICCs count it.\nCoefficients rise with length, with the likeness of the items and with the spread of the group, and are misleading on speeded tests. How high is high enough depends on the decision.\nDifferences between scores are less reliable than the scores themselves, and people near a cut score are the ones whose classification changes.\nA good report names the score, the method, the group and the conditions, gives the standard error of measurement, and says what it all means for the use of the scores.",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Methods of assessing reliability</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-011-reliability-methods/index.html#watch",
+    "href": "IAS-011-reliability-methods/index.html#watch",
+    "title": "11  Methods of assessing reliability",
+    "section": "11.3 Watch",
+    "text": "11.3 Watch\n\nReliability Analysis is Shot Group Analysis\nInternal Consistency is Happiness Begins at Home\nReliability is Image Stabilizer\nInter-Rater Reliability is Two Radiologists Reading the Same Scan\nHow to Conceive Methods of Assessing Reliability (lecture video)\nComparing test-retest, parallel forms, split-half and alpha (lecture video)\nHow to Conceive Reliability Modeling (lecture video)\nHow to Conceive Interrater Reliability Modeling (lecture video, Korean)",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Methods of assessing reliability</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-012-generalizability-theory/index.html",
+    "href": "IAS-012-generalizability-theory/index.html",
+    "title": "12  Generalizability theory",
+    "section": "",
+    "text": "12.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Generalizability theory</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-012-generalizability-theory/index.html#learning-objectives",
+    "href": "IAS-012-generalizability-theory/index.html#learning-objectives",
+    "title": "12  Generalizability theory",
+    "section": "",
+    "text": "Explain what a single error term hides, and identify the object of measurement, the facets and the universe to which a score is to be generalized.\nEstimate the variance components of a persons-by-raters design, step by step, from an analysis of variance table.\nInterpret the variance components of a persons-by-items-by-raters design.\nDistinguish relative from absolute decisions, and compute the generalizability coefficient \\(E\\rho^2\\) and the index of dependability \\(\\Phi\\).\nUse a decision study to choose the number of raters and tasks, and write up the result.",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Generalizability theory</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-012-generalizability-theory/index.html#summary",
+    "href": "IAS-012-generalizability-theory/index.html#summary",
+    "title": "12  Generalizability theory",
+    "section": "12.2 Summary",
+    "text": "12.2 Summary\n\nClassical theory keeps all error in one term. Generalizability theory divides it by source, in one study, using the logic of the analysis of variance.\nThe object of measurement is what we want to tell apart. Facets, such as tasks, raters and occasions, are the conditions that could have been different. The universe of generalization states what the score is meant to stand for.\nVariance components are found by solving the expected mean squares from the bottom up. They describe a single observation.\nFor relative decisions only the interactions with persons are error, and the coefficient is \\(E\\rho^2\\). For absolute decisions all components except persons are error, and the coefficient is \\(\\Phi\\).\nA G study finds the sources of error, and a D study uses them to plan. In Example B, 7 tasks with two raters reached a dependability of .80, while no number of raters could make up for having only two tasks.\nFacets that were not varied stay hidden, components from few conditions are uncertain, and the theory measures generalizability without creating it.",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Generalizability theory</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-012-generalizability-theory/index.html#watch",
+    "href": "IAS-012-generalizability-theory/index.html#watch",
+    "title": "12  Generalizability theory",
+    "section": "12.3 Watch",
+    "text": "12.3 Watch\n\nTest is Inferential Statistics\nGeneralizability Theory is Restaurant Critics Visiting Several Times\nHow to Write up Generalizability Theory Modeling (lecture video)\nHow to Write up Generalizability Theory Modeling (lecture video, Korean)",
+    "crumbs": [
+      "Part III — Reliability",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Generalizability theory</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-013-validity/index.html",
+    "href": "IAS-013-validity/index.html",
+    "title": "13  Validity of assessment",
+    "section": "",
+    "text": "13.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Validity of assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-013-validity/index.html#learning-objectives",
+    "href": "IAS-013-validity/index.html#learning-objectives",
+    "title": "13  Validity of assessment",
+    "section": "",
+    "text": "Define validity as the degree to which evidence and theory support the interpretations and uses of test scores, and explain why “a valid test” is an incomplete statement.\nDescribe the five sources of validity evidence and choose evidence that fits a given claim.\nExplain how the older content, criterion and construct types were brought together under one idea.\nCompute and interpret validity coefficients, distinguish predictive from concurrent studies, and read a small multitrait-multimethod matrix.\nBuild an interpretation and use argument, identify construct underrepresentation and construct-irrelevant variance, and explain how reliability limits validity.",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Validity of assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-013-validity/index.html#summary",
+    "href": "IAS-013-validity/index.html#summary",
+    "title": "13  Validity of assessment",
+    "section": "13.2 Summary",
+    "text": "13.2 Summary\n\nValidity is the degree to which evidence and theory support an interpretation of scores for a use. It belongs to interpretations and uses, not to tests, and it can change with context and time.\nContent, criterion and construct “types” were unified: all evidence bears on what the scores mean. Evidence comes from test content, response processes, internal structure, relations to other variables and consequences.\nThe two main threats are leaving out part of the construct and letting in what does not belong to it.\nValidity coefficients must be read with the criterion, the range of scores and the decision in mind. A multitrait-multimethod matrix separates traits from methods.\nAn interpretation and use argument lays out the inferences from performance to decision; validation tests the weakest of them and looks for contrary evidence.\nReliability sets a ceiling on validity coefficients and guarantees nothing about meaning.\n\nFor the same ideas in the setting of a research study, see Measurement quality: validity, reliability and instruments.",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Validity of assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-013-validity/index.html#watch",
+    "href": "IAS-013-validity/index.html#watch",
+    "title": "13  Validity of assessment",
+    "section": "13.3 Watch",
+    "text": "13.3 Watch\n\nValidity of Tool, Knife is Innocent\nValidity is Quality of Cover Letter\nValidity Argument is a Lawyer Building a Case\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nCriterion-Related Validity Evidence is Preseason Stats Predicting the Season\nConstruct is a Constellation\nHow to Conceive Validity (lecture video)\nValidity: exercise discussion (video)",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Validity of assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-014-factor-analysis/index.html",
+    "href": "IAS-014-factor-analysis/index.html",
+    "title": "14  Factor analysis and test structure",
+    "section": "",
+    "text": "14.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factor analysis and test structure</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-014-factor-analysis/index.html#learning-objectives",
+    "href": "IAS-014-factor-analysis/index.html#learning-objectives",
+    "title": "14  Factor analysis and test structure",
+    "section": "",
+    "text": "Explain why the internal structure of a test matters for its total score and subscores, and distinguish a composite score from a factor score.\nInterpret the common factor model: loadings, communalities, unique variances, and the correlations the model implies.\nMake and defend the three decisions of an exploratory analysis: how to extract, how many factors to keep and how to rotate.\nDistinguish principal component analysis from common factor analysis, and choose between them for a stated purpose.\nEvaluate a confirmatory factor model with its fit indices, and use factor-analytic results as validity evidence based on internal structure.",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factor analysis and test structure</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-014-factor-analysis/index.html#summary",
+    "href": "IAS-014-factor-analysis/index.html#summary",
+    "title": "14  Factor analysis and test structure",
+    "section": "14.2 Summary",
+    "text": "14.2 Summary\n\nThe scores a test reports are claims about its structure. A total needs a dominant dimension; subscores need to be reliable and distinct.\nComposite scores belong to an emergent measurement model, factor scores to a latent one. Factor analysis assumes the latent one.\nThe common factor model writes each observed score as a weighted sum of common factors plus a unique part. Squared loadings add up to the communality, and products of loadings give the implied correlations.\nAn exploratory analysis needs three defended decisions: extraction, number of factors (parallel analysis, scree plot and theory rather than the Kaiser rule alone) and rotation (oblique when factors may correlate).\nPrincipal components summarize total variance; common factors explain shared variance.\nIn a confirmatory analysis the structure comes first and the data second. It is judged by the chi-square, CFI, RMSEA and SRMR together, and by the residuals.\nFactor-analytic results are validity evidence based on internal structure. They show how many dimensions there are; content and other evidence show what they are.",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factor analysis and test structure</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-014-factor-analysis/index.html#watch",
+    "href": "IAS-014-factor-analysis/index.html#watch",
+    "title": "14  Factor analysis and test structure",
+    "section": "14.3 Watch",
+    "text": "14.3 Watch\n\nFactor Analysis is “Proud to be a Humanities Major”\nLatent Variable Model is Two-Story House Building\nExploratory and Confirmatory Factor Analysis is Reading Shopping Receipts\nHow to Conceive Factor Modeling (lecture video)\nHow to Conceive Factor Modeling, second lecture (video)\nHow to Write up Exploratory Factor Analysis Modeling (lecture video)",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factor analysis and test structure</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-015-fairness-dif/index.html",
+    "href": "IAS-015-fairness-dif/index.html",
+    "title": "15  Fairness, bias and differential item functioning",
+    "section": "",
+    "text": "15.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Fairness, bias and differential item functioning</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-015-fairness-dif/index.html#learning-objectives",
+    "href": "IAS-015-fairness-dif/index.html#learning-objectives",
+    "title": "15  Fairness, bias and differential item functioning",
+    "section": "",
+    "text": "Describe four views of fairness in testing and apply them to a testing situation.\nDistinguish a group difference in scores from bias, and bias in an item from bias in prediction.\nCompute a Mantel–Haenszel index of differential item functioning and classify the item as negligible, moderate or large.\nDistinguish uniform from nonuniform differential item functioning, and interpret a logistic regression analysis of an item.\nJudge the steps that build fairness into a test: sensitivity review, universal design, accommodations and modifications.\nExplain what measurement invariance means and which level is needed before group means are compared.",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Fairness, bias and differential item functioning</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-015-fairness-dif/index.html#summary",
+    "href": "IAS-015-fairness-dif/index.html#summary",
+    "title": "15  Fairness, bias and differential item functioning",
+    "section": "15.2 Summary",
+    "text": "15.2 Summary\n\nFairness is part of validity. It covers treatment, absence of measurement bias, access to the construct, and valid interpretation for each person.\nImpact is a difference between groups. DIF is a difference between groups matched on ability. Bias is DIF with a cause that is irrelevant to the construct.\nA test is a biased predictor for a group if a common regression line systematically predicts too high or too low for its members.\nThe Mantel–Haenszel method combines two-by-two tables over score levels into one odds ratio. MH D-DIF puts it on the ETS scale, where negative values disadvantage the focal group, and categories A, B and C combine size with significance.\nLogistic regression separates uniform from nonuniform DIF, which an average index can miss.\nSensitivity review and universal design prevent problems. An accommodation keeps the construct; a modification changes it.\nMeasurement invariance extends the idea to whole instruments. Group means can be compared only when scalar invariance holds, at least for most items.",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Fairness, bias and differential item functioning</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-015-fairness-dif/index.html#watch",
+    "href": "IAS-015-fairness-dif/index.html#watch",
+    "title": "15  Fairness, bias and differential item functioning",
+    "section": "15.3 Watch",
+    "text": "15.3 Watch\n\nFairness is Grade Changes\nMeasurement Invariance is Airline Classes\nDifferential Item Functioning is a Recipe That Fails at High Altitude\nConstruct-Irrelevant Variance is a Singing Contest Judged Through Different Microphones",
+    "crumbs": [
+      "Part IV — Validity and fairness",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Fairness, bias and differential item functioning</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-016-standard-setting/index.html",
+    "href": "IAS-016-standard-setting/index.html",
+    "title": "16  Standard setting",
+    "section": "",
+    "text": "16.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Standard setting</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-016-standard-setting/index.html#learning-objectives",
+    "href": "IAS-016-standard-setting/index.html#learning-objectives",
+    "title": "16  Standard setting",
+    "section": "",
+    "text": "Explain what a performance standard and a cut score are, and why setting a cut score is a policy judgment informed by data rather than a statistical estimate of a true value.\nWrite performance level descriptors for a test and describe the borderline examinee they imply.\nCompute a cut score and its standard error from panel ratings with the modified Angoff and bookmark methods.\nCompute a cut score from judgments about examinees with the contrasting-groups and borderline-group methods, and choose a method that suits a given test.\nEvaluate a standard setting from its procedural, internal and external evidence, including the consistency and accuracy of the classifications it produces.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Standard setting</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-016-standard-setting/index.html#summary",
+    "href": "IAS-016-standard-setting/index.html#summary",
+    "title": "16  Standard setting",
+    "section": "16.2 Summary",
+    "text": "16.2 Summary\n\nA performance standard says in words what a level means; a cut score puts it on the score scale. How much is enough is a policy judgment, and data inform it.\nThe panel recommends and the policy body decides. Descriptors written in advance and a shared picture of the borderline examinee anchor every rating.\nIn the modified Angoff method, judged proportions for borderline examinees are added over items and averaged over judges. In the bookmark method, one placement in an ordered booklet locates the cut, given a response probability.\nIn the contrasting-groups method the cut is where an examinee is equally likely to be judged above or below the standard; in the borderline-group method it is the median score of the examinees judged to be on the line.\nNo method is best everywhere. The test, the judges’ knowledge, the number of levels and the cost of errors guide the choice.\nA standard is supported by procedural, internal and external evidence, not by a claim to have found the true value.\nClassification consistency and accuracy describe the dependability of the decisions. Errors cluster near the cut, and moving the cut only trades false positives for false negatives.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Standard setting</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-016-standard-setting/index.html#watch",
+    "href": "IAS-016-standard-setting/index.html#watch",
+    "title": "16  Standard setting",
+    "section": "16.3 Watch",
+    "text": "16.3 Watch\n\nStandard Setting is Masters Deciding What Earns a Black Belt",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Standard setting</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-017-equating-linking/index.html",
+    "href": "IAS-017-equating-linking/index.html",
+    "title": "17  Test equating and linking",
+    "section": "",
+    "text": "17.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Test equating and linking</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-017-equating-linking/index.html#learning-objectives",
+    "href": "IAS-017-equating-linking/index.html#learning-objectives",
+    "title": "17  Test equating and linking",
+    "section": "",
+    "text": "Explain why testing programs need several forms of a test and why building forms to the same blueprint does not make their scores interchangeable.\nDistinguish equating from vertical scaling, concordance and other kinds of linking, and judge which one a given comparison of scores calls for.\nCompare the single-group, random-groups and common-item nonequivalent-groups designs, and explain what an anchor test does.\nCompute equated scores with the mean, linear and equipercentile methods and interpret the result.\nEvaluate whether scores have been equated in the full sense, using the requirements of same construct, equal reliability, symmetry, equity and population invariance.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Test equating and linking</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-017-equating-linking/index.html#summary",
+    "href": "IAS-017-equating-linking/index.html#summary",
+    "title": "17  Test equating and linking",
+    "section": "17.2 Summary",
+    "text": "17.2 Summary\n\nPeople remember tests, tests become known, and decisions need second chances, so programs use several forms. Building forms to one blueprint brings them close but does not make them interchangeable.\nEquating adjusts for small differences in difficulty between forms of the same construct. It cannot repair differences in content or reliability.\nA sound equating is symmetric, equitable and invariant over groups. Regression is not symmetric and does not equate.\nA design has to separate form difficulty from group ability: by using the same people, by random assignment, or by an anchor taken by both groups.\nMean equating shifts scores, linear equating matches \\(z\\) scores, and equipercentile equating matches percentile ranks. More flexible methods need more data.\nVertical scales, concordances and predictions relate scores that are not interchangeable. Say which kind of link a table shows.\nEquating is right for groups on average, not exact for individuals, and it usually comes after the fact. Designing comparability in advance leaves it less to do.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Test equating and linking</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-017-equating-linking/index.html#watch",
+    "href": "IAS-017-equating-linking/index.html#watch",
+    "title": "17  Test equating and linking",
+    "section": "17.3 Watch",
+    "text": "17.3 Watch\n\nAnchor Test Equating is Tiled Roof\nParallel Forms is Two Charity-Run Courses of Equal Length and Climb\nAIG Anchor Test is Upgraded Tiled Roof\nVertical Scaling is Height Marks on a Doorframe\nHow to Conceive Test Equating (lecture video)",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Test equating and linking</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-018-irt-introduction/index.html",
+    "href": "IAS-018-irt-introduction/index.html",
+    "title": "18  Item response theory: an introduction",
+    "section": "",
+    "text": "18.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Item response theory: an introduction</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-018-irt-introduction/index.html#learning-objectives",
+    "href": "IAS-018-irt-introduction/index.html#learning-objectives",
+    "title": "18  Item response theory: an introduction",
+    "section": "",
+    "text": "Explain why classical item statistics and scores depend on the group and the test, and what item response theory offers instead.\nRead an item characteristic curve and interpret the difficulty, discrimination and lower-asymptote parameters of the Rasch, two-parameter and three-parameter models.\nDescribe how ability is estimated from a response pattern by maximum likelihood and by the expected a posteriori method, and compute a likelihood for a short test.\nInterpret item information, test information and the conditional standard error, and use them to choose items.\nExplain parameter invariance and its uses in item banking, adaptive testing and equating, and outline how the assumptions of unidimensionality and local independence are checked.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Item response theory: an introduction</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-018-irt-introduction/index.html#summary",
+    "href": "IAS-018-irt-introduction/index.html#summary",
+    "title": "18  Item response theory: an introduction",
+    "section": "18.2 Summary",
+    "text": "18.2 Summary\n\nClassical \\(p\\) and \\(D\\) depend on the group, classical scores on the test, and the classical standard error is one value for all. IRT places persons and items on one scale and models the probability of a right answer.\nThe item characteristic curve is described by its difficulty \\(b\\) (location), discrimination \\(a\\) (steepness) and lower asymptote \\(c\\) (chance success). The Rasch model uses \\(b\\) only, the 2PL adds \\(a\\) and the 3PL adds \\(c\\).\nAbility is estimated from the response pattern. Maximum likelihood takes the peak of the likelihood and fails for perfect patterns; EAP takes the mean of the posterior and shrinks toward the prior mean.\nItem information peaks where difficulty matches ability. Test information is the sum, and the conditional standard error is one over its square root.\nIf the model fits, parameters are invariant across groups and items, which makes item banks, adaptive tests and linked forms possible.\nUnidimensionality, local independence and item fit have to be checked, not assumed.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Item response theory: an introduction</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-018-irt-introduction/index.html#watch",
+    "href": "IAS-018-irt-introduction/index.html#watch",
+    "title": "18  Item response theory: an introduction",
+    "section": "18.3 Watch",
+    "text": "18.3 Watch\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nItem Response Theory is a Golf Handicap and a Course Rating\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Characteristic Curve is a Light Dimmer\nAsymptote is a Monster Rat with an Endless Tail\nMeasurement Invariance is Airline Classes\nTestlet is Five Witnesses Who Saw the Same Video Clip\nHow to Conceive Item Response Theory Modeling (lecture video)\nHow to Write up Item Response Theory Modeling (lecture video)\nItem response theory: exercise discussion (video)\nHow to Conceive Knowledge Modeling (lecture video)\nHow to Conceive Knowledge Modeling (second lecture video)\nHow to Conceive Item Calibration Modeling, Part 1 (lecture video)\nHow to Conceive Item Calibration Modeling, Part 2 (lecture video)",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Item response theory: an introduction</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-019-kinds-of-tests/index.html",
+    "href": "IAS-019-kinds-of-tests/index.html",
+    "title": "19  Kinds of tests: achievement, aptitude, intelligence, personality and interests",
+    "section": "",
+    "text": "19.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Kinds of tests: achievement, aptitude, intelligence, personality and interests</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-019-kinds-of-tests/index.html#learning-objectives",
+    "href": "IAS-019-kinds-of-tests/index.html#learning-objectives",
+    "title": "19  Kinds of tests: achievement, aptitude, intelligence, personality and interests",
+    "section": "",
+    "text": "Classify a test by what it measures and how, and distinguish standardized from teacher-made and survey from diagnostic achievement tests.\nExplain the difference between achievement and aptitude tests as a difference in the use of scores and in the evidence that use needs.\nCompare theories of intelligence (one general factor, several abilities, a hierarchy of abilities) and interpret an IQ score with its percentile rank and its margin of error.\nEvaluate personality inventories, projective techniques and interest inventories by the evidence for the use made of them.\nRead a test review and choose a test for a stated purpose.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Kinds of tests: achievement, aptitude, intelligence, personality and interests</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-019-kinds-of-tests/index.html#summary",
+    "href": "IAS-019-kinds-of-tests/index.html#summary",
+    "title": "19  Kinds of tests: achievement, aptitude, intelligence, personality and interests",
+    "section": "19.2 Summary",
+    "text": "19.2 Summary\n\nTests of maximum performance (achievement, aptitude, intelligence) ask what people can do. Measures of typical performance (personality, interests) ask what they are usually like or prefer.\nAchievement tests look back at learning, and aptitude tests look forward to performance. Often the items are the same; the use, and the evidence it needs, are not.\nAbility tests correlate positively with one another, and some correlate more than others. The Cattell-Horn-Carroll theory puts both facts into one hierarchy, from narrow and broad abilities to a general factor.\nA modern IQ is a standard score within an age group, with error and with norms that age. It is not a quotient, an amount or a fixed property.\nPersonality inventories have modest support for well-chosen uses. Most scores from projective techniques do not have support.\nInterest inventories open conversations about careers. Interests are not abilities, and a flat profile has no meaningful code.\nChoose a test by starting from the decision to be made, reading independent reviews, and checking norms, reliability and validity evidence for that use.",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Kinds of tests: achievement, aptitude, intelligence, personality and interests</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-019-kinds-of-tests/index.html#watch",
+    "href": "IAS-019-kinds-of-tests/index.html#watch",
+    "title": "19  Kinds of tests: achievement, aptitude, intelligence, personality and interests",
+    "section": "19.3 Watch",
+    "text": "19.3 Watch\n\nTypes of Tests is a Dog’s Tricks, Learning Speed and Temperament\nStandard Error of Measurement is also an Average\nPercentile Rank is Reverse Rank\nQuestions and Exercises: Achievement Test (video)\nQuestions and Exercises: Aptitude Test (video)\nQuestions and Exercises: Intelligence Test (video)\nQuestions and Exercises: Personality Test (video)",
+    "crumbs": [
+      "Part V — Scores and decisions",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Kinds of tests: achievement, aptitude, intelligence, personality and interests</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-020-classroom-assessment/index.html",
+    "href": "IAS-020-classroom-assessment/index.html",
+    "title": "20  Classroom and formative assessment, grading and feedback",
+    "section": "",
+    "text": "20.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Classroom and formative assessment, grading and feedback</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-020-classroom-assessment/index.html#learning-objectives",
+    "href": "IAS-020-classroom-assessment/index.html#learning-objectives",
+    "title": "20  Classroom and formative assessment, grading and feedback",
+    "section": "",
+    "text": "Distinguish formative from summative assessment by the use made of the evidence, and explain what assessment for learning adds to assessment of learning.\nWrite learning targets that can be assessed, and check whether curriculum, instruction and assessment are aligned to them.\nGather classroom evidence with questioning, exit tickets, self-assessment and peer assessment, and use it to decide what to teach next.\nGive feedback about the task, the process and self-regulation, and evaluate claims about how much feedback improves learning.\nCombine component scores into a grade that means what it claims to mean, and compute the effective weight of each component.\nJudge the reliability and validity of classroom assessments in practical terms, and match the amount of evidence to the decision.",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Classroom and formative assessment, grading and feedback</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-020-classroom-assessment/index.html#summary",
+    "href": "IAS-020-classroom-assessment/index.html#summary",
+    "title": "20  Classroom and formative assessment, grading and feedback",
+    "section": "20.2 Summary",
+    "text": "20.2 Summary\n\nFormative and summative assessment differ in how the evidence is used. Formative evidence changes what teachers and students do while there is still time.\nThe formative cycle runs from target to evidence to interpretation to action. Without the last step the others are wasted.\nA learning target names observable learning; alignment means that curriculum, instruction and assessment match in content and in the kind of thinking.\nGood questions sample the whole class, exit tickets are sorted by target and by error, and self- and peer assessment teach students to judge work.\nFeedback about the task, the process and self-regulation usually helps; praise of the person seldom does. Average effects are positive and vary widely, and some feedback does harm.\nA grade should report achievement of the targets. Behavior and work habits belong in a separate report, and zeros and long-run averages can distort the message.\nAnnounced weights are not the weights that operate. In the example, an exam announced at 40% carried 68% of the differences among students.\nMatch the evidence to the decision: a short quiz can guide the next lesson, while a grade needs several kinds of evidence and a careful look at borderline cases.",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Classroom and formative assessment, grading and feedback</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-020-classroom-assessment/index.html#watch",
+    "href": "IAS-020-classroom-assessment/index.html#watch",
+    "title": "20  Classroom and formative assessment, grading and feedback",
+    "section": "20.3 Watch",
+    "text": "20.3 Watch\n\nTest to Learning Transition is a Combining Robot\nTrinity of Assessment\nAssessments on Textbook is CIA Integration",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Classroom and formative assessment, grading and feedback</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-021-ethics-standards/index.html",
+    "href": "IAS-021-ethics-standards/index.html",
+    "title": "21  Ethics, law and the testing Standards",
+    "section": "",
+    "text": "21.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Ethics, law and the testing Standards</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-021-ethics-standards/index.html#learning-objectives",
+    "href": "IAS-021-ethics-standards/index.html#learning-objectives",
+    "title": "21  Ethics, law and the testing Standards",
+    "section": "",
+    "text": "Explain the rights and responsibilities of test takers, and apply the ideas of informed consent, confidentiality and test security to everyday testing decisions.\nUse the Standards for Educational and Psychological Testing and the codes of fair testing practices to say who, the developer or the user, is responsible for what.\nOutline the main legal principles that affect educational testing in the United States, and compute and interpret an impact ratio for two groups.\nJudge whether a test-preparation practice is ethical and educationally defensible.\nWeigh the benefits and harms of high-stakes testing, including decision errors, retakes and score inflation, and recommend safeguards.",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Ethics, law and the testing Standards</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-021-ethics-standards/index.html#summary",
+    "href": "IAS-021-ethics-standards/index.html#summary",
+    "title": "21  Ethics, law and the testing Standards",
+    "section": "21.2 Summary",
+    "text": "21.2 Summary\n\nEthics, professional standards and law are three layers. A practice can satisfy one and fail another.\nTest takers have a right to be informed, to be treated fairly and to have their results explained and kept confidential, and they have responsibilities in return.\nThe Standards and the Code divide duties between those who develop tests and those who use them. Whoever makes a new use of a test must justify it.\nUnited States law bears on testing through accountability, disability and privacy statutes and through equal protection and due process, including notice and opportunity to learn. It changes, so check the current state of it.\nAn impact ratio below four fifths is a flag, not a verdict. Report the rates, the numbers of students and the final outcome.\nGood test preparation is honest and raises mastery of the domain, not only the score.\nEven a reliable test misclassifies students near the cut. Retakes reduce one kind of error and increase the other.\nGains on a high-stakes test need confirmation from evidence nobody was teaching to, and no important decision should rest on one score alone.",
+    "crumbs": [
+      "Part VI — Assessment in practice",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Ethics, law and the testing Standards</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-022-digital-assessment/index.html",
+    "href": "IAS-022-digital-assessment/index.html",
+    "title": "22  Computer-based, adaptive and digital assessment",
+    "section": "",
+    "text": "22.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Computer-based, adaptive and digital assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-022-digital-assessment/index.html#learning-objectives",
+    "href": "IAS-022-digital-assessment/index.html#learning-objectives",
+    "title": "22  Computer-based, adaptive and digital assessment",
+    "section": "",
+    "text": "Distinguish a paper test shown on a screen from digital assessment, and weigh the gains of digital delivery against its costs in validity, security and access.\nEvaluate a technology-enhanced item or an accessibility feature by asking whether it serves the construct or adds something irrelevant to it.\nExplain how an adaptive test chooses items, updates its estimate, stops and controls exposure, and compute the quantities behind each step.\nCompare fixed, multistage and adaptive designs on precision, item exposure and practical control.\nJudge the use of proctoring, security measures and learning analytics in terms of validity, fairness and privacy.",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Computer-based, adaptive and digital assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-022-digital-assessment/index.html#summary",
+    "href": "IAS-022-digital-assessment/index.html#summary",
+    "title": "22  Computer-based, adaptive and digital assessment",
+    "section": "22.2 Summary",
+    "text": "22.2 Summary\n\nDigital assessment changes the whole process of assessment, not only the medium. Its stages lead from paper to computer, Internet and platform.\nWith a limited supply of items, scalability, validity and security pull against one another. A richer supply of parallel items loosens the conflict.\nNew item types and accessibility features are judged by the same question: do they serve the construct or add something irrelevant to it?\nAn adaptive test repeats three steps: choose the item with the most information at the current estimate, score the answer, update the estimate and its standard error. A stopping rule ends the loop.\nMean exposure equals test length divided by bank size. Selection rules spread exposure; only a larger bank or a shorter test lowers its mean.\nMultistage tests adapt between modules. They give up a little precision for forms that can be reviewed in advance.\nSecurity flags, response times and risk predictions are signals. Their use needs validity evidence, human judgment, and respect for privacy.",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Computer-based, adaptive and digital assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-022-digital-assessment/index.html#watch",
+    "href": "IAS-022-digital-assessment/index.html#watch",
+    "title": "22  Computer-based, adaptive and digital assessment",
+    "section": "22.3 Watch",
+    "text": "22.3 Watch\n\nDigital Assessment is a Computer-Animated Film\nAIG is Relief Pitcher for Computer Adaptive Test\nLearning Analytics Model is a Weather Forecast\nConstruct-Irrelevant Variance is a Singing Contest Judged Through Different Microphones\nMultistage Testing is a Ski School’s Warm-Up Run\nHow to Conceive Assessments on the Internet (AoI) Trilemma (lecture video)\nHow to Conceive Assessments on the Internet (AoI) Trilemma (lecture video, Korean)\nHow to Conceive Digital Transformation of Assessment (lecture video)\nHow to Conceive Digital Transformation of Assessment (lecture video, Korean)",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Computer-based, adaptive and digital assessment</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-023-ai-in-assessment/index.html",
+    "href": "IAS-023-ai-in-assessment/index.html",
+    "title": "23  AI in assessment: automated scoring, item generation and generative AI",
+    "section": "",
+    "text": "23.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>AI in assessment: automated scoring, item generation and generative AI</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-023-ai-in-assessment/index.html#learning-objectives",
+    "href": "IAS-023-ai-in-assessment/index.html#learning-objectives",
+    "title": "23  AI in assessment: automated scoring, item generation and generative AI",
+    "section": "",
+    "text": "Explain in outline how feature-based and neural engines score essays and short answers, and what each can and cannot take as evidence of quality.\nEvaluate an automated scoring engine by its agreement with human raters, the quadratic weighted kappa, the standardized mean difference and checks within subgroups.\nDescribe how items are generated from templates and by language models, and apply review, field testing and item analysis to decide which generated items may be used.\nJudge how generative AI affects the meaning of scores on tests and assignments, and interpret what a flag from an AI-text detector does and does not show.\nApply the principles of fairness, transparency, explanation and human oversight to scoring, feedback and decisions that involve AI.",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>AI in assessment: automated scoring, item generation and generative AI</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-023-ai-in-assessment/index.html#summary",
+    "href": "IAS-023-ai-in-assessment/index.html#summary",
+    "title": "23  AI in assessment: automated scoring, item generation and generative AI",
+    "section": "23.2 Summary",
+    "text": "23.2 Summary\n\nAI scores responses, produces items and is available to test takers. Each use raises the familiar questions of validity, reliability and fairness, and people remain responsible for the answers.\nFeature-based engines are open to inspection but work with proxies; neural engines capture more and explain less. Both learn from human scores.\nQWK weighs each disagreement by the square of its size and corrects for chance. Report it with exact agreement and SMD, next to the same figures for two humans.\nCheck every group. An engine can pass all overall criteria and still be unfair.\nGenerated items are drafts. Recompute keys, review, field test and analyze them before use; similar items need not be equally difficult.\nWhether AI use harms validity depends on the claim. State the claim and the rule before the work begins.\nThe meaning of a detector flag depends on how common AI use is and on the rate of false flags. A flag is not proof.\nFairness, transparency, explanation, privacy, oversight and monitoring should be settled before a system is used, and more strictly as the stakes rise.",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>AI in assessment: automated scoring, item generation and generative AI</span>"
+    ]
+  },
+  {
+    "objectID": "IAS-023-ai-in-assessment/index.html#watch",
+    "href": "IAS-023-ai-in-assessment/index.html#watch",
+    "title": "23  AI in assessment: automated scoring, item generation and generative AI",
+    "section": "23.3 Watch",
+    "text": "23.3 Watch\n\nAutomatic Item Generation is Fish-shaped Breads\nAIG vs Human Writing is the Race between Car and Horse\nMachine Metacognition\nInter-Rater Reliability is Two Radiologists Reading the Same Scan\nConditional Probability is a Smoke Alarm Going Off",
+    "crumbs": [
+      "Part VII — Digital and AI-based assessment",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>AI in assessment: automated scoring, item generation and generative AI</span>"
+    ]
+  }
+]
