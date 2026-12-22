@@ -57,7 +57,7 @@
     "href": "IST-001-introduction-to-statistics/index.html#explore-further",
     "title": "1  Introduction to statistics",
     "section": "1.3 Explore further",
-    "text": "1.3 Explore further\n\nAnalogies\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)\n\n\n\nPlay\n\nAsk 5 students or 50. How wrong can your average be? Draft · Learning Objective 2",
+    "text": "1.3 Explore further\n\nAnalogies\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)\n\n\n\nPlay\n\nAsk 5 students or 50. How wrong can your average be? Draft · Learning Objective 2\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 4\nEveryone in the study is the same age. Is age still a variable? Draft · Learning Objective 3",
     "crumbs": [
       "Part I — Describing data (shared with IST)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
@@ -145,7 +145,7 @@
     "href": "IST-003-central-tendency/index.html#explore-further",
     "title": "3  Measures of central tendency",
     "section": "3.3 Explore further",
-    "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nPlay\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4",
+    "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nPlay\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 3",
     "crumbs": [
       "Part I — Describing data (shared with IST)",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
@@ -486,7 +486,7 @@
     "href": "IQR-005-problems-variables-hypotheses/index.html#explore-further",
     "title": "11  Research problems, variables and hypotheses",
     "section": "11.3 Explore further",
-    "text": "11.3 Explore further\n\nAnalogies\n\nIV and DV Identification is Paternity Confirmation\n\n\n\nVideos and labs\n\nIdentifying Research Problems, Variables, and Hypotheses (lecture presentation video)",
+    "text": "11.3 Explore further\n\nAnalogies\n\nIV and DV Identification is Paternity Confirmation\n\n\n\nVideos and labs\n\nIdentifying Research Problems, Variables, and Hypotheses (lecture presentation video)\n\n\n\nPlay\n\nEveryone in the study is the same age. Is age still a variable? Draft · Learning Objective 3",
     "crumbs": [
       "Part II — Foundations of quantitative research",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Research problems, variables and hypotheses</span>"
@@ -574,7 +574,7 @@
     "href": "IQR-007-quasi-and-non-experimental-designs/index.html#explore-further",
     "title": "13  Quasi-experimental and non-experimental designs",
     "section": "13.3 Explore further",
-    "text": "13.3 Explore further\n\nAnalogies\n\nConfounding Variable is the Tutor Who Came with the New Textbook\n\n\n\nVideos and labs\n\nQuasi-Experimental Design (lecture video)\nQuasi-Experimental Design (lecture note overview video)\nNon-Experimental Design (lecture video)\nNon-Experimental Design (lecture note overview video)",
+    "text": "13.3 Explore further\n\nAnalogies\n\nConfounding Variable is the Tutor Who Came with the New Textbook\n\n\n\nVideos and labs\n\nQuasi-Experimental Design (lecture video)\nQuasi-Experimental Design (lecture note overview video)\nNon-Experimental Design (lecture video)\nNon-Experimental Design (lecture note overview video)\n\n\n\nPlay\n\nWho decided which group each student was in? Draft · Learning Objective 1",
     "crumbs": [
       "Part III — Research designs",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>Quasi-experimental and non-experimental designs</span>"
@@ -618,7 +618,7 @@
     "href": "IQR-014-correlational-causal-comparative/index.html#explore-further",
     "title": "14  Correlational and causal-comparative research",
     "section": "14.3 Explore further",
-    "text": "14.3 Explore further\n\nAnalogies\n\nCorrelation and Causation is the Rooster and the Sunrise\n\n\n\nVideos and labs\n\nNon-experimental Design (lecture presentation video; ex post facto, correlational and causal-comparative research in the first eleven minutes)",
+    "text": "14.3 Explore further\n\nAnalogies\n\nCorrelation and Causation is the Rooster and the Sunrise\n\n\n\nVideos and labs\n\nNon-experimental Design (lecture presentation video; ex post facto, correlational and causal-comparative research in the first eleven minutes)\n\n\n\nPlay\n\nWho decided which group each student was in? Draft · Learning Objective 1",
     "crumbs": [
       "Part III — Research designs",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Correlational and causal-comparative research</span>"
@@ -838,7 +838,7 @@
     "href": "IQR-011-question-to-analysis/index.html#explore-further",
     "title": "19  From question to analysis: inferential statistics for researchers",
     "section": "19.3 Explore further",
-    "text": "19.3 Explore further\n\nAnalogies\n\nLevel of Measurement is Measuring Running\nAssumption Testing is an Ethics Exam\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)",
+    "text": "19.3 Explore further\n\nAnalogies\n\nLevel of Measurement is Measuring Running\nAssumption Testing is an Ethics Exam\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)\n\n\n\nPlay\n\nYou have the question. Which analysis answers it? Draft · Learning Objective 2",
     "crumbs": [
       "Part V — Analysis and reporting",
       "<span class='chapter-number'>19</span>  <span class='chapter-title'>From question to analysis: inferential statistics for researchers</span>"
