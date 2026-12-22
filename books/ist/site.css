@@ -1,0 +1,75 @@
+/* Site-only layout fixes for Quarto's header and sidebar on small screens
+   (TE-113). scripts/build_site.py copies this file into every book project of
+   the living edition; the book editions do not use it. 991.98px is the width
+   below which Quarto shows the header and turns the sidebar into a menu.
+   scripts/check_site_layout.mjs checks the result at 320, 360 and 390 px. */
+
+@media (max-width: 991.98px) {
+  /* Header: one line. The breadcrumb takes the room between the two buttons
+     and ends in an ellipsis when it does not fit. */
+  .quarto-secondary-nav nav.quarto-page-breadcrumbs {
+    flex: 1 1 auto;
+    margin-left: 0;
+    min-width: 0;
+    padding-block: .5rem;
+  }
+  .quarto-secondary-nav nav.quarto-page-breadcrumbs + a {
+    flex-grow: 0 !important;
+  }
+  .quarto-secondary-nav .quarto-btn-toggle,
+  .quarto-secondary-nav .quarto-search-button {
+    flex: none;
+  }
+  .quarto-secondary-nav nav.quarto-page-breadcrumbs ol.breadcrumb {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+  .quarto-secondary-nav .breadcrumb-item {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* Sidebar: never wider than the screen; long titles wrap, and their further
+     lines start under the title, not under the chapter number. */
+  #quarto-sidebar {
+    max-width: 100vw;
+  }
+  #quarto-sidebar .sidebar-menu-container {
+    min-width: 0;
+    white-space: normal;
+  }
+  #quarto-sidebar .sidebar-item {
+    line-height: 1.25rem;
+  }
+  #quarto-sidebar .menu-text {
+    display: block;
+    overflow-wrap: anywhere;
+    padding-left: 1em;
+    text-indent: -1em;
+  }
+  #quarto-sidebar .menu-text:has(> .chapter-number) {
+    display: flex;
+    padding-left: 0;
+    text-indent: 0;
+  }
+  #quarto-sidebar .menu-text > .chapter-number {
+    flex: none;
+    margin-right: .25em;
+  }
+}
+
+/* Phones: the header names the chapter only, without its part, and the search
+   button leaves it more room. */
+@media (max-width: 576px) {
+  .quarto-secondary-nav button.quarto-search-button {
+    padding-left: .5em;
+  }
+  .quarto-secondary-nav .breadcrumb-item:not(:last-child) {
+    display: none;
+  }
+  .quarto-secondary-nav .breadcrumb-item:last-child::before {
+    content: none;
+  }
+}

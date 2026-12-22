@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Introduction to Statistics",
     "section": "",
-    "text": "Introduction to Statistics\nFrom describing data to inference: frequency distributions and graphs, central tendency, dispersion, standard scores and association; probability, sampling distributions and hypothesis testing with z and t tests; analysis of variance; chi-square and nonparametric tests; and simple and multiple regression.\nAll books · ChoiFran’s Analogy",
+    "text": "Contents\nFrom describing data to inference: frequency distributions and graphs, central tendency, dispersion, standard scores and association; probability, sampling distributions and hypothesis testing with z and t tests; analysis of variance; chi-square and nonparametric tests; and simple and multiple regression.\nAll books · ChoiFran’s Analogy",
     "crumbs": [
       "Introduction to Statistics"
     ]
@@ -13,8 +13,8 @@
     "objectID": "index.html#contents",
     "href": "index.html#contents",
     "title": "Introduction to Statistics",
-    "section": "Contents",
-    "text": "Contents\n\nPart I — Describing data\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — From samples to inference\n\nProbability and sampling distributions\nHypothesis testing and the z test\nOne-sample t test, effect sizes and interval estimates\nIndependent-samples t test\nDependent-samples t test\nStatistical power, effect size and sample size\n\n\n\nPart III — Comparing several groups\n\nOne-way analysis of variance and multiple comparisons\nFactorial analysis of variance and interaction\nRepeated-measures analysis of variance\n\n\n\nPart IV — Categorical and rank-based methods\n\nChi-square goodness-of-fit test\nChi-square test of independence\nNonparametric tests\n\n\n\nPart V — Regression\n\nSimple linear regression\nMultiple regression",
+    "section": "",
+    "text": "Part I — Describing data\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — From samples to inference\n\nProbability and sampling distributions\nHypothesis testing and the z test\nOne-sample t test, effect sizes and interval estimates\nIndependent-samples t test\nDependent-samples t test\nStatistical power, effect size and sample size\n\n\n\nPart III — Comparing several groups\n\nOne-way analysis of variance and multiple comparisons\nFactorial analysis of variance and interaction\nRepeated-measures analysis of variance\n\n\n\nPart IV — Categorical and rank-based methods\n\nChi-square goodness-of-fit test\nChi-square test of independence\nNonparametric tests\n\n\n\nPart V — Regression\n\nSimple linear regression\nMultiple regression",
     "crumbs": [
       "Introduction to Statistics"
     ]
@@ -145,7 +145,7 @@
     "href": "IST-003-central-tendency/index.html#explore-further",
     "title": "3  Measures of central tendency",
     "section": "3.3 Explore further",
-    "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video, CFH!115 recording)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nPlay\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4",
+    "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nPlay\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
@@ -189,7 +189,7 @@
     "href": "IST-004-dispersion/index.html#explore-further",
     "title": "4  Measures of dispersion",
     "section": "4.3 Explore further",
-    "text": "4.3 Explore further\n\nAnalogies\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video, CFH!117 recording)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Measures of Dispersion using RStudio Cloud\nCFH Analyze: Compute Scale Scores with Google Sheets\n\n\n\nPlay\n\nWhich number panics first when one score runs away? Draft · Learning Objectives 1, 2 and 4",
+    "text": "4.3 Explore further\n\nAnalogies\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Measures of Dispersion using RStudio Cloud\nCFH Analyze: Compute Scale Scores with Google Sheets\n\n\n\nPlay\n\nWhich number panics first when one score runs away? Draft · Learning Objectives 1, 2 and 4",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
@@ -233,7 +233,7 @@
     "href": "IST-005-normal-distributions-standard-scores/index.html#explore-further",
     "title": "5  Normal distributions and standard scores",
     "section": "5.3 Explore further",
-    "text": "5.3 Explore further\n\nAnalogies\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nDistribution Table is Vending Machine\n\n\n\nVideos and labs\n\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video, CFH!119 recording)\nThoughts and Questions: Normal Distributions and Standard Scores (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Z Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Normal Distribution Data using RStudio Cloud",
+    "text": "5.3 Explore further\n\nAnalogies\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nDistribution Table is Vending Machine\n\n\n\nVideos and labs\n\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video)\nThoughts and Questions: Normal Distributions and Standard Scores (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Z Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Normal Distribution Data using RStudio Cloud",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"

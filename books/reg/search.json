@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Regression Analysis",
     "section": "",
-    "text": "Regression Analysis\nA graduate textbook on modeling an outcome from one or more predictors and reading what the model says. It starts again from simple regression and moves through statistical control, multiple regression, categorical predictors, assumptions and diagnostics, model building and reporting; then prediction, cross-validation and regularization; moderation, mediation and the limits of causal claims; logistic, ordinal, multinomial and count regression within the generalized linear model, and nonlinear regression; and Bayesian, factor and multilevel models. Written for students who have completed Introduction to Statistics.\nAll books · ChoiFran’s Analogy",
+    "text": "Contents\nA graduate textbook on modeling an outcome from one or more predictors and reading what the model says. It starts again from simple regression and moves through statistical control, multiple regression, categorical predictors, assumptions and diagnostics, model building and reporting; then prediction, cross-validation and regularization; moderation, mediation and the limits of causal claims; logistic, ordinal, multinomial and count regression within the generalized linear model, and nonlinear regression; and Bayesian, factor and multilevel models. Written for students who have completed Introduction to Statistics.\nAll books · ChoiFran’s Analogy",
     "crumbs": [
       "Regression Analysis"
     ]
@@ -13,8 +13,8 @@
     "objectID": "index.html#contents",
     "href": "index.html#contents",
     "title": "Regression Analysis",
-    "section": "Contents",
-    "text": "Contents\n\nPart I — Foundations of regression modeling\n\nModeling and simple linear regression\nStatistical control: partial and part correlation\nMultiple linear regression\nCategorical predictors and dummy coding\n\n\n\nPart II — Building and checking models\n\nRegression assumptions\nDiagnostics: outliers, influence, multicollinearity\nModel building and selection: hierarchical blocks and R² change\nBootstrap and robust regression\nReporting a multiple regression analysis\n\n\n\nPart III — Prediction\n\nPrediction, overfitting and cross-validation\nRegularized regression: ridge and lasso\n\n\n\nPart IV — Interaction, indirect effects and causation\n\nModeration and interaction\nMediation\nCausal inference and the limits of statistical control\n\n\n\nPart V — Generalized linear models\n\nLogistic regression\nOrdinal regression\nMultinomial regression\nThe generalized linear model\nPoisson and count regression\nNonlinear regression\n\n\n\nPart VI — Extensions and bridges\n\nBayesian regression\nFactor models and composite predictors\nMultilevel regression",
+    "section": "",
+    "text": "Part I — Foundations of regression modeling\n\nModeling and simple linear regression\nStatistical control: partial and part correlation\nMultiple linear regression\nCategorical predictors and dummy coding\n\n\n\nPart II — Building and checking models\n\nRegression assumptions\nDiagnostics: outliers, influence, multicollinearity\nModel building and selection: hierarchical blocks and R² change\nBootstrap and robust regression\nReporting a multiple regression analysis\n\n\n\nPart III — Prediction\n\nPrediction, overfitting and cross-validation\nRegularized regression: ridge and lasso\n\n\n\nPart IV — Interaction, indirect effects and causation\n\nModeration and interaction\nMediation\nCausal inference and the limits of statistical control\n\n\n\nPart V — Generalized linear models\n\nLogistic regression\nOrdinal regression\nMultinomial regression\nThe generalized linear model\nPoisson and count regression\nNonlinear regression\n\n\n\nPart VI — Extensions and bridges\n\nBayesian regression\nFactor models and composite predictors\nMultilevel regression",
     "crumbs": [
       "Regression Analysis"
     ]
