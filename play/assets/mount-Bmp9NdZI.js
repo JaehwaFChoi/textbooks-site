@@ -1,0 +1,1 @@
+import{E as e,n as t,t as n}from"./lo-index-630jvY8i.js";function r(r){e(t,{target:document.getElementById(`app`),props:{index:n,entries:r.scenes.map(e=>({scene:e,load:()=>Promise.resolve(r)}))}})}export{r as t};
