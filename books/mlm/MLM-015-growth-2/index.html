@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -397,7 +397,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Decompose</strong> a time-varying covariate into a within-person and a between-person part by person-mean centering, and <strong>interpret</strong> the two effects and their difference.</li>
 <li><strong>Model</strong> nonlinear change with polynomial, piecewise (including discontinuities) and intrinsically nonlinear (exponential, logistic) trajectories, and <strong>choose</strong> among them by the kind of change, additive or multiplicative, and by the design.</li>
 <li><strong>Specify</strong> and <strong>compare</strong> residual covariance structures for the occasions (independent, first-order autoregressive, heterogeneous) with deviance tests and information criteria, and <strong>explain</strong> how they interact with the random effects.</li>
-<li><strong>Fit</strong> these models in Python and <strong>plot</strong> model-implied trajectories for prototypical persons.</li>
+<li><strong>Fit</strong> these models in Python or R and <strong>plot</strong> model-implied trajectories for prototypical persons.</li>
 </ol>
 </section>
 <section id="summary" class="level2" data-number="15.2">
@@ -407,7 +407,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Time-varying covariates must be split by person-mean centering into a within-person effect and a between-person effect; their difference is the contextual effect, and an uncentered coefficient blends them.</li>
 <li>Polynomial and piecewise trajectories stay linear in their parameters; read the linear term of a quadratic as the rate at time zero, and do not extrapolate polynomials. Piecewise codes give slopes before and after a change and a jump at it.</li>
 <li>Additive change calls for a linear trend and multiplicative change for an exponential one (log-linear least squares); bounded growth calls for a curve with an asymptote such as the logistic, fitted iteratively from starting values.</li>
-<li>Residual structures (independent, heterogeneous, autoregressive) are compared with the same fixed and random effects; they mostly affect standard errors and variance components. <code>MixedLM</code> fits independent residuals only, and other structures can be fitted by writing the likelihood with <code>NumPy</code> and <code>SciPy</code>.</li>
+<li>Residual structures (independent, heterogeneous, autoregressive) are compared with the same fixed and random effects; they mostly affect standard errors and variance components. <code>MixedLM</code> fits independent residuals only, and other structures can be fitted by writing the likelihood with <code>NumPy</code> and <code>SciPy</code>; in R, <code>lme</code> of <code>nlme</code> fits them directly.</li>
 <li>Plot model-implied trajectories for prototypical persons to read interactions and curvature.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->

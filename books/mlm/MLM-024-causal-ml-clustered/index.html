@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -407,7 +407,7 @@ ul.task-list li input[type="checkbox"] {
 <li>The correlated random effects (Mundlak) model adds cluster means of the level-1 predictors, reproduces the within estimate, keeps level-2 predictors, and tests the random-intercept assumption through the cluster-mean coefficient.</li>
 <li>Propensity scores in clustered data must include the cluster (fixed effects or cluster means), the outcome model and standard errors must respect clustering, and within-cluster matching holds the cluster constant by design.</li>
 <li>Cluster-randomized trials are causal by design; analyze them with the treatment at level two, and plan them with the design effect, because precision depends mainly on the number of clusters.</li>
-<li>Ordinary cross-validation leaks across clusters and flatters flexible models; grouped cross-validation (<code>GroupKFold</code>) estimates accuracy for new clusters. Predictions for known clusters can use their random effects; predictions for new clusters cannot.</li>
+<li>Ordinary cross-validation leaks across clusters and flatters flexible models; grouped cross-validation (<code>GroupKFold</code> in <code>scikit-learn</code>, folds drawn over schools in R) estimates accuracy for new clusters. Predictions for known clusters can use their random effects; predictions for new clusters cannot.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

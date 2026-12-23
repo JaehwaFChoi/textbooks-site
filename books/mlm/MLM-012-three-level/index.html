@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -398,7 +398,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Write</strong> a three-level model as level-1, level-2 and level-3 equations and as one combined equation, naming each fixed effect and variance component.</li>
 <li><strong>Partition</strong> the outcome variance across three levels, and <strong>compute</strong> and <strong>interpret</strong> the intraclass correlations at each level.</li>
 <li><strong>Explain</strong> what happens to variance components and standard errors when a level is ignored, and <strong>decide</strong> with theory and data which levels to model.</li>
-<li><strong>Fit</strong>, <strong>check</strong> and <strong>report</strong> three-level models with random intercepts and random slopes in <code>statsmodels</code>.</li>
+<li><strong>Fit</strong>, <strong>check</strong> and <strong>report</strong> three-level models with random intercepts and random slopes in Python (<code>statsmodels</code>) or R (<code>lme4</code>).</li>
 </ol>
 </section>
 <section id="summary" class="level2" data-number="12.2">
@@ -409,7 +409,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Which levels to model is a substantive decision, supported by the variance at each level and kept parsimonious.</li>
 <li>An ignored level’s variance moves to its neighbours, and the standard errors of predictors measured at that level become too small.</li>
 <li>Slopes can vary at both upper levels; a three-level cross-level interaction asks whether a top-level characteristic changes the effect of a middle-level characteristic on the outcome.</li>
-<li>In <code>statsmodels</code>, the top level is <code>groups</code> and the middle level enters as variance components; check convergence, and in balanced designs the moment estimators give an independent check.</li>
+<li>In <code>statsmodels</code>, the top level is <code>groups</code> and the middle level enters as variance components; in <code>lme4</code>, each level has its own random term; check convergence, and in balanced designs the moment estimators give an independent check.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

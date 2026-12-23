@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -425,7 +425,7 @@ window.Quarto = {
 <li><strong>Write</strong> the multilevel logistic model as level-1 and level-2 equations and as one combined equation on the logit scale, and <strong>explain</strong> why a linear model fails for a binary outcome.</li>
 <li><strong>Compute</strong> and <strong>interpret</strong> the intraclass correlation on the latent-response scale and the median odds ratio from the between-group variance.</li>
 <li><strong>Distinguish</strong> subject-specific (conditional) from population-averaged (marginal) effects, and <strong>predict</strong> which is larger and by how much.</li>
-<li><strong>Fit</strong> multilevel logistic models in Python with <code>Bambi</code>, <strong>compare</strong> them with the variational fit of <code>statsmodels</code> and a population-averaged GEE fit, and <strong>explain</strong> how the estimation methods differ.</li>
+<li><strong>Fit</strong> multilevel logistic models in Python with <code>Bambi</code> or in R with <code>brms</code>, <strong>compare</strong> them with a fast approximate fit (variational in <code>statsmodels</code>, Laplace in <code>lme4</code>) and a population-averaged GEE fit, and <strong>explain</strong> how the estimation methods differ.</li>
 <li><strong>Report</strong> fixed effects as odds ratios with intervals, predicted probabilities and average marginal effects, without overstating what an odds ratio means.</li>
 </ol>
 </section>
@@ -436,7 +436,7 @@ window.Quarto = {
 <li>The multilevel logistic model (a hierarchical generalized linear model) puts the logit at level one, with Bernoulli variation and no residual term, and lets intercepts and slopes vary across groups exactly as in the linear model.</li>
 <li>On the latent-response scale the level-1 variance is fixed at <span class="math inline">\(\pi^2/3\)</span>; the ICC <span class="math inline">\(\tau_{00}/(\tau_{00} + \pi^2/3)\)</span> and the median odds ratio summarize group differences.</li>
 <li>Fixed effects are subject-specific; population-averaged effects are smaller in absolute value by about <span class="math inline">\(1/\sqrt{1 + 0.346\,\tau_{00}}\)</span> and are estimated by GEE or by averaging the mixed model over its random effects.</li>
-<li>Estimation needs an integral with no closed form: quasi-likelihood is fast but biased, Laplace and adaptive quadrature approximate the likelihood, and Bayesian sampling (in Python, <code>Bambi</code> with <code>PyMC</code>) avoids the approximation.</li>
+<li>Estimation needs an integral with no closed form: quasi-likelihood is fast but biased, Laplace and adaptive quadrature approximate the likelihood, and Bayesian sampling (<code>Bambi</code> with <code>PyMC</code> in Python, <code>brms</code> with <code>Stan</code> in R) avoids the approximation.</li>
 <li>Report odds ratios with intervals, translate them into predicted probabilities and average marginal effects, and say which scale and which population each number describes.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->

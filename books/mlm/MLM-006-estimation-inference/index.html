@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -425,7 +425,7 @@ window.Quarto = {
 <li><strong>Explain</strong> how maximum likelihood estimates a mixed model by climbing the log-likelihood iteratively, and what starting values, local maxima and convergence mean.</li>
 <li><strong>Distinguish</strong> maximum likelihood (ML) from restricted maximum likelihood (REML), and <strong>choose</strong> REML for variance components and ML for comparing models that differ in their fixed effects.</li>
 <li><strong>Compute</strong> and <strong>interpret</strong> empirical Bayes (BLUP) predictions of random effects and the shrinkage they show.</li>
-<li><strong>Test</strong> fixed effects with Wald <span class="math inline">\(z\)</span> and <span class="math inline">\(t\)</span> statistics and with likelihood-ratio (deviance) tests, and <strong>explain</strong> the denominator degrees-of-freedom problem and what <code>statsmodels</code> does and does not provide for it.</li>
+<li><strong>Test</strong> fixed effects with Wald <span class="math inline">\(z\)</span> and <span class="math inline">\(t\)</span> statistics and with likelihood-ratio (deviance) tests, and <strong>explain</strong> the denominator degrees-of-freedom problem and what <code>statsmodels</code> in Python and <code>lmerTest</code> in R do and do not provide for it.</li>
 <li><strong>Build</strong> Wald, profile-likelihood and parametric-bootstrap intervals, and <strong>test</strong> a variance component with a boundary-corrected likelihood-ratio test.</li>
 <li><strong>Recognize</strong> convergence failures and singular fits, and <strong>respond</strong> to them with sound remedies rather than by ignoring the warning.</li>
 </ol>
@@ -436,7 +436,7 @@ window.Quarto = {
 <li>A mixed model is estimated by maximizing a log-likelihood iteratively: gradient and curvature choose each step from starting values until the steps become negligible.</li>
 <li>ML treats the fixed effects as known and underestimates variance components with few clusters; REML corrects this. Use REML for variance components and ML deviances to compare models with different fixed effects.</li>
 <li>Empirical Bayes predictions shrink each cluster’s raw deviation by its reliability; they are accurate on average but pulled toward the average, more for small clusters.</li>
-<li>Wald <span class="math inline">\(z\)</span> tests are too liberal with few clusters. <code>statsmodels</code> gives no Satterthwaite or Kenward–Roger degrees of freedom; use <span class="math inline">\(t\)</span> with between-within degrees of freedom, likelihood-ratio tests or a parametric bootstrap.</li>
+<li>Wald <span class="math inline">\(z\)</span> tests are too liberal with few clusters. In R, <code>lmerTest</code> gives <span class="math inline">\(t\)</span> tests with Satterthwaite or Kenward–Roger degrees of freedom; <code>statsmodels</code> gives neither, so there use <span class="math inline">\(t\)</span> with between-within degrees of freedom, likelihood-ratio tests or a parametric bootstrap.</li>
 <li>Test variances with boundary-corrected mixtures of <span class="math inline">\(\chi^2\)</span>, and build profile or bootstrap intervals for them, never symmetric Wald intervals.</li>
 <li>Convergence warnings and singular fits mean the model asks more than the data can answer; refit, rescale and simplify, and never report a fit that did not converge.</li>
 </ul>

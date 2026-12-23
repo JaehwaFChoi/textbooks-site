@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -397,7 +397,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Write</strong> the within-cell and between-cell equations of a cross-classified random effects model, and <strong>interpret</strong> its variance components and its intra-row, intra-column and intra-cell correlations.</li>
 <li><strong>Add</strong> predictors at the level of either classification, and <strong>test</strong> whether the effect of a row-level predictor varies over columns.</li>
 <li><strong>Explain</strong> what goes wrong when crossed data are analyzed as if they were nested, or when a multiple-membership structure is reduced to a single membership.</li>
-<li><strong>Fit</strong> crossed models in Python by maximum likelihood (<code>statsmodels</code>) and in a Bayesian framework (<code>Bambi</code>), and <strong>write</strong> and <strong>fit</strong> a multiple-membership model with a weight matrix (<code>PyMC</code>).</li>
+<li><strong>Fit</strong> crossed models in Python or R by maximum likelihood (<code>statsmodels</code>, <code>lme4</code>) and in a Bayesian framework (<code>Bambi</code>, <code>brms</code>), and <strong>write</strong> and <strong>fit</strong> a multiple-membership model with membership weights (<code>PyMC</code>, <code>brms</code>).</li>
 </ol>
 </section>
 <section id="summary" class="level2" data-number="13.2">
@@ -409,6 +409,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Treating crossed data as nested misplaces variance and makes the standard errors of predictors on the dropped classification too small.</li>
 <li>Multiple-membership models replace a single cluster effect by a weighted average of the effects of all clusters a unit belonged to; assigning each unit to one cluster understates the cluster variance.</li>
 <li>In Python, <code>statsmodels</code> fits crossed models with variance components in a single group, <code>Bambi</code> fits them with crossed formula terms, and <code>PyMC</code> fits multiple-membership models with a weight matrix.</li>
+<li>In R, <code>lme4</code> and <code>brms</code> take crossed random effects as separate formula terms, and the <code>mm()</code> term of <code>brms</code> fits multiple-membership models.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

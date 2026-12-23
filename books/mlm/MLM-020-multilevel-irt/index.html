@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -426,7 +426,7 @@ window.Quarto = {
 <li><strong>Write</strong> the Rasch model as a two-level logistic model with item responses nested in persons, and <strong>translate</strong> between the item-dummy coefficients of that model and Rasch item difficulties and person abilities.</li>
 <li><strong>Extend</strong> the model to persons nested in schools, and <strong>compute</strong> and <strong>interpret</strong> the share of ability variance between schools.</li>
 <li><strong>Explain</strong> explanatory item response models: person covariates as a latent regression, item covariates as the linear logistic test model, and differential item functioning as a person-by-item interaction.</li>
-<li><strong>Fit</strong> multilevel Rasch models in Python with <code>Bambi</code>, including crossed random effects for persons and items, and <strong>compare</strong> them with a variational <code>statsmodels</code> fit.</li>
+<li><strong>Fit</strong> multilevel Rasch models in Python with <code>Bambi</code> or in R with <code>brms</code>, including crossed random effects for persons and items, and <strong>compare</strong> them with a fast approximate fit (variational in <code>statsmodels</code>, Laplace in <code>lme4</code>).</li>
 <li><strong>Report</strong> item difficulties, person abilities, variance shares, covariate effects and DIF on the logit scale with intervals, and <strong>relate</strong> them to the usual item response theory scale.</li>
 </ol>
 </section>
@@ -437,7 +437,7 @@ window.Quarto = {
 <li>With a reference item, the intercept is the reference item’s easiness and the dummy coefficients are differences; difficulty is minus easiness. Without an intercept, each item’s difficulty is minus its coefficient.</li>
 <li>Persons nested in schools add a level; the share of ability variance between schools is <span class="math inline">\(\tau_{\text{school}}/(\tau_{\text{school}} + \tau_{\text{person}})\)</span>, larger than the school share of a single response.</li>
 <li>Explanatory item response models add person covariates (latent regression), item features (the linear logistic test model, with random items crossed with persons) and person-by-item interactions (differential item functioning).</li>
-<li>In Python, <code>Bambi</code> with <code>PyMC</code> fits all of these as Bayesian multilevel logistic models; the posterior means of the person effects are EAP abilities. Models with item discrimination are factor models for binary items, outside this framework.</li>
+<li><code>Bambi</code> with <code>PyMC</code> in Python and <code>brms</code> with <code>Stan</code> in R fit all of these as Bayesian multilevel logistic models; the posterior means of the person effects are EAP abilities. Models with item discrimination are factor models for binary items, outside this framework.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

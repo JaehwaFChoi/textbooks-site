@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -426,7 +426,7 @@ window.Quarto = {
 <li><strong>Carry out</strong> multiple imputation that respects the clustering, <strong>combine</strong> the results with Rubin’s rules, and <strong>explain</strong> when likelihood-based estimation handles missing values without imputation.</li>
 <li><strong>Explain</strong> how sampling weights enter a multilevel model at each level, <strong>scale</strong> student-level weights, and <strong>judge</strong> when a design is informative enough that weights matter.</li>
 <li><strong>Describe</strong> the design of large-scale assessments such as PISA, TIMSS and NAEP (stratified multistage samples, total and replicate weights, plausible values) and <strong>organize</strong> their files for a multilevel analysis.</li>
-<li><strong>Analyze</strong> an assessment file with plausible values and replicate weights in Python and <strong>report</strong> the result.</li>
+<li><strong>Analyze</strong> an assessment file with plausible values and replicate weights in Python or R and <strong>report</strong> the result.</li>
 </ol>
 </section>
 <section id="summary" class="level2" data-number="23.2">
@@ -437,7 +437,7 @@ window.Quarto = {
 <li>Mixed models handle a missing outcome under MAR by likelihood; a missing predictor needs imputation, a joint model, or a Bayesian model.</li>
 <li>Sampling weights in a multilevel model are level-specific and enter a pseudo-likelihood; student weights must be scaled (size or effective). Weights matter when the design is informative given the model; compare weighted and unweighted estimates.</li>
 <li>Large-scale assessments use stratified multistage samples, replicate weights for variance, and plausible values for proficiency. Analyze each PV with full and replicate weights and combine; never average the PVs, and know what the conditioning model contained.</li>
-<li>In Python, <code>statsmodels</code> mixed models take no sampling weights and offer no multilevel FIML; this Unit’s imputation sampler, pseudo-likelihood and jackknife functions fill those gaps.</li>
+<li>In Python, <code>statsmodels</code> mixed models take no sampling weights and offer no multilevel FIML; this Unit’s imputation sampler, pseudo-likelihood and jackknife functions fill those gaps. In R, <code>mice</code> imputes two-level data and <code>survey</code> handles replicate weights, but <code>lme4</code> takes no sampling weights either.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -424,7 +424,7 @@ window.Quarto = {
 <ol type="1">
 <li><strong>Write</strong> a two-level model as a Bayesian model, with a prior for every fixed effect and variance component, and <strong>explain</strong> why its group estimates are partially pooled.</li>
 <li><strong>Choose</strong> and <strong>justify</strong> weakly informative priors for fixed effects, standard deviations (half-normal, half-<span class="math inline">\(t\)</span>) and correlations among random effects (LKJ), and <strong>check</strong> what a prior implies.</li>
-<li><strong>Fit</strong> multilevel models by Markov chain Monte Carlo with <code>Bambi</code> and <code>PyMC</code>, and <strong>use</strong> the non-centered parameterization when the sampler struggles.</li>
+<li><strong>Fit</strong> multilevel models by Markov chain Monte Carlo with <code>Bambi</code> and <code>PyMC</code> in Python or <code>brms</code> and Stan in R, and <strong>use</strong> the non-centered parameterization when the sampler struggles.</li>
 <li><strong>Diagnose</strong> a fit with <span class="math inline">\(\hat{R}\)</span>, bulk and tail effective sample sizes, divergent transitions, and trace and rank plots.</li>
 <li><strong>Check</strong> a model with posterior predictive checks, <strong>compare</strong> models with LOO and WAIC, and <strong>report</strong> posterior summaries.</li>
 </ol>
@@ -435,7 +435,7 @@ window.Quarto = {
 <li>A multilevel model is already half Bayesian: the level-2 distribution is a prior for the group effects whose parameters are learned from the data. A full Bayesian model adds priors for the fixed effects and variance components and draws conclusions from the joint posterior.</li>
 <li>Group estimates are partially pooled: each is a precision-weighted average of the group’s own data and the overall estimate, pulled further the smaller the group.</li>
 <li>Weakly informative priors are the current default: normal for fixed effects, half-normal or half-<span class="math inline">\(t\)</span> for standard deviations, LKJ for correlations among random effects. Check what a prior implies before using it.</li>
-<li><code>Bambi</code> fits common multilevel models from a formula; <code>PyMC</code> writes any model directly; both sample with NUTS, and <code>ArviZ</code> summarizes the draws.</li>
+<li><code>Bambi</code> fits common multilevel models from a formula; <code>PyMC</code> writes any model directly; both sample with NUTS, and <code>ArviZ</code> summarizes the draws. In R, <code>brms</code> and <code>rstan</code> play the same two parts, with <code>posterior</code> and <code>loo</code> for the summaries.</li>
 <li>Never use draws without checking them: several chains, <span class="math inline">\(\hat{R} &lt; 1.01\)</span>, adequate bulk and tail ESS, no divergences, and trace and rank plots that look like mixed noise. When groups are few or small, use the non-centered parameterization.</li>
 <li>Posterior predictive checks test whether the model reproduces features of the data; LOO and WAIC compare predictive accuracy, judged against the standard error of the difference.</li>
 <li>Report the model, priors, sampler settings, diagnostics and posterior summaries with intervals, and test the conclusions’ sensitivity to the priors.</li>

@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -424,7 +424,7 @@ window.Quarto = {
 <ol type="1">
 <li><strong>Explain</strong> why repeated measures form a two-level structure, occasions nested within persons, and <strong>arrange</strong> longitudinal data in person-period (long) form.</li>
 <li><strong>Write</strong> the unconditional means model and the unconditional linear growth model at level one, at level two and as one combined mixed model, and <strong>interpret</strong> initial status, rate of change and their variances and covariance.</li>
-<li><strong>Fit</strong> both models in Python with <code>statsmodels</code>, <strong>test</strong> whether rates of change vary across persons, and <strong>summarize</strong> how much within-person variance time explains.</li>
+<li><strong>Fit</strong> both models in Python with <code>statsmodels</code> or in R with <code>lme4</code>, <strong>test</strong> whether rates of change vary across persons, and <strong>summarize</strong> how much within-person variance time explains.</li>
 <li><strong>Explain</strong> how the coding of time fixes the meaning of the intercept, and <strong>compute</strong> the intercept variance and the intercept-slope correlation at any centering point.</li>
 <li><strong>Compare</strong> the multilevel growth model with repeated-measures analysis of variance and with person-by-person regression, especially for unbalanced and unequally spaced occasions.</li>
 </ol>
@@ -434,7 +434,7 @@ window.Quarto = {
 <ul>
 <li>Repeated measures are nested within persons: occasions are level one, persons level two, and longitudinal data are analyzed in person-period (long) form, one row per occasion.</li>
 <li>The unconditional means model is the baseline; its within-person variance contains all of each person’s change. The unconditional linear growth model gives each person an intercept (status where time is zero) and a slope (rate of change), and estimates their means, variances and covariance.</li>
-<li>In <code>statsmodels</code>, <code>mixedlm</code> with <code>re_formula="~time"</code> fits the growth model; a likelihood-ratio test with a mixture reference distribution tests whether rates of change vary, and the reduction in within-person variance is the pseudo-<span class="math inline">\(R^2\)</span> for time.</li>
+<li>In <code>statsmodels</code>, <code>mixedlm</code> with <code>re_formula="~time"</code> fits the growth model, and in <code>lme4</code>, <code>lmer</code> with the term <code>(1 + time | person)</code>; a likelihood-ratio test with a mixture reference distribution tests whether rates of change vary, and the reduction in within-person variance is the pseudo-<span class="math inline">\(R^2\)</span> for time.</li>
 <li>The coding of time decides what the intercept means; the intercept variance and the intercept-slope correlation change with the origin, while the slope, its variance and the fit do not.</li>
 <li>Person-by-person regression lines overstate individual differences; the model’s empirical Bayes predictions shrink toward the average, most for persons with few occasions.</li>
 <li>Unlike repeated-measures analysis of variance, the growth model keeps persons with missing occasions, uses actual times, and models individual differences in change, under a missing-at-random assumption.</li>

@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -395,7 +395,7 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li><strong>Explain</strong> why a single-level factor analysis of nested item responses can mislead, and <strong>decompose</strong> a covariance matrix of items into a within-group and a between-group part.</li>
 <li><strong>Write</strong> the two-level factor model, with a measurement model at each level, and <strong>relate</strong> it to the hierarchical multivariate linear model in which items are multiple outcomes nested in persons.</li>
-<li><strong>Fit</strong> level-specific and two-level factor models in Python (<code>NumPy</code> and <code>SciPy</code> for maximum likelihood, <code>PyMC</code> for a Bayesian model), and <strong>test</strong> cross-level invariance of the loadings.</li>
+<li><strong>Fit</strong> level-specific and two-level factor models in Python (<code>NumPy</code> and <code>SciPy</code> for maximum likelihood, <code>PyMC</code> for a Bayesian model) or in R (<code>lavaan</code> and <code>rstan</code>), and <strong>test</strong> cross-level invariance of the loadings.</li>
 <li><strong>Compute</strong> and <strong>interpret</strong> reliability at each level and the reliability of a group mean of a scale.</li>
 <li><strong>Report</strong> a multilevel factor analysis: the levels, the item ICCs, the model at each level, the invariance test, the fit and the level-specific reliabilities.</li>
 </ol>
@@ -405,7 +405,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>Factor models are latent variable models for continuous indicators of a continuous latent variable; the course deck reaches them through hierarchical multivariate linear models, with items or repeated measures as multiple outcomes nested in persons.</li>
 <li>With persons nested in groups, the total covariance matrix is the sum of a within-group and a between-group matrix; a single-level factor analysis blends them and can fit well while describing neither level.</li>
-<li>The two-level factor model gives each level its own loadings, factor variance and residuals; it is fitted to the pooled within and between matrices (Muthén’s approach), by full maximum likelihood, or as a Bayesian hierarchical model.</li>
+<li>The two-level factor model gives each level its own loadings, factor variance and residuals; it is fitted to the pooled within and between matrices (Muthén’s approach, shown in Python), by full maximum likelihood (<code>lavaan</code> in R), or as a Bayesian hierarchical model.</li>
 <li>Cross-level invariance of the loadings makes the between factor the group mean of the same construct; items with large between residuals point to group-level sources of difference.</li>
 <li>Report the item ICCs, the model and fit at each level, the invariance test, and omega at each level, plus the reliability of observed group means when they are used to compare groups.</li>
 </ul>

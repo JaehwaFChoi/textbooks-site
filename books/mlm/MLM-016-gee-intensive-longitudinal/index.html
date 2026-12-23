@@ -191,7 +191,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -418,7 +418,7 @@ window.Quarto = {
 <p>After working through this Unit, you will be able to:</p>
 <ol type="1">
 <li><strong>Distinguish</strong> population-averaged (marginal) from subject-specific (conditional) models, and <strong>explain</strong> why their coefficients differ under a nonlinear link but agree under the identity link.</li>
-<li><strong>Fit</strong> generalized estimating equations with a working correlation structure in Python, <strong>interpret</strong> their robust standard errors, and <strong>judge</strong> when a population-averaged model is the right choice.</li>
+<li><strong>Fit</strong> generalized estimating equations with a working correlation structure in Python (<code>statsmodels</code>) or R (<code>geepack</code>), <strong>interpret</strong> their robust standard errors, and <strong>judge</strong> when a population-averaged model is the right choice.</li>
 <li><strong>Analyze</strong> intensive longitudinal data by separating within-person from between-person effects with person-mean centering, and <strong>estimate</strong> within-person dynamics, including random within-person slopes and autoregressive inertia.</li>
 <li><strong>Contrast</strong> panel fixed-effects estimation with random-effects estimation, <strong>compute</strong> a Hausman test, and <strong>explain</strong> how adding person means to a random-effects model recovers the within-person estimate.</li>
 </ol>
@@ -430,7 +430,7 @@ window.Quarto = {
 <li>Generalized estimating equations fit population-averaged models with a working correlation and robust standard errors; the coefficients are consistent even if the working correlation is wrong. They need many clusters and missingness completely at random, and estimate no variance components.</li>
 <li>Intensive longitudinal data support within-person questions: person-mean centering separates within- and between-person effects, random within-person slopes capture reactivity, and a centered lag captures inertia, with a downward bias that shrinks as series lengthen. Dynamic structural equation models are the latent-mean extension.</li>
 <li>Fixed-effects estimation uses only within-person variation and removes all stable confounders; random effects assume them away. The Hausman test compares the two, and the within-between (Mundlak) model reproduces the fixed-effects estimate inside a multilevel model.</li>
-<li>In Python, <code>statsmodels</code> fits GEE and linear mixed models, <code>linearmodels</code> the panel estimators, and a few lines of <code>SciPy</code> the maximum-likelihood random-intercept logistic model.</li>
+<li>In Python, <code>statsmodels</code> fits GEE and linear mixed models, <code>linearmodels</code> the panel estimators, and a few lines of <code>SciPy</code> the maximum-likelihood random-intercept logistic model. In R, <code>geepack</code> fits GEE, <code>lme4</code> both kinds of mixed model and <code>plm</code> the panel estimators.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 

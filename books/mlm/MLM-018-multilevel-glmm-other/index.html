@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../MLM-003-python-workflow/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python workflow for multilevel data</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">A Python and R workflow for multilevel data</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -392,7 +392,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Detect</strong> overdispersion in a count model with posterior predictive checks, and <strong>choose</strong> among a negative binomial model, an observation-level random effect and a zero-inflated model.</li>
 <li><strong>Write</strong> and <strong>interpret</strong> a multilevel cumulative logit model for an ordinal outcome, including its thresholds, cumulative odds ratios and predicted category probabilities.</li>
 <li><strong>Write</strong> and <strong>interpret</strong> a multilevel multinomial logit model, with category-specific random effects and relative risk ratios.</li>
-<li><strong>Fit</strong> these models in Python with <code>Bambi</code> and <code>PyMC</code>, and <strong>compare</strong> them with <code>statsmodels</code> variational and GEE fits.</li>
+<li><strong>Fit</strong> these models in Python with <code>Bambi</code> or in R with <code>brms</code>, and <strong>compare</strong> them with a fast approximate fit and a GEE fit (<code>statsmodels</code>; <code>lme4</code> and <code>geepack</code>).</li>
 </ol>
 </section>
 <section id="summary" class="level2" data-number="18.2">
@@ -402,7 +402,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Count models use the log link and an offset for exposure; their coefficients are rate ratios, and with random intercepts the population-averaged slopes equal the subject-specific ones.</li>
 <li>Counts are usually overdispersed. A negative binomial model or an observation-level random effect adds the missing variation; zero inflation is for structural zeros. Posterior predictive checks show which model reproduces the data.</li>
 <li>The cumulative logit model uses thresholds on a latent scale and one set of cumulative odds ratios (proportional odds); the multinomial model has one logit, one set of coefficients and one random effect per non-reference category.</li>
-<li>In Python, <code>Bambi</code> fits all of these models with <code>PyMC</code>; <code>statsmodels</code> gives variational Poisson mixed models and GEE fits.</li>
+<li><code>Bambi</code> in Python and <code>brms</code> in R fit all of these models by Markov chain Monte Carlo; <code>statsmodels</code> gives variational Poisson mixed models and GEE fits, <code>lme4</code> and <code>geepack</code> a Laplace fit and GEE fits.</li>
 <li>Always translate effects into expected counts or category probabilities.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
