@@ -57,7 +57,7 @@
     "href": "MLM-001-why-multilevel/index.html#explore-further",
     "title": "1  Why multilevel models?",
     "section": "1.3 Explore further",
-    "text": "1.3 Explore further\n\nAnalogies\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\n\n\n\nVideos and labs\n\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nThe program does nothing. Why does it keep looking as if it worked? Draft · Learning Objectives 2 and 3\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
+    "text": "1.3 Explore further\n\nAnalogies\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nStratified and Cluster Sampling is Tasting a Box of Assorted Chocolates\n\n\n\nVideos and labs\n\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nThe program does nothing. Why does it keep looking as if it worked? Draft · Learning Objectives 2 and 3\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why multilevel models?</span>"
@@ -101,7 +101,7 @@
     "href": "MLM-002-regression-to-mixed-model/index.html#explore-further",
     "title": "2  From regression to the linear mixed model",
     "section": "2.3 Explore further",
-    "text": "2.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)\nHow to Conceive Linear Modeling, English lecture (video)\nHow to Conceive Linear Modeling (lecture video)\nHow to Conceive Linear Modeling Analysis Results (lecture video)\nCFH Analyze: How to Analyze Regression Modeling Assumptions (software lab video)\n\n\n\nChoiFran’s Play\n\nOnly a handful of students took the test at this school. Do you trust its average? Draft · Learning Objectives 3 and 5\nThese ten schools, or all schools? Draft · Learning Objective 2",
+    "text": "2.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nFixed and Random Effects are the Doses and the Clinics\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nStratified and Cluster Sampling is Tasting a Box of Assorted Chocolates\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)\nHow to Conceive Linear Modeling, English lecture (video)\nHow to Conceive Linear Modeling (lecture video)\nHow to Conceive Linear Modeling Analysis Results (lecture video)\nCFH Analyze: How to Analyze Regression Modeling Assumptions (software lab video)\n\n\n\nChoiFran’s Play\n\nOnly a handful of students took the test at this school. Do you trust its average? Draft · Learning Objectives 3 and 5\nThese ten schools, or all schools? Draft · Learning Objective 2",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>From regression to the linear mixed model</span>"
@@ -178,7 +178,7 @@
     "href": "MLM-004-null-model-icc/index.html#explore-further",
     "title": "4  The null model and the intraclass correlation",
     "section": "4.3 Explore further",
-    "text": "4.3 Explore further\n\nAnalogies\n\nExplained Variance is Proportion of Pizza Eaten\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video; the null model and the intraclass correlation)\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet\nCFH Analyze: Simple Linear Regression using Google Sheet (additional resource)\n\n\n\nChoiFran’s Play\n\nYou tested 1,000 students. How many do they count for? Draft · Learning Objectives 2 and 5",
+    "text": "4.3 Explore further\n\nAnalogies\n\nExplained Variance is Proportion of Pizza Eaten\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nThe Two-Level Model is Tomato Plants in Garden Plots\nShrinkage is a Rookie’s Batting Average After Four At-Bats\nWald and Likelihood-Ratio Tests is Judging a Summit From the Top and From the Trail\nTesting a Variance on the Boundary is a Kitchen Scale That Cannot Read Below Zero\nStratified and Cluster Sampling is Tasting a Box of Assorted Chocolates\nSample Size Planning is Rolling a Die to Catch a Loaded One\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video; the null model and the intraclass correlation)\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet\nCFH Analyze: Simple Linear Regression using Google Sheet (additional resource)\n\n\n\nChoiFran’s Play\n\nYou tested 1,000 students. How many do they count for? Draft · Learning Objectives 2 and 5",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>The null model and the intraclass correlation</span>"
@@ -222,7 +222,7 @@
     "href": "MLM-005-two-level-model/index.html#explore-further",
     "title": "5  Elements of the two-level model",
     "section": "5.3 Explore further",
-    "text": "5.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nYou can explain half of what makes students differ. Are schoolmates still alike? Draft · Learning Objective 3",
+    "text": "5.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\nFixed and Random Effects are the Doses and the Clinics\nThe Two-Level Model is Tomato Plants in Garden Plots\nExplained Variance at Each Level is Commute Times Across Offices\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nYou can explain half of what makes students differ. Are schoolmates still alike? Draft · Learning Objective 3",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Elements of the two-level model</span>"
@@ -266,7 +266,7 @@
     "href": "MLM-006-estimation-inference/index.html#explore-further",
     "title": "6  Estimation and inference",
     "section": "6.3 Explore further",
-    "text": "6.3 Explore further\n\nAnalogies\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning\n\n\n\nVideos and labs\n\nCFH Analyze: Maximum Likelihood Estimation using Google Sheet (lecture video)\n\n\n\nChoiFran’s Play\n\nThe schools differ. Why does the computer say they don’t? Draft · Learning Objectives 2 and 6",
+    "text": "6.3 Explore further\n\nAnalogies\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning\nWald and Likelihood-Ratio Tests is Judging a Summit From the Top and From the Trail\nTesting a Variance on the Boundary is a Kitchen Scale That Cannot Read Below Zero\nA Convergence Failure is Hikers on a Flat Ridge in Fog\n\n\n\nVideos and labs\n\nCFH Analyze: Maximum Likelihood Estimation using Google Sheet (lecture video)\n\n\n\nChoiFran’s Play\n\nThe schools differ. Why does the computer say they don’t? Draft · Learning Objectives 2 and 6",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Estimation and inference</span>"
@@ -310,7 +310,7 @@
     "href": "MLM-007-centering/index.html#explore-further",
     "title": "7  Centering and within/between effects",
     "section": "7.3 Explore further",
-    "text": "7.3 Explore further\n\nAnalogies\n\nDeviation is Relative Grading\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nFamily background and test scores go together. Inside a school, or between schools? Draft · Learning Objectives 2 and 4",
+    "text": "7.3 Explore further\n\nAnalogies\n\nDeviation is Relative Grading\nCentering a Predictor is Measuring Mugs From the Standard Size\nWithin and Between Effects is Training in a Running Club’s Pace Groups\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nFamily background and test scores go together. Inside a school, or between schools? Draft · Learning Objectives 2 and 4",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Centering and within/between effects</span>"
@@ -354,7 +354,7 @@
     "href": "MLM-008-random-slopes/index.html#explore-further",
     "title": "8  Random slopes and cross-level interactions",
     "section": "8.3 Explore further",
-    "text": "8.3 Explore further\n\nAnalogies\n\nRandom Coefficient Model is Bascule Bridge\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nSoftware lab (web appendix): How to Visualize Intercept and Slope as Outcome Model using Google Sheet (video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nOn average it goes up. Does it go up everywhere? Draft · Learning Objective 1",
+    "text": "8.3 Explore further\n\nAnalogies\n\nRandom Coefficient Model is Bascule Bridge\nInteraction Effect is Answering the “When?” Question\nWald and Likelihood-Ratio Tests is Judging a Summit From the Top and From the Trail\nTesting a Variance on the Boundary is a Kitchen Scale That Cannot Read Below Zero\nCentering a Predictor is Measuring Mugs From the Standard Size\nWithin and Between Effects is Training in a Running Club’s Pace Groups\nSimple Slopes is How Much a Sweater Helps on Different Days\n\n\n\nVideos and labs\n\nSoftware lab (web appendix): How to Visualize Intercept and Slope as Outcome Model using Google Sheet (video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nOn average it goes up. Does it go up everywhere? Draft · Learning Objective 1",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Random slopes and cross-level interactions</span>"
@@ -398,7 +398,7 @@
     "href": "MLM-009-contextual-effects/index.html#explore-further",
     "title": "9  Contextual and compositional effects",
     "section": "9.3 Explore further",
-    "text": "9.3 Explore further\n\nAnalogies\n\nSimpson’s Paradox is The Strike Back of Average\n\n\n\nVideos and labs\n\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nThese ten schools, or all schools? Draft · Learning Objective 1",
+    "text": "9.3 Explore further\n\nAnalogies\n\nSimpson’s Paradox is The Strike Back of Average\nWithin and Between Effects is Training in a Running Club’s Pace Groups\nCentering a Predictor is Measuring Mugs From the Standard Size\nExplained Variance at Each Level is Commute Times Across Offices\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nAttenuation is a Hiker Guessing Distances by Eye\nShrinkage is a Rookie’s Batting Average After Four At-Bats\n\n\n\nVideos and labs\n\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nA school’s average comes from a few students. Can you trust it? Draft · Learning Objectives 2 and 4\nThese ten schools, or all schools? Draft · Learning Objective 1",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Contextual and compositional effects</span>"
@@ -442,7 +442,7 @@
     "href": "MLM-010-model-building/index.html#explore-further",
     "title": "10  Model building, comparison and explained variance",
     "section": "10.3 Explore further",
-    "text": "10.3 Explore further\n\nAnalogies\n\nOccam’s Razor is Minimalism\nDegrees of Freedom is Final Wage Statement with Advance\nAdjusted R Squared is Amazon Add-on Item\nOver-fitting is Too Much Talker",
+    "text": "10.3 Explore further\n\nAnalogies\n\nOccam’s Razor is Minimalism\nDegrees of Freedom is Final Wage Statement with Advance\nAdjusted R Squared is Amazon Add-on Item\nOver-fitting is Too Much Talker\nWald and Likelihood-Ratio Tests is Judging a Summit From the Top and From the Trail\nTesting a Variance on the Boundary is a Kitchen Scale That Cannot Read Below Zero\nExplained Variance at Each Level is Commute Times Across Offices",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Model building, comparison and explained variance</span>"
@@ -486,7 +486,7 @@
     "href": "MLM-011-diagnostics/index.html#explore-further",
     "title": "11  Assumptions, diagnostics and robust inference",
     "section": "11.3 Explore further",
-    "text": "11.3 Explore further\n\nAnalogies\n\nAssumption Testing is an Ethics Exam\nOutlier is the Odd Month on a Household Budget\nHomoscedasticity is Comparing Apples and Oranges",
+    "text": "11.3 Explore further\n\nAnalogies\n\nAssumption Testing is an Ethics Exam\nOutlier is the Odd Month on a Household Budget\nHomoscedasticity is Comparing Apples and Oranges\nShrinkage is a Rookie’s Batting Average After Four At-Bats\nCluster-Robust Standard Errors are Counting Teams, Not Players\nRobust Standard Errors is Pricing Melons by Weight\nRemedies for Violated Assumptions are Fixes for a Wobbly Table\n\n\n\nChoiFran’s Play\n\nA repair for tests with whole schools. Does it work with six of them? Draft · Learning Objective 5",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Assumptions, diagnostics and robust inference</span>"
@@ -530,7 +530,7 @@
     "href": "MLM-012-three-level/index.html#explore-further",
     "title": "12  Three-level models",
     "section": "12.3 Explore further",
-    "text": "12.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nHow to Conceive Three-Level Modeling (lecture video)\nCFH Analyze: How to Analyze Three-level Models using HLM Windows\n\n\n\nChoiFran’s Play\n\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
+    "text": "12.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nA Three-Level Model is Apples, Trees and Orchards\nThe Two-Level Model is Tomato Plants in Garden Plots\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\n\n\n\nVideos and labs\n\nHow to Conceive Three-Level Modeling (lecture video)\nCFH Analyze: How to Analyze Three-level Models using HLM Windows\n\n\n\nChoiFran’s Play\n\nLeave the classrooms out. Where do their differences go? Draft · Learning Objectives 3 and 4\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Three-level models</span>"
@@ -574,7 +574,7 @@
     "href": "MLM-013-cross-classified/index.html#explore-further",
     "title": "13  Cross-classified and multiple-membership models",
     "section": "13.3 Explore further",
-    "text": "13.3 Explore further\n\nVideos and labs\n\nHow to Analyze Cross-classified Random Effect Models (lecture video with an HLM for Windows walkthrough)\n\n\n\nChoiFran’s Play\n\nOne student, two schools. Where does the student belong? Draft · Learning Objective 1",
+    "text": "13.3 Explore further\n\nAnalogies\n\nCross-Classified Data is Homerooms and Bus Routes\nMultiple Membership is a Player Traded at Midseason\n\n\n\nVideos and labs\n\nHow to Analyze Cross-classified Random Effect Models (lecture video with an HLM for Windows walkthrough)\n\n\n\nChoiFran’s Play\n\nOne student, two schools. Where does the student belong? Draft · Learning Objective 1",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>Cross-classified and multiple-membership models</span>"
@@ -618,7 +618,7 @@
     "href": "MLM-014-growth-1/index.html#explore-further",
     "title": "14  Growth models I: individual change",
     "section": "14.3 Explore further",
-    "text": "14.3 Explore further\n\nAnalogies\n\nGrowth Curve Modeling is “How tall am I?” Story\n\n\n\nVideos and labs\n\nHow to Conceive Growth Modeling (lecture video, Korean)\nLiterature review: Multilevel Regression Growth Models (lecture video)\nCFH: How to Restructure Data for Growth Curve Models using SPSS",
+    "text": "14.3 Explore further\n\nAnalogies\n\nGrowth Curve Modeling is “How tall am I?” Story\nCentering a Predictor is Measuring Mugs From the Standard Size\nSphericity is a Three-Legged Stool With Legs of Equal Length\n\n\n\nVideos and labs\n\nHow to Conceive Growth Modeling (lecture video, Korean)\nLiterature review: Multilevel Regression Growth Models (lecture video)\nCFH: How to Restructure Data for Growth Curve Models using SPSS\n\n\n\nChoiFran’s Play\n\nDo children who are ahead also grow faster? It depends on when you look. Draft · Learning Objectives 2 and 4",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Growth models I: individual change</span>"
@@ -662,7 +662,7 @@
     "href": "MLM-015-growth-2/index.html#explore-further",
     "title": "15  Growth models II: predictors, nonlinearity and residual structure",
     "section": "15.3 Explore further",
-    "text": "15.3 Explore further\n\nAnalogies\n\nGrowth Curve Modeling is “How tall am I?” Story\nInteraction Effect is Answering the “When?” Question\nLogistic Equation is Growth Model\nSecond-order Growth Model is Noise-Canceling Device\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Growth Models using HLM Windows\nCFH Analyze: How to Analyze Random Coefficient Models using SPSS with Growth Data\nCFH Analyze: Nonlinear Regression Modeling using SPSS\nCFH Analyze: Soft-data Approach for Multilevel Modeling using Google Sheet\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet",
+    "text": "15.3 Explore further\n\nAnalogies\n\nGrowth Curve Modeling is “How tall am I?” Story\nInteraction Effect is Answering the “When?” Question\nLogistic Equation is Growth Model\nSecond-order Growth Model is Noise-Canceling Device\nWithin and Between Effects is Training in a Running Club’s Pace Groups\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Growth Models using HLM Windows\nCFH Analyze: How to Analyze Random Coefficient Models using SPSS with Growth Data\nCFH Analyze: Nonlinear Regression Modeling using SPSS\nCFH Analyze: Soft-data Approach for Multilevel Modeling using Google Sheet\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet\n\n\n\nChoiFran’s Play\n\nTwo counts go up month after month. Where will they be next year? Draft · Learning Objective 3",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Growth models II: predictors, nonlinearity and residual structure</span>"
@@ -696,6 +696,17 @@
     "title": "16  Population-averaged models and intensive longitudinal data",
     "section": "16.2 Summary",
     "text": "16.2 Summary\n\nSubject-specific (conditional) models describe a person with that person’s random effects held fixed; population-averaged (marginal) models describe the population. Under the identity link their coefficients coincide; under a logit link the population-averaged ones are smaller, by about the factor \\(\\sqrt{1 + c^2\\tau_{00}}\\).\nGeneralized estimating equations fit population-averaged models with a working correlation and robust standard errors; the coefficients are consistent even if the working correlation is wrong. They need many clusters and missingness completely at random, and estimate no variance components.\nIntensive longitudinal data support within-person questions: person-mean centering separates within- and between-person effects, random within-person slopes capture reactivity, and a centered lag captures inertia, with a downward bias that shrinks as series lengthen. Dynamic structural equation models are the latent-mean extension.\nFixed-effects estimation uses only within-person variation and removes all stable confounders; random effects assume them away. The Hausman test compares the two, and the within-between (Mundlak) model reproduces the fixed-effects estimate inside a multilevel model.\nIn Python, statsmodels fits GEE and linear mixed models, linearmodels the panel estimators, and a few lines of SciPy the maximum-likelihood random-intercept logistic model. In R, geepack fits GEE, lme4 both kinds of mixed model and plm the panel estimators.",
+    "crumbs": [
+      "Part IV — Longitudinal data",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Population-averaged models and intensive longitudinal data</span>"
+    ]
+  },
+  {
+    "objectID": "MLM-016-gee-intensive-longitudinal/index.html#explore-further",
+    "href": "MLM-016-gee-intensive-longitudinal/index.html#explore-further",
+    "title": "16  Population-averaged models and intensive longitudinal data",
+    "section": "16.3 Explore further",
+    "text": "16.3 Explore further\n\nAnalogies\n\nPopulation-Averaged and Subject-Specific Effects is Sunscreen for One Person and for a Town\nInertia is a Cast-Iron Pan\nWithin and Between Effects is Training in a Running Club’s Pace Groups\nFixed-Effects and Random-Effects Estimation is Comparing Your Own Late Nights\n\n\n\nChoiFran’s Play\n\nTutoring helps every student more than the average says. How can that be? Draft · Learning Objective 1",
     "crumbs": [
       "Part IV — Longitudinal data",
       "<span class='chapter-number'>16</span>  <span class='chapter-title'>Population-averaged models and intensive longitudinal data</span>"
@@ -739,7 +750,7 @@
     "href": "MLM-017-multilevel-logistic/index.html#explore-further",
     "title": "17  Multilevel logistic regression",
     "section": "17.3 Explore further",
-    "text": "17.3 Explore further\n\nAnalogies\n\nLogistic Regression is Chicken Sexing Model\n\n\n\nVideos and labs\n\nHow to Conceive Multilevel Logistic Modeling (lecture video)\nCFH Analyze: How to Analyze Multilevel Logistic Regression Models using HLM Windows",
+    "text": "17.3 Explore further\n\nAnalogies\n\nLogistic Regression is Chicken Sexing Model\nPopulation-Averaged and Subject-Specific Effects is Sunscreen for One Person and for a Town\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\n\n\n\nVideos and labs\n\nHow to Conceive Multilevel Logistic Modeling (lecture video)\nCFH Analyze: How to Analyze Multilevel Logistic Regression Models using HLM Windows",
     "crumbs": [
       "Part V — Non-normal outcomes",
       "<span class='chapter-number'>17</span>  <span class='chapter-title'>Multilevel logistic regression</span>"
@@ -773,6 +784,17 @@
     "title": "18  Multilevel models for counts, ordinal and multinomial outcomes",
     "section": "18.2 Summary",
     "text": "18.2 Summary\n\nCounts, ordered categories and unordered categories each have a generalized linear model; the multilevel versions add normal random effects to the linear predictor, exactly as for binary outcomes.\nCount models use the log link and an offset for exposure; their coefficients are rate ratios, and with random intercepts the population-averaged slopes equal the subject-specific ones.\nCounts are usually overdispersed. A negative binomial model or an observation-level random effect adds the missing variation; zero inflation is for structural zeros. Posterior predictive checks show which model reproduces the data.\nThe cumulative logit model uses thresholds on a latent scale and one set of cumulative odds ratios (proportional odds); the multinomial model has one logit, one set of coefficients and one random effect per non-reference category.\nBambi in Python and brms in R fit all of these models by Markov chain Monte Carlo; statsmodels gives variational Poisson mixed models and GEE fits, lme4 and geepack a Laplace fit and GEE fits.\nAlways translate effects into expected counts or category probabilities.",
+    "crumbs": [
+      "Part V — Non-normal outcomes",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Multilevel models for counts, ordinal and multinomial outcomes</span>"
+    ]
+  },
+  {
+    "objectID": "MLM-018-multilevel-glmm-other/index.html#explore-further",
+    "href": "MLM-018-multilevel-glmm-other/index.html#explore-further",
+    "title": "18  Multilevel models for counts, ordinal and multinomial outcomes",
+    "section": "18.3 Explore further",
+    "text": "18.3 Explore further\n\nAnalogies\n\nPoisson Regression is Counting Customers per Hour at a Coffee Shop\nAn Offset is Goals per 90 Minutes\nOverdispersion is Missed Homework in One Class\nExcess Zeros is Cups of Coffee per Day\nOrdinal Outcomes is Spice Levels at a Restaurant\nProportional Odds is a Rising Tide on the Harbor Steps\nMultinomial Logistic Regression is a Lunch Line With Three Stations",
     "crumbs": [
       "Part V — Non-normal outcomes",
       "<span class='chapter-number'>18</span>  <span class='chapter-title'>Multilevel models for counts, ordinal and multinomial outcomes</span>"
@@ -860,7 +882,7 @@
     "href": "MLM-020-multilevel-irt/index.html#explore-further",
     "title": "20  Multilevel item response models",
     "section": "20.3 Explore further",
-    "text": "20.3 Explore further\n\nAnalogies\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Modeling is Multilevel Modeling\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Item Response Theory Models within Multilevel Modeling Framework (lecture video)\n\n\n\nChoiFran’s Play\n\nSame question. Why does it look easier in a mixed crowd? Draft · Learning Objective 1",
+    "text": "20.3 Explore further\n\nAnalogies\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Modeling is Multilevel Modeling\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nCross-Classified Data is Homerooms and Bus Routes\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Item Response Theory Models within Multilevel Modeling Framework (lecture video)\n\n\n\nChoiFran’s Play\n\nSame question. Why does it look easier in a mixed crowd? Draft · Learning Objective 1",
     "crumbs": [
       "Part VI — Latent variables and measurement",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multilevel item response models</span>"
@@ -904,7 +926,7 @@
     "href": "MLM-021-bayesian-multilevel/index.html#explore-further",
     "title": "21  Bayesian multilevel modeling",
     "section": "21.3 Explore further",
-    "text": "21.3 Explore further\n\nAnalogies\n\nBayesian Inference is Finding the Father\nPrior Probability is the Amazons\nPosterior Distribution is Seasoning Kimchi Fried Rice\nMarkov Chain is “Live Nice”\n\n\n\nVideos and labs\n\nHow to Conceive Random Coefficient Modeling within Bayesian Framework (lecture video)",
+    "text": "21.3 Explore further\n\nAnalogies\n\nBayesian Inference is Finding the Father\nPrior Probability is the Amazons\nPosterior Distribution is Seasoning Kimchi Fried Rice\nMarkov Chain is “Live Nice”\nA Posterior Predictive Check is Simulated Summers and the Real One\nCross-Validation is Quizzing Yourself on Unstudied Flashcards\n\n\n\nVideos and labs\n\nHow to Conceive Random Coefficient Modeling within Bayesian Framework (lecture video)",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>21</span>  <span class='chapter-title'>Bayesian multilevel modeling</span>"
@@ -948,7 +970,7 @@
     "href": "MLM-022-power-simulation/index.html#explore-further",
     "title": "22  Power, sample size and simulation-based design",
     "section": "22.3 Explore further",
-    "text": "22.3 Explore further\n\nAnalogies\n\nStatistical Power is a Police Robot’s Judgment\nMonte Carlo Method is “Have You Tried It?”",
+    "text": "22.3 Explore further\n\nAnalogies\n\nStatistical Power is a Police Robot’s Judgment\nMonte Carlo Method is “Have You Tried It?”\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nSample Size Planning is Rolling a Die to Catch a Loaded One",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>22</span>  <span class='chapter-title'>Power, sample size and simulation-based design</span>"
@@ -992,7 +1014,7 @@
     "href": "MLM-023-missing-weights-lsa/index.html#explore-further",
     "title": "23  Missing data, sampling weights and large-scale assessment data",
     "section": "23.3 Explore further",
-    "text": "23.3 Explore further\n\nAnalogies\n\nRandom Sampling is the Business of the Office of Registrar\n\n\n\nVideos and labs\n\nHow to Conduct Secondary Data Analysis using Large Scale Datasets (lecture video)",
+    "text": "23.3 Explore further\n\nAnalogies\n\nRandom Sampling is the Business of the Office of Registrar\nMissing Data is a Jigsaw Puzzle With Missing Pieces\n\n\n\nVideos and labs\n\nHow to Conduct Secondary Data Analysis using Large Scale Datasets (lecture video)",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>23</span>  <span class='chapter-title'>Missing data, sampling weights and large-scale assessment data</span>"
@@ -1080,7 +1102,7 @@
     "href": "MLM-025-reporting/index.html#explore-further",
     "title": "25  Reporting multilevel analyses",
     "section": "25.3 Explore further",
-    "text": "25.3 Explore further\n\nVideos and labs\n\nHow to Write up Multilevel Modeling (lecture video)\nHow to Write up Multilevel Modeling, Korean lecture (video)\nHow to Write up Growth Modeling (lecture video)\nHow to Write up Growth Modeling, Korean lecture (video)\n\n\n\nChoiFran’s Play\n\nWhich school is really the best? Draft · Learning Objectives 4 and 5",
+    "text": "25.3 Explore further\n\nAnalogies\n\nThe Two-Level Model is Tomato Plants in Garden Plots\nCentering a Predictor is Measuring Mugs From the Standard Size\nWithin and Between Effects is Training in a Running Club’s Pace Groups\nThe Intraclass Correlation is Asking Brothers and Sisters About Bedtime\nExplained Variance at Each Level is Commute Times Across Offices\n\n\n\nVideos and labs\n\nHow to Write up Multilevel Modeling (lecture video)\nHow to Write up Multilevel Modeling, Korean lecture (video)\nHow to Write up Growth Modeling (lecture video)\nHow to Write up Growth Modeling, Korean lecture (video)\n\n\n\nChoiFran’s Play\n\nWhich school is really the best? Draft · Learning Objectives 4 and 5",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>25</span>  <span class='chapter-title'>Reporting multilevel analyses</span>"
