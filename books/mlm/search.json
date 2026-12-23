@@ -222,7 +222,7 @@
     "href": "MLM-005-two-level-model/index.html#explore-further",
     "title": "5  Elements of the two-level model",
     "section": "5.3 Explore further",
-    "text": "5.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "text": "5.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nRandom Coefficient Model is Bascule Bridge\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nYou can explain half of what makes students differ. Are schoolmates still alike? Draft · Learning Objective 3",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Elements of the two-level model</span>"
@@ -266,7 +266,7 @@
     "href": "MLM-006-estimation-inference/index.html#explore-further",
     "title": "6  Estimation and inference",
     "section": "6.3 Explore further",
-    "text": "6.3 Explore further\n\nAnalogies\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning\n\n\n\nVideos and labs\n\nCFH Analyze: Maximum Likelihood Estimation using Google Sheet (lecture video)",
+    "text": "6.3 Explore further\n\nAnalogies\n\nMaximum Likelihood Estimation is Sherpa\nEAP Estimate is Return of the Mean\nDegrees of Freedom is Final Wage Statement with Advance\nInterval Estimation is Hide and Seek\nBootstrapping is Data Cloning\n\n\n\nVideos and labs\n\nCFH Analyze: Maximum Likelihood Estimation using Google Sheet (lecture video)\n\n\n\nChoiFran’s Play\n\nThe schools differ. Why does the computer say they don’t? Draft · Learning Objectives 2 and 6",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Estimation and inference</span>"
@@ -310,7 +310,7 @@
     "href": "MLM-007-centering/index.html#explore-further",
     "title": "7  Centering and within/between effects",
     "section": "7.3 Explore further",
-    "text": "7.3 Explore further\n\nAnalogies\n\nDeviation is Relative Grading\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "text": "7.3 Explore further\n\nAnalogies\n\nDeviation is Relative Grading\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nFamily background and test scores go together. Inside a school, or between schools? Draft · Learning Objectives 2 and 4",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Centering and within/between effects</span>"
@@ -354,7 +354,7 @@
     "href": "MLM-008-random-slopes/index.html#explore-further",
     "title": "8  Random slopes and cross-level interactions",
     "section": "8.3 Explore further",
-    "text": "8.3 Explore further\n\nAnalogies\n\nRandom Coefficient Model is Bascule Bridge\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nSoftware lab (web appendix): How to Visualize Intercept and Slope as Outcome Model using Google Sheet (video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)",
+    "text": "8.3 Explore further\n\nAnalogies\n\nRandom Coefficient Model is Bascule Bridge\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nSoftware lab (web appendix): How to Visualize Intercept and Slope as Outcome Model using Google Sheet (video)\nHow to Conceive Elements of Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nOn average it goes up. Does it go up everywhere? Draft · Learning Objective 1",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Random slopes and cross-level interactions</span>"
