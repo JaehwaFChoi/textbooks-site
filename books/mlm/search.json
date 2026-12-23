@@ -57,7 +57,7 @@
     "href": "MLM-001-why-multilevel/index.html#explore-further",
     "title": "1  Why multilevel models?",
     "section": "1.3 Explore further",
-    "text": "1.3 Explore further\n\nAnalogies\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\n\n\n\nVideos and labs\n\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)\n\n\n\nPlay\n\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
+    "text": "1.3 Explore further\n\nAnalogies\n\nMultilevel Model is Trouble-solver for Regression Model\nPaired Sample t-Test is Before and After Comparison\n\n\n\nVideos and labs\n\nHow to Conceive Rationales of Multilevel Modeling, English lecture (video)\nHow to Conceive Rationales of Multilevel Modeling, reading lecture (video)\nHow to Conceive Nesting in Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nThe program does nothing. Why does it keep looking as if it worked? Draft · Learning Objectives 2 and 3\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why multilevel models?</span>"
@@ -101,7 +101,7 @@
     "href": "MLM-002-regression-to-mixed-model/index.html#explore-further",
     "title": "2  From regression to the linear mixed model",
     "section": "2.3 Explore further",
-    "text": "2.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)\nHow to Conceive Linear Modeling, English lecture (video)\nHow to Conceive Linear Modeling (lecture video)\nHow to Conceive Linear Modeling Analysis Results (lecture video)\nCFH Analyze: How to Analyze Regression Modeling Assumptions (software lab video)\n\n\n\nPlay\n\nOnly a handful of students took the test at this school. Do you trust its average? Draft · Learning Objectives 3 and 5\nThese ten schools, or all schools? Draft · Learning Objective 2",
+    "text": "2.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\n\n\n\nVideos and labs\n\nHow to Conceive Modeling (lecture video)\nHow to Conceive Linear Modeling, English lecture (video)\nHow to Conceive Linear Modeling (lecture video)\nHow to Conceive Linear Modeling Analysis Results (lecture video)\nCFH Analyze: How to Analyze Regression Modeling Assumptions (software lab video)\n\n\n\nChoiFran’s Play\n\nOnly a handful of students took the test at this school. Do you trust its average? Draft · Learning Objectives 3 and 5\nThese ten schools, or all schools? Draft · Learning Objective 2",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>From regression to the linear mixed model</span>"
@@ -178,7 +178,7 @@
     "href": "MLM-004-null-model-icc/index.html#explore-further",
     "title": "4  The null model and the intraclass correlation",
     "section": "4.3 Explore further",
-    "text": "4.3 Explore further\n\nAnalogies\n\nExplained Variance is Proportion of Pizza Eaten\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video; the null model and the intraclass correlation)\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet\nCFH Analyze: Simple Linear Regression using Google Sheet (additional resource)",
+    "text": "4.3 Explore further\n\nAnalogies\n\nExplained Variance is Proportion of Pizza Eaten\n\n\n\nVideos and labs\n\nHow to Conceive Elements of Multilevel Modeling (lecture video; the null model and the intraclass correlation)\nCFH Analyze: Aggregated vs Disaggregated Regression using Google Sheet\nCFH Analyze: Simple Linear Regression using Google Sheet (additional resource)\n\n\n\nChoiFran’s Play\n\nYou tested 1,000 students. How many do they count for? Draft · Learning Objectives 2 and 5",
     "crumbs": [
       "Part I — Foundations",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>The null model and the intraclass correlation</span>"
@@ -398,7 +398,7 @@
     "href": "MLM-009-contextual-effects/index.html#explore-further",
     "title": "9  Contextual and compositional effects",
     "section": "9.3 Explore further",
-    "text": "9.3 Explore further\n\nAnalogies\n\nSimpson’s Paradox is The Strike Back of Average\n\n\n\nVideos and labs\n\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)\n\n\n\nPlay\n\nThese ten schools, or all schools? Draft · Learning Objective 1",
+    "text": "9.3 Explore further\n\nAnalogies\n\nSimpson’s Paradox is The Strike Back of Average\n\n\n\nVideos and labs\n\nHow to Conceive Contextual Effects in Multilevel Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nThese ten schools, or all schools? Draft · Learning Objective 1",
     "crumbs": [
       "Part II — Two-level linear models",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Contextual and compositional effects</span>"
@@ -530,7 +530,7 @@
     "href": "MLM-012-three-level/index.html#explore-further",
     "title": "12  Three-level models",
     "section": "12.3 Explore further",
-    "text": "12.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nHow to Conceive Three-Level Modeling (lecture video)\nCFH Analyze: How to Analyze Three-level Models using HLM Windows\n\n\n\nPlay\n\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
+    "text": "12.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\n\n\n\nVideos and labs\n\nHow to Conceive Three-Level Modeling (lecture video)\nCFH Analyze: How to Analyze Three-level Models using HLM Windows\n\n\n\nChoiFran’s Play\n\nStudent, class or school: whose number is this? Draft · Learning Objective 1",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Three-level models</span>"
@@ -574,7 +574,7 @@
     "href": "MLM-013-cross-classified/index.html#explore-further",
     "title": "13  Cross-classified and multiple-membership models",
     "section": "13.3 Explore further",
-    "text": "13.3 Explore further\n\nVideos and labs\n\nHow to Analyze Cross-classified Random Effect Models (lecture video with an HLM for Windows walkthrough)\n\n\n\nPlay\n\nOne student, two schools. Where does the student belong? Draft · Learning Objective 1",
+    "text": "13.3 Explore further\n\nVideos and labs\n\nHow to Analyze Cross-classified Random Effect Models (lecture video with an HLM for Windows walkthrough)\n\n\n\nChoiFran’s Play\n\nOne student, two schools. Where does the student belong? Draft · Learning Objective 1",
     "crumbs": [
       "Part III — More complex structures",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>Cross-classified and multiple-membership models</span>"
@@ -860,7 +860,7 @@
     "href": "MLM-020-multilevel-irt/index.html#explore-further",
     "title": "20  Multilevel item response models",
     "section": "20.3 Explore further",
-    "text": "20.3 Explore further\n\nAnalogies\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Modeling is Multilevel Modeling\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Item Response Theory Models within Multilevel Modeling Framework (lecture video)\n\n\n\nPlay\n\nSame question. Why does it look easier in a mixed crowd? Draft · Learning Objective 1",
+    "text": "20.3 Explore further\n\nAnalogies\n\nItem Difficulty is a Climbing Wall’s Route Grade\nItem Discrimination is a Metal Detector\nItem Modeling is Multilevel Modeling\n\n\n\nVideos and labs\n\nCFH Analyze: How to Analyze Item Response Theory Models within Multilevel Modeling Framework (lecture video)\n\n\n\nChoiFran’s Play\n\nSame question. Why does it look easier in a mixed crowd? Draft · Learning Objective 1",
     "crumbs": [
       "Part VI — Latent variables and measurement",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multilevel item response models</span>"
@@ -1080,7 +1080,7 @@
     "href": "MLM-025-reporting/index.html#explore-further",
     "title": "25  Reporting multilevel analyses",
     "section": "25.3 Explore further",
-    "text": "25.3 Explore further\n\nVideos and labs\n\nHow to Write up Multilevel Modeling (lecture video)\nHow to Write up Multilevel Modeling, Korean lecture (video)\nHow to Write up Growth Modeling (lecture video)\nHow to Write up Growth Modeling, Korean lecture (video)\n\n\n\nPlay\n\nWhich school is really the best? Draft · Learning Objectives 4 and 5",
+    "text": "25.3 Explore further\n\nVideos and labs\n\nHow to Write up Multilevel Modeling (lecture video)\nHow to Write up Multilevel Modeling, Korean lecture (video)\nHow to Write up Growth Modeling (lecture video)\nHow to Write up Growth Modeling, Korean lecture (video)\n\n\n\nChoiFran’s Play\n\nWhich school is really the best? Draft · Learning Objectives 4 and 5",
     "crumbs": [
       "Part VII — Modern methods and practice",
       "<span class='chapter-number'>25</span>  <span class='chapter-title'>Reporting multilevel analyses</span>"

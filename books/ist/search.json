@@ -57,7 +57,7 @@
     "href": "IST-001-introduction-to-statistics/index.html#explore-further",
     "title": "1  Introduction to statistics",
     "section": "1.3 Explore further",
-    "text": "1.3 Explore further\n\nAnalogies\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)\n\n\n\nPlay\n\nAsk 5 students or 50. How wrong can your average be? Draft · Learning Objective 2\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 4\nEveryone in the study is the same age. Is age still a variable? Draft · Learning Objective 3",
+    "text": "1.3 Explore further\n\nAnalogies\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)\n\n\n\nChoiFran’s Play\n\nAsk 5 students or 50. How wrong can your average be? Draft · Learning Objective 2\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 4\nEveryone in the study is the same age. Is age still a variable? Draft · Learning Objective 3",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
@@ -101,7 +101,7 @@
     "href": "IST-002-data-representation/index.html#explore-further",
     "title": "2  Data representation",
     "section": "2.3 Explore further",
-    "text": "2.3 Explore further\n\nAnalogies\n\nFrequency Distribution is a Coin Sorter\nSymmetry is Decalcomania\nSkewness is Boa Constrictor Digesting Elephant\nKurtosis is Mountain Top Campground\nPercentile Rank is Reverse Rank\n\n\n\nVideos and labs\n\nHow to Conceive Data Representation (lecture video)\nHow to Conceive Data Representation (ChoiFran’s How video)\nTabular Display of Distribution (lecture video)\nGraphical Display of Distribution (lecture video)\nExercises and Practices: Data Representation (video)\nThoughts and Questions: Data Representation (video)\nCFH How: Create a Frequency Table using Google Sheets\nCFH How: Import Data into SPSS\nCFH How: Descriptive Procedure using SPSS\nCFH Lecture: Analyze the Frequency Procedure using SPSS\nCFH How: Create a Project in RStudio Cloud\n\n\n\nPlay\n\nSame scores, three different stories. Which picture is honest? Draft · Learning Objectives 1 and 3",
+    "text": "2.3 Explore further\n\nAnalogies\n\nFrequency Distribution is a Coin Sorter\nSymmetry is Decalcomania\nSkewness is Boa Constrictor Digesting Elephant\nKurtosis is Mountain Top Campground\nPercentile Rank is Reverse Rank\nHistogram and Bar Chart is Jars of Candy and Children in Height Bands\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Data Representation (lecture video)\nHow to Conceive Data Representation (ChoiFran’s How video)\nTabular Display of Distribution (lecture video)\nGraphical Display of Distribution (lecture video)\nExercises and Practices: Data Representation (video)\nThoughts and Questions: Data Representation (video)\nCFH How: Create a Frequency Table using Google Sheets\nCFH How: Import Data into SPSS\nCFH How: Descriptive Procedure using SPSS\nCFH Lecture: Analyze the Frequency Procedure using SPSS\nCFH How: Create a Project in RStudio Cloud\n\n\n\nChoiFran’s Play\n\nSame scores, three different stories. Which picture is honest? Draft · Learning Objectives 1 and 3",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
@@ -145,7 +145,7 @@
     "href": "IST-003-central-tendency/index.html#explore-further",
     "title": "3  Measures of central tendency",
     "section": "3.3 Explore further",
-    "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nPlay\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 3",
+    "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\nMode is a Bakery’s Best-Seller\nParameter and Statistic is the Election Result and the Exit Poll\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nChoiFran’s Play\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 3",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
@@ -189,7 +189,7 @@
     "href": "IST-004-dispersion/index.html#explore-further",
     "title": "4  Measures of dispersion",
     "section": "4.3 Explore further",
-    "text": "4.3 Explore further\n\nAnalogies\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Measures of Dispersion using RStudio Cloud\nCFH Analyze: Compute Scale Scores with Google Sheets\n\n\n\nPlay\n\nWhich number panics first when one score runs away? Draft · Learning Objectives 1, 2 and 4",
+    "text": "4.3 Explore further\n\nAnalogies\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\nOutlier is the Odd Month on a Household Budget\nDeviation is Relative Grading\nStandard Score is Boxing Combo\nT Score is “How Many out of 100?”\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Measures of Dispersion using RStudio Cloud\nCFH Analyze: Compute Scale Scores with Google Sheets\n\n\n\nChoiFran’s Play\n\nWhich number panics first when one score runs away? Draft · Learning Objectives 1, 2 and 4",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
@@ -233,7 +233,7 @@
     "href": "IST-005-normal-distributions-standard-scores/index.html#explore-further",
     "title": "5  Normal distributions and standard scores",
     "section": "5.3 Explore further",
-    "text": "5.3 Explore further\n\nAnalogies\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nDistribution Table is Vending Machine\n\n\n\nVideos and labs\n\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video)\nThoughts and Questions: Normal Distributions and Standard Scores (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Z Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Normal Distribution Data using RStudio Cloud",
+    "text": "5.3 Explore further\n\nAnalogies\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nDistribution Table is Vending Machine\nLinear Transformation is a Photocopier’s Zoom and Slide\n\n\n\nVideos and labs\n\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video)\nThoughts and Questions: Normal Distributions and Standard Scores (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Z Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Normal Distribution Data using RStudio Cloud",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
@@ -277,7 +277,7 @@
     "href": "IST-006-measures-of-association/index.html#explore-further",
     "title": "6  Measures of association",
     "section": "6.3 Explore further",
-    "text": "6.3 Explore further\n\nAnalogies\n\nCovariance is Four Kingdoms War\nPearson Correlation is Standardized Covariance\nCorrelation is also an Average\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Association (lecture video)\nHow to Write up Association Modeling (lecture video)\nHow to Write up Association Modeling (lecture video, Korean)\nExercise: Measures of Association (lecture video)\nCFH Analyze: Compute Correlation using Google Sheets\nCFH Analyze: Analyze Bivariate Correlations using SPSS\nCFH Analyze: Analyze Measures of Association using RStudio Cloud\nCFH Analyze: Analyze CROSSTABS Procedure using SPSS\nCFH Analyze: Analyze Partial Correlation using SPSS\n\n\n\nPlay\n\nCan one person erase a family resemblance? Draft · Learning Objectives 3 and 4\nTwo things go together. Which number says how strongly? Draft · Learning Objective 5",
+    "text": "6.3 Explore further\n\nAnalogies\n\nCovariance is Four Kingdoms War\nPearson Correlation is Standardized Covariance\nCorrelation is also an Average\nCorrelation and Causation is the Rooster and the Sunrise\nSimpson’s Paradox is The Strike Back of Average\nDegree of Linear Relationship is Pressing a Soft Ball\nOutlier is the Odd Month on a Household Budget\nRestricted Range is One Class in a School Line-Up\nChoosing a Measure of Association is Picking a Cable by Both Plugs\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Association (lecture video)\nHow to Write up Association Modeling (lecture video)\nHow to Write up Association Modeling (lecture video, Korean)\nExercise: Measures of Association (lecture video)\nCFH Analyze: Compute Correlation using Google Sheets\nCFH Analyze: Analyze Bivariate Correlations using SPSS\nCFH Analyze: Analyze Measures of Association using RStudio Cloud\nCFH Analyze: Analyze CROSSTABS Procedure using SPSS\nCFH Analyze: Analyze Partial Correlation using SPSS\n\n\n\nChoiFran’s Play\n\nCan one person erase a family resemblance? Draft · Learning Objectives 3 and 4\nTwo things go together. Which number says how strongly? Draft · Learning Objective 5",
     "crumbs": [
       "Part I — Describing data",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
@@ -321,7 +321,7 @@
     "href": "IST-007-probability-sampling-distributions/index.html#explore-further",
     "title": "7  Probability and sampling distributions",
     "section": "7.3 Explore further",
-    "text": "7.3 Explore further\n\nAnalogies\n\nProbability is the 70% Chance of Rain\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nSampling Distribution is Bitcoin\nStandard Error is also an Average\nCentral Limit Theorem is All-You-Can-Eat Buffet\n\n\n\nVideos and labs\n\nHow to Conceive Sampling Distribution (lecture video)\nHow to Conceive Probability and Sampling Distribution: Overview (lecture video)\nBasics of Probability (lecture video)\nSampling Distribution (lecture video)\nProbability exercises (exercise video)\nSampling distribution exercises (exercise video)\nCFH Analyze: Create Sampling Distribution using Google Sheets (video)\n\n\n\nPlay\n\nCan a lopsided crowd build a perfect bell? Draft · Learning Objectives 3, 4 and 5",
+    "text": "7.3 Explore further\n\nAnalogies\n\nProbability is the 70% Chance of Rain\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nSampling Distribution is Bitcoin\nStandard Error is also an Average\nCentral Limit Theorem is All-You-Can-Eat Buffet\nNormal Distribution is $29.99\nDistribution Table is Vending Machine\n\n\n\nVideos and labs\n\nHow to Conceive Sampling Distribution (lecture video)\nHow to Conceive Probability and Sampling Distribution: Overview (lecture video)\nBasics of Probability (lecture video)\nSampling Distribution (lecture video)\nProbability exercises (exercise video)\nSampling distribution exercises (exercise video)\nCFH Analyze: Create Sampling Distribution using Google Sheets (video)\n\n\n\nChoiFran’s Play\n\nCan a lopsided crowd build a perfect bell? Draft · Learning Objectives 3, 4 and 5",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probability and sampling distributions</span>"
@@ -365,7 +365,7 @@
     "href": "IST-008-hypothesis-testing-z-test/index.html#explore-further",
     "title": "8  Hypothesis testing and the z test",
     "section": "8.3 Explore further",
-    "text": "8.3 Explore further\n\nAnalogies\n\nHypothesis Testing is Marriage Proposal\nSignificance Level is Pardon Error Size for Vaccine\nOne vs Two-tailed Test is Catching by the Tail\nP-value is Son-in-law Contest\nErrors of Hypothesis Test is the Princess and the Frog Story\n\n\n\nVideos and labs\n\nHow to Conceive Statistical Hypothesis Testing and Z Test (lecture video)\nHow to Conceive Statistical Hypothesis Testing and Z Test (lecture video, second recording)\nStatistical Hypothesis Testing and Z Test Examples (lecture video)\nThoughts and Questions: Statistical Hypothesis Testing (video)\nExercise: Statistical Hypothesis Testing (exercise video)\nCFH Analyze: Analyze Z Test with Google Sheet (video)\nCFH Analyze: Analyze One Sample Z Test using RStudio Cloud (video)",
+    "text": "8.3 Explore further\n\nAnalogies\n\nHypothesis Testing is Marriage Proposal\nSignificance Level is Pardon Error Size for Vaccine\nOne vs Two-tailed Test is Catching by the Tail\nP-value is Son-in-law Contest\nErrors of Hypothesis Test is the Princess and the Frog Story\nInterval Estimation is Hide and Seek\n\n\n\nVideos and labs\n\nHow to Conceive Statistical Hypothesis Testing and Z Test (lecture video)\nHow to Conceive Statistical Hypothesis Testing and Z Test (lecture video, second recording)\nStatistical Hypothesis Testing and Z Test Examples (lecture video)\nThoughts and Questions: Statistical Hypothesis Testing (video)\nExercise: Statistical Hypothesis Testing (exercise video)\nCFH Analyze: Analyze Z Test with Google Sheet (video)\nCFH Analyze: Analyze One Sample Z Test using RStudio Cloud (video)",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Hypothesis testing and the z test</span>"
@@ -409,7 +409,7 @@
     "href": "IST-009-one-sample-t-test/index.html#explore-further",
     "title": "9  One-sample t test, effect sizes and interval estimates",
     "section": "9.3 Explore further",
-    "text": "9.3 Explore further\n\nAnalogies\n\nStudent’s t-Test is Guinness Test\nDegrees of Freedom is Final Wage Statement with Advance\nEffect Size is Unit Price\nInterval Estimation is Hide and Seek\n\n\n\nVideos and labs\n\nHow to Conceive One Sample T Test (lecture video)\nHow to Conceive One Sample T Test (lecture video, second recording)\nOne Sample T Test Examples 1 and 2 (lecture video)\nHow to Conceive Effect Sizes and Interval Estimates (lecture video)\nExercise: One Sample T Test (exercise video)\nCFH Analyze: Analyze One Sample T Test with Google Sheet (video)\nCFH Analyze: Analyze One-Sample T Test using SPSS (video)\nCFH Analyze: Analyze One Sample T Test using RStudio Cloud (video)",
+    "text": "9.3 Explore further\n\nAnalogies\n\nStudent’s t-Test is Guinness Test\nDegrees of Freedom is Final Wage Statement with Advance\nEffect Size is Unit Price\nInterval Estimation is Hide and Seek\nAssumption Testing is an Ethics Exam\n\n\n\nVideos and labs\n\nHow to Conceive One Sample T Test (lecture video)\nHow to Conceive One Sample T Test (lecture video, second recording)\nOne Sample T Test Examples 1 and 2 (lecture video)\nHow to Conceive Effect Sizes and Interval Estimates (lecture video)\nExercise: One Sample T Test (exercise video)\nCFH Analyze: Analyze One Sample T Test with Google Sheet (video)\nCFH Analyze: Analyze One-Sample T Test using SPSS (video)\nCFH Analyze: Analyze One Sample T Test using RStudio Cloud (video)",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>One-sample t test, effect sizes and interval estimates</span>"
@@ -453,7 +453,7 @@
     "href": "IST-010-independent-samples-t-test/index.html#explore-further",
     "title": "10  Independent-samples t test",
     "section": "10.3 Explore further",
-    "text": "10.3 Explore further\n\nAnalogies\n\nIndependent-Samples t-Test is a Blind Taste Test with Two Panels\n\n\n\nVideos and labs\n\nHow to Conceive Independent Sample T Test (lecture video)\nHow to Conceive Independent Sample T Test (reference video)\nIndependent Sample T Test Examples (lecture video)\nExercises: Independent Samples T Test (exercise video)\nCFH Analyze: Independent Sample T Test with Google Sheets\nCFH Analyze: Independent Sample T Test using SPSS\nCFH Analyze: Independent Sample T Test using RStudio Cloud\n\n\n\nPlay\n\nTwo columns of scores. Same people, or different people? Draft · Learning Objective 1",
+    "text": "10.3 Explore further\n\nAnalogies\n\nIndependent-Samples t-Test is a Blind Taste Test with Two Panels\nHomoscedasticity is Comparing Apples and Oranges\nInterval Estimation is Hide and Seek\nEffect Size is Department of Transportation\nSampling Distribution of the Difference is Weighing Bags From Two Farm Stands\n\n\n\nVideos and labs\n\nHow to Conceive Independent Sample T Test (lecture video)\nHow to Conceive Independent Sample T Test (reference video)\nIndependent Sample T Test Examples (lecture video)\nExercises: Independent Samples T Test (exercise video)\nCFH Analyze: Independent Sample T Test with Google Sheets\nCFH Analyze: Independent Sample T Test using SPSS\nCFH Analyze: Independent Sample T Test using RStudio Cloud\n\n\n\nChoiFran’s Play\n\nTwo columns of scores. Same people, or different people? Draft · Learning Objective 1",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Independent-samples t test</span>"
@@ -497,7 +497,7 @@
     "href": "IST-011-dependent-samples-t-test/index.html#explore-further",
     "title": "11  Dependent-samples t test",
     "section": "11.3 Explore further",
-    "text": "11.3 Explore further\n\nAnalogies\n\nPaired Sample t-Test is Before and After Comparison\n\n\n\nVideos and labs\n\nHow to Conceive Dependent Sample T Test (lecture video)\nHow to Conceive Dependent Sample T Test (lecture video, shorter version)\nDependent Sample T Test Examples (lecture video)\nExercises: Dependent Sample T Test (exercise video)\nCFH Analyze: Dependent Samples t-Test with Google Sheets\nCFH Analyze: Paired-Samples T Test using SPSS\nCFH Analyze: Dependent Sample T Test using RStudio Cloud\n\n\n\nPlay\n\nTwo columns of scores. Same people, or different people? Draft · Learning Objective 1",
+    "text": "11.3 Explore further\n\nAnalogies\n\nPaired Sample t-Test is Before and After Comparison\nHistory and Maturation is a Plant That Grows After You Talk to It\nTesting and Instrumentation is a Second Visit to the Eye Chart\nAssumption Testing is an Ethics Exam\n\n\n\nVideos and labs\n\nHow to Conceive Dependent Sample T Test (lecture video)\nHow to Conceive Dependent Sample T Test (lecture video, shorter version)\nDependent Sample T Test Examples (lecture video)\nExercises: Dependent Sample T Test (exercise video)\nCFH Analyze: Dependent Samples t-Test with Google Sheets\nCFH Analyze: Paired-Samples T Test using SPSS\nCFH Analyze: Dependent Sample T Test using RStudio Cloud\n\n\n\nChoiFran’s Play\n\nTwo columns of scores. Same people, or different people? Draft · Learning Objective 1",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>11</span>  <span class='chapter-title'>Dependent-samples t test</span>"
@@ -541,7 +541,7 @@
     "href": "IST-012-power-effect-size-sample-size/index.html#explore-further",
     "title": "12  Statistical power, effect size and sample size",
     "section": "12.3 Explore further",
-    "text": "12.3 Explore further\n\nAnalogies\n\nStatistical Power is a Police Robot’s Judgment\nEffect Size is Department of Transportation\n\n\n\nVideos and labs\n\nHow to Conceive Effect Sizes and Interval Estimates (lecture video)\nConceive Effect Sizes and Interval Estimates: An Overview (video)\nHow to Conceive Effect Sizes and Interval Estimates (Korean lecture video)",
+    "text": "12.3 Explore further\n\nAnalogies\n\nStatistical Power is a Police Robot’s Judgment\nEffect Size is Department of Transportation\nSample Size Planning is Rolling a Die to Catch a Loaded One\nObserved Power is the Echo of Your Own Shout\n\n\n\nVideos and labs\n\nHow to Conceive Effect Sizes and Interval Estimates (lecture video)\nConceive Effect Sizes and Interval Estimates: An Overview (video)\nHow to Conceive Effect Sizes and Interval Estimates (Korean lecture video)",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>12</span>  <span class='chapter-title'>Statistical power, effect size and sample size</span>"
@@ -585,7 +585,7 @@
     "href": "IST-013-one-way-anova/index.html#explore-further",
     "title": "13  One-way analysis of variance and multiple comparisons",
     "section": "13.3 Explore further",
-    "text": "13.3 Explore further\n\nAnalogies\n\nANOVA is Tasting Three Branches of One Franchise\nTest Statistic is Department of Education\n\n\n\nPlay\n\nThree ways to study. Real difference, or just noise? Draft · Learning Objectives 1 and 2",
+    "text": "13.3 Explore further\n\nAnalogies\n\nANOVA is Tasting Three Branches of One Franchise\nTest Statistic is Department of Education\nExplained Variance is Proportion of Pizza Eaten\nFamilywise Error Rate is the Red Flag on a Healthy Person’s Lab Report\nPlanned Contrasts and Post Hoc Comparisons is a Shopping List and Browsing Every Store\n\n\n\nChoiFran’s Play\n\nThree ways to study. Real difference, or just noise? Draft · Learning Objectives 1 and 2",
     "crumbs": [
       "Part III — Comparing several groups",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>One-way analysis of variance and multiple comparisons</span>"
@@ -629,7 +629,7 @@
     "href": "IST-014-factorial-anova/index.html#explore-further",
     "title": "14  Factorial analysis of variance and interaction",
     "section": "14.3 Explore further",
-    "text": "14.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nModeration Effect Analysis is Precaution in Taking Medicine\n\n\n\nVideos and labs\n\nHow to Conceive Moderation, Interaction and Mediation Modeling (lecture video)\nHow to Write up Moderation Modeling (lecture video)\nHow to Write up Moderation Modeling (Korean video)\nConceive Interaction, Moderation, and Mediation Effects (video)\nConceive Interaction, Moderation, and Mediation Effects (Korean video)\nCFH Analyze: Mediation Modeling using Google Sheet\n\n\n\nPlay\n\nDoes self-testing always win, or only after a week? Draft · Learning Objectives 2 and 3",
+    "text": "14.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nModeration Effect Analysis is Precaution in Taking Medicine\nTwo-Way ANOVA is a Gym Comparing Workout Plans by Time of Day\nCentering a Predictor is Measuring Mugs From the Standard Size\n\n\n\nVideos and labs\n\nHow to Conceive Moderation, Interaction and Mediation Modeling (lecture video)\nHow to Write up Moderation Modeling (lecture video)\nHow to Write up Moderation Modeling (Korean video)\nConceive Interaction, Moderation, and Mediation Effects (video)\nConceive Interaction, Moderation, and Mediation Effects (Korean video)\nCFH Analyze: Mediation Modeling using Google Sheet\n\n\n\nChoiFran’s Play\n\nDoes self-testing always win, or only after a week? Draft · Learning Objectives 2 and 3",
     "crumbs": [
       "Part III — Comparing several groups",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factorial analysis of variance and interaction</span>"
@@ -673,7 +673,7 @@
     "href": "IST-020-repeated-measures-anova/index.html#explore-further",
     "title": "15  Repeated-measures analysis of variance",
     "section": "15.3 Explore further",
-    "text": "15.3 Explore further\n\nAnalogies\n\nPaired Sample t-Test is Before and After Comparison\nANOVA is Tasting Three Branches of One Franchise\n\n\n\nPlay\n\nSame children, three seasons. Why does testing the same people help so much? Draft · Learning Objectives 2 and 3",
+    "text": "15.3 Explore further\n\nAnalogies\n\nPaired Sample t-Test is Before and After Comparison\nANOVA is Tasting Three Branches of One Franchise\nSphericity is a Three-Legged Stool With Legs of Equal Length\n\n\n\nChoiFran’s Play\n\nSame children, three seasons. Why does testing the same people help so much? Draft · Learning Objectives 2 and 3",
     "crumbs": [
       "Part III — Comparing several groups",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Repeated-measures analysis of variance</span>"
@@ -717,7 +717,7 @@
     "href": "IST-015-chi-square-goodness-of-fit/index.html#explore-further",
     "title": "16  Chi-square goodness-of-fit test",
     "section": "16.3 Explore further",
-    "text": "16.3 Explore further\n\nAnalogies\n\nChi-Square Test is Checking a Bag of Candy Against Its Label\n\n\n\nVideos and labs\n\nHow to Conceive Chi-Square Goodness of Fit Test (lecture video)\nHow to Conceive Chi-Square Goodness of Fit Test (reference video)\nExercise: Chi-Square Goodness of Fit Test (exercise video)\nCFH Analyze: Chi-Square Goodness-of-Fit Test with Google Sheets\nCFH Analyze: Chi-Square Goodness-of-Fit Test using SPSS\n\n\n\nPlay\n\nOne list of answers, or two that may be linked? Draft · Learning Objective 1",
+    "text": "16.3 Explore further\n\nAnalogies\n\nChi-Square Test is Checking a Bag of Candy Against Its Label\nDegrees of Freedom is Final Wage Statement with Advance\n\n\n\nVideos and labs\n\nHow to Conceive Chi-Square Goodness of Fit Test (lecture video)\nHow to Conceive Chi-Square Goodness of Fit Test (reference video)\nExercise: Chi-Square Goodness of Fit Test (exercise video)\nCFH Analyze: Chi-Square Goodness-of-Fit Test with Google Sheets\nCFH Analyze: Chi-Square Goodness-of-Fit Test using SPSS\n\n\n\nChoiFran’s Play\n\nOne list of answers, or two that may be linked? Draft · Learning Objective 1",
     "crumbs": [
       "Part IV — Categorical and rank-based methods",
       "<span class='chapter-number'>16</span>  <span class='chapter-title'>Chi-square goodness-of-fit test</span>"
@@ -761,7 +761,7 @@
     "href": "IST-016-chi-square-independence/index.html#explore-further",
     "title": "17  Chi-square test of independence",
     "section": "17.3 Explore further",
-    "text": "17.3 Explore further\n\nAnalogies\n\nChi-Square Test is Checking a Bag of Candy Against Its Label\n\n\n\nVideos and labs\n\nHow to Conceive Chi-Square Test of Independence (lecture video)\nExercise: Chi-Square Test of Independence (lecture video)\nCFH Analyze: Chi-Square Test of Independence using Google Sheets\nCFH Analyze: Analyze Chi-Square Test of Independence using SPSS\nCFH Analyze: Chi-Square Test of Independence using RStudio Cloud",
+    "text": "17.3 Explore further\n\nAnalogies\n\nChi-Square Test is Checking a Bag of Candy Against Its Label\nConditional Probability is a Smoke Alarm Going Off\nChi-Square Test of Independence is Ice Cream Flavor by Weather\nEffect Size is Department of Transportation\n\n\n\nVideos and labs\n\nHow to Conceive Chi-Square Test of Independence (lecture video)\nExercise: Chi-Square Test of Independence (lecture video)\nCFH Analyze: Chi-Square Test of Independence using Google Sheets\nCFH Analyze: Analyze Chi-Square Test of Independence using SPSS\nCFH Analyze: Chi-Square Test of Independence using RStudio Cloud",
     "crumbs": [
       "Part IV — Categorical and rank-based methods",
       "<span class='chapter-number'>17</span>  <span class='chapter-title'>Chi-square test of independence</span>"
@@ -805,7 +805,7 @@
     "href": "IST-019-nonparametric-tests/index.html#explore-further",
     "title": "18  Nonparametric tests",
     "section": "18.3 Explore further",
-    "text": "18.3 Explore further\n\nPlay\n\nOne student was ill on quiz day. Can that sink the whole study? Draft · Learning Objectives 1 and 3",
+    "text": "18.3 Explore further\n\nAnalogies\n\nNonparametric Test is Ranking a Race Without a Stopwatch\n\n\n\nChoiFran’s Play\n\nOne student was ill on quiz day. Can that sink the whole study? Draft · Learning Objectives 1 and 3",
     "crumbs": [
       "Part IV — Categorical and rank-based methods",
       "<span class='chapter-number'>18</span>  <span class='chapter-title'>Nonparametric tests</span>"
@@ -849,7 +849,7 @@
     "href": "IST-017-simple-linear-regression/index.html#explore-further",
     "title": "19  Simple linear regression",
     "section": "19.3 Explore further",
-    "text": "19.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nBest Fitting Line is Military Demarcation Line\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nDegree of Linear Relationship is Pressing a Soft Ball\n\n\n\nVideos and labs\n\nHow to Conceive Simple Linear Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)\nCFH Analyze: How to Create Best Fitting Line using Google Sheets\nCFH Analyze: Analyze Linear Regression using SPSS - Basics\nCFH Analyze: Analyze Simple Regression Model using RStudio Cloud",
+    "text": "19.3 Explore further\n\nAnalogies\n\nRegression Modeling is Salmon Run\nBest Fitting Line is Military Demarcation Line\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nDegree of Linear Relationship is Pressing a Soft Ball\nAssumption Testing is an Ethics Exam\n\n\n\nVideos and labs\n\nHow to Conceive Simple Linear Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)\nCFH Analyze: How to Create Best Fitting Line using Google Sheets\nCFH Analyze: Analyze Linear Regression using SPSS - Basics\nCFH Analyze: Analyze Simple Regression Model using RStudio Cloud\n\n\n\nChoiFran’s Play\n\nCan you draw the best line by eye? Draft · Learning Objectives 2 and 4",
     "crumbs": [
       "Part V — Regression",
       "<span class='chapter-number'>19</span>  <span class='chapter-title'>Simple linear regression</span>"
@@ -893,7 +893,7 @@
     "href": "IST-018-multiple-regression/index.html#explore-further",
     "title": "20  Multiple regression",
     "section": "20.3 Explore further",
-    "text": "20.3 Explore further\n\nAnalogies\n\nMultiple Regression is a Home Appraisal\nExplained Variance is Proportion of Pizza Eaten\nMulticollinearity is UN Security Council Resolution\n\n\n\nVideos and labs\n\nHow to Conceive Linear Regression Modeling (lecture video)\nHow to Conceive Controlling and Partialing in Modeling (lecture video)\nHow to Write up Linear Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)\nCFH Analyze: Multiple Regression using SPSS with Car Sales Illustration\nCFH Analyze: Analyze Partial Correlation using SPSS",
+    "text": "20.3 Explore further\n\nAnalogies\n\nMultiple Regression is a Home Appraisal\nExplained Variance is Proportion of Pizza Eaten\nMulticollinearity is UN Security Council Resolution\nResidual is the Gap Between the Navigation App’s Arrival Time and Yours\nAssumption Testing is an Ethics Exam\nChange in R Squared is Adding a Hat, Gloves and a Scarf to a Coat\n\n\n\nVideos and labs\n\nHow to Conceive Linear Regression Modeling (lecture video)\nHow to Conceive Controlling and Partialing in Modeling (lecture video)\nHow to Write up Linear Regression Modeling (lecture video)\nHow to Write up Research Questions and Hypothesis for Multiple Regression Modeling (lecture video)\nCFH Analyze: Multiple Regression using SPSS with Car Sales Illustration\nCFH Analyze: Analyze Partial Correlation using SPSS",
     "crumbs": [
       "Part V — Regression",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multiple regression</span>"
