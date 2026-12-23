@@ -321,7 +321,7 @@
     "href": "IST-007-probability-sampling-distributions/index.html#explore-further",
     "title": "7  Probability and sampling distributions",
     "section": "7.3 Explore further",
-    "text": "7.3 Explore further\n\nAnalogies\n\nProbability is the 70% Chance of Rain\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nSampling Distribution is Bitcoin\nStandard Error is also an Average\nCentral Limit Theorem is All-You-Can-Eat Buffet\nNormal Distribution is $29.99\nDistribution Table is Vending Machine\n\n\n\nVideos and labs\n\nHow to Conceive Sampling Distribution (lecture video)\nHow to Conceive Probability and Sampling Distribution: Overview (lecture video)\nBasics of Probability (lecture video)\nSampling Distribution (lecture video)\nProbability exercises (exercise video)\nSampling distribution exercises (exercise video)\nCFH Analyze: Create Sampling Distribution using Google Sheets (video)\n\n\n\nChoiFran’s Play\n\nCan a lopsided crowd build a perfect bell? Draft · Learning Objectives 3, 4 and 5",
+    "text": "7.3 Explore further\n\nAnalogies\n\nProbability is the 70% Chance of Rain\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nSampling Distribution is Bitcoin\nStandard Error is also an Average\nCentral Limit Theorem is All-You-Can-Eat Buffet\nNormal Distribution is $29.99\nDistribution Table is Vending Machine\n\n\n\nVideos and labs\n\nHow to Conceive Sampling Distribution (lecture video)\nHow to Conceive Probability and Sampling Distribution: Overview (lecture video)\nBasics of Probability (lecture video)\nSampling Distribution (lecture video)\nProbability exercises (exercise video)\nSampling distribution exercises (exercise video)\nCFH Analyze: Create Sampling Distribution using Google Sheets (video)\n\n\n\nChoiFran’s Play\n\nCan a lopsided crowd build a perfect bell? Draft · Learning Objectives 3, 4 and 5\nHow rare is a score like this one? Draft · Learning Objective 2",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Probability and sampling distributions</span>"
@@ -453,7 +453,7 @@
     "href": "IST-010-independent-samples-t-test/index.html#explore-further",
     "title": "10  Independent-samples t test",
     "section": "10.3 Explore further",
-    "text": "10.3 Explore further\n\nAnalogies\n\nIndependent-Samples t-Test is a Blind Taste Test with Two Panels\nHomoscedasticity is Comparing Apples and Oranges\nInterval Estimation is Hide and Seek\nEffect Size is Department of Transportation\nSampling Distribution of the Difference is Weighing Bags From Two Farm Stands\n\n\n\nVideos and labs\n\nHow to Conceive Independent Sample T Test (lecture video)\nHow to Conceive Independent Sample T Test (reference video)\nIndependent Sample T Test Examples (lecture video)\nExercises: Independent Samples T Test (exercise video)\nCFH Analyze: Independent Sample T Test with Google Sheets\nCFH Analyze: Independent Sample T Test using SPSS\nCFH Analyze: Independent Sample T Test using RStudio Cloud\n\n\n\nChoiFran’s Play\n\nSame difference between two groups. Why is it convincing once and not the next time? Draft · Learning Objectives 2 and 3\nTwo columns of scores. Same people, or different people? Draft · Learning Objective 1",
+    "text": "10.3 Explore further\n\nAnalogies\n\nIndependent-Samples t-Test is a Blind Taste Test with Two Panels\nHomoscedasticity is Comparing Apples and Oranges\nInterval Estimation is Hide and Seek\nEffect Size is Department of Transportation\nSampling Distribution of the Difference is Weighing Bags From Two Farm Stands\n\n\n\nVideos and labs\n\nHow to Conceive Independent Sample T Test (lecture video)\nHow to Conceive Independent Sample T Test (reference video)\nIndependent Sample T Test Examples (lecture video)\nExercises: Independent Samples T Test (exercise video)\nCFH Analyze: Independent Sample T Test with Google Sheets\nCFH Analyze: Independent Sample T Test using SPSS\nCFH Analyze: Independent Sample T Test using RStudio Cloud\n\n\n\nChoiFran’s Play\n\nSame difference between two groups. Why is it convincing once and not the next time? Draft · Learning Objectives 2 and 3\nTwo columns of scores. Same people, or different people? Draft · Learning Objective 1\nTwo tests, the same scores, two answers. Which one do you trust? Draft · Learning Objective 4",
     "crumbs": [
       "Part II — From samples to inference",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Independent-samples t test</span>"
@@ -585,7 +585,7 @@
     "href": "IST-013-one-way-anova/index.html#explore-further",
     "title": "13  One-way analysis of variance and multiple comparisons",
     "section": "13.3 Explore further",
-    "text": "13.3 Explore further\n\nAnalogies\n\nANOVA is Tasting Three Branches of One Franchise\nTest Statistic is Department of Education\nExplained Variance is Proportion of Pizza Eaten\nFamilywise Error Rate is the Red Flag on a Healthy Person’s Lab Report\nPlanned Contrasts and Post Hoc Comparisons is a Shopping List and Browsing Every Store\n\n\n\nChoiFran’s Play\n\nThree ways to study. Real difference, or just noise? Draft · Learning Objectives 1 and 2",
+    "text": "13.3 Explore further\n\nAnalogies\n\nANOVA is Tasting Three Branches of One Franchise\nTest Statistic is Department of Education\nExplained Variance is Proportion of Pizza Eaten\nFamilywise Error Rate is the Red Flag on a Healthy Person’s Lab Report\nPlanned Contrasts and Post Hoc Comparisons is a Shopping List and Browsing Every Store\n\n\n\nChoiFran’s Play\n\nThree ways to study. Real difference, or just noise? Draft · Learning Objectives 1 and 2\nThe three groups differ. Now which ones? Draft · Learning Objectives 3, 4 and 5",
     "crumbs": [
       "Part III — Comparing several groups",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>One-way analysis of variance and multiple comparisons</span>"
@@ -629,7 +629,7 @@
     "href": "IST-014-factorial-anova/index.html#explore-further",
     "title": "14  Factorial analysis of variance and interaction",
     "section": "14.3 Explore further",
-    "text": "14.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nModeration Effect Analysis is Precaution in Taking Medicine\nTwo-Way ANOVA is a Gym Comparing Workout Plans by Time of Day\nCentering a Predictor is Measuring Mugs From the Standard Size\n\n\n\nVideos and labs\n\nHow to Conceive Moderation, Interaction and Mediation Modeling (lecture video)\nHow to Write up Moderation Modeling (lecture video)\nHow to Write up Moderation Modeling (Korean video)\nConceive Interaction, Moderation, and Mediation Effects (video)\nConceive Interaction, Moderation, and Mediation Effects (Korean video)\nCFH Analyze: Mediation Modeling using Google Sheet\n\n\n\nChoiFran’s Play\n\nDoes self-testing always win, or only after a week? Draft · Learning Objectives 2 and 3",
+    "text": "14.3 Explore further\n\nAnalogies\n\nInteraction Effect is Answering the “When?” Question\nModeration Effect Analysis is Precaution in Taking Medicine\nTwo-Way ANOVA is a Gym Comparing Workout Plans by Time of Day\nCentering a Predictor is Measuring Mugs From the Standard Size\n\n\n\nVideos and labs\n\nHow to Conceive Moderation, Interaction and Mediation Modeling (lecture video)\nHow to Write up Moderation Modeling (lecture video)\nHow to Write up Moderation Modeling (Korean video)\nConceive Interaction, Moderation, and Mediation Effects (video)\nConceive Interaction, Moderation, and Mediation Effects (Korean video)\nCFH Analyze: Mediation Modeling using Google Sheet\n\n\n\nChoiFran’s Play\n\nDoes self-testing always win, or only after a week? Draft · Learning Objectives 2 and 3\nOn average, testing yourself wins. Does everyone get that lead? Draft · Learning Objectives 1 and 4",
     "crumbs": [
       "Part III — Comparing several groups",
       "<span class='chapter-number'>14</span>  <span class='chapter-title'>Factorial analysis of variance and interaction</span>"
@@ -805,7 +805,7 @@
     "href": "IST-019-nonparametric-tests/index.html#explore-further",
     "title": "18  Nonparametric tests",
     "section": "18.3 Explore further",
-    "text": "18.3 Explore further\n\nAnalogies\n\nNonparametric Test is Ranking a Race Without a Stopwatch\n\n\n\nChoiFran’s Play\n\nOne student was ill on quiz day. Can that sink the whole study? Draft · Learning Objectives 1 and 3",
+    "text": "18.3 Explore further\n\nAnalogies\n\nNonparametric Test is Ranking a Race Without a Stopwatch\n\n\n\nChoiFran’s Play\n\nOne student was ill on quiz day. Can that sink the whole study? Draft · Learning Objectives 1 and 3\nFour students, one score. Who is eighth? Draft · Learning Objective 2",
     "crumbs": [
       "Part IV — Categorical and rank-based methods",
       "<span class='chapter-number'>18</span>  <span class='chapter-title'>Nonparametric tests</span>"
