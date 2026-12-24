@@ -1,0 +1,1078 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Assessment Engineering 2.0",
+    "section": "",
+    "text": "Contents\nA textbook for graduate courses and professional training on building assessments that help each learner learn. It assumes basic statistics, and Python is optional. One text serves three readers: teachers, test developers and people who build AI agents for learning. One loop runs through it: diagnose, give feedback, check without help. Seven parts build on one another: the learning loop, and why a test that repeats its items stops teaching; forward design, from domains and construct maps to claims, evidence, task models, blueprints that branch, item models and what makes a task hard; AI with knowledge, where a model drafts and people verify and decide; reverse engineering, which recovers the model behind an item, a set of items, a test or a curriculum and then makes the round trip; adaptive learning, with wrong options that diagnose, learner profiles and levels, feedback and practice sequences; agents that design, deliver, score and give feedback; and evidence, from calibrating item families to quality control, agreement with human scorers, validity, fairness and the teacher’s role. The reader finishes with a working personalized-learning module in a subject of their own.\nAll books · ChoiFran’s Analogy",
+    "crumbs": [
+      "Assessment Engineering 2.0"
+    ]
+  },
+  {
+    "objectID": "index.html#contents",
+    "href": "index.html#contents",
+    "title": "Assessment Engineering 2.0",
+    "section": "",
+    "text": "Part I — The learning loop\n\nWhy a test stops teaching\nDiagnose, give feedback, check without help\nAssessment engineering, forward and reverse\n\n\n\nPart II — Forward design\n\nDomains, construct maps and progressions\nClaims, evidence and task models\nTask model maps and blueprints that branch\nItem models and rule-based generation\nWhat makes a task hard\n\n\n\nPart III — AI with knowledge\n\nKnowledge models that AI can follow\nDraft, verify, decide\n\n\n\nPart IV — Reverse engineering\n\nFrom an item to the model behind it\nFrom an item set to a task model\nFrom a test or curriculum to a knowledge model\nThe round trip\n\n\n\nPart V — Adaptive learning\n\nWrong options that diagnose\nProfile and level\nFeedback that teaches\nSequence, practice, and the check without AI\n\n\n\nPart VI — Agents\n\nOne agent: turns by rule and by model\nAgents that hand work over\nDeliver, score and give feedback\n\n\n\nPart VII — Evidence\n\nCalibrating item families\nQuality control and agreement with human scorers\nValidity, fairness and the teacher’s role",
+    "crumbs": [
+      "Assessment Engineering 2.0"
+    ]
+  },
+  {
+    "objectID": "AEN-001-why-tests-stop-teaching/index.html",
+    "href": "AEN-001-why-tests-stop-teaching/index.html",
+    "title": "1  Why a test stops teaching",
+    "section": "",
+    "text": "1.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why a test stops teaching</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-001-why-tests-stop-teaching/index.html#learning-objectives",
+    "href": "AEN-001-why-tests-stop-teaching/index.html#learning-objectives",
+    "title": "1  Why a test stops teaching",
+    "section": "",
+    "text": "Explain why a repeated fixed item stops measuring learning and starts measuring memory.\nCompare assessment that judges learning with assessment that supports it.\nState what practice needs from items that a secure test does not.\nWeigh validity, security and scale against each other for an online test.\nJudge what item generation can and cannot promise for learning.",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why a test stops teaching</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-001-why-tests-stop-teaching/index.html#summary",
+    "href": "AEN-001-why-tests-stop-teaching/index.html#summary",
+    "title": "1  Why a test stops teaching",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\nAn item is evidence of a skill only while a right answer is hard to give without the skill. When the item comes back after its answer has been shown, memory is a second path, and the score cannot tell which was taken.\nThe memory effect depends on conditions. It is most to be expected when sets are short, answers are shown and the next attempt is near, which describes most practice.\nA test can help people learn and at the same time lose its value as a measure of that learning. A new parallel item, answered alone, shows what carried over.\nIn the simulated example, scores on repeated items rose by 37 points, and 14 of them carried over to new items.\nAssessment that judges and assessment that supports learning can share plans but not items. Practice needs a fresh twin at any moment, something to say about each error, and correct keys. It does not need secrecy.\nValidity, security and scale pull against each other. A program should say which may give way for its own use.\nItem generation can supply fresh items and widen access. It cannot promise by itself that items are equivalent, varied or good for learning.",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why a test stops teaching</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-001-why-tests-stop-teaching/index.html#explore-further",
+    "href": "AEN-001-why-tests-stop-teaching/index.html#explore-further",
+    "title": "1  Why a test stops teaching",
+    "section": "1.3 Explore further",
+    "text": "1.3 Explore further\n\nAnalogies\n\nAutomatic Item Generation is an Eraser for Test Memory\nTest to Learning Transition is a Combining Robot\nAIG is Prep Test Maker\nAoI Trilemma is Super Food Trilemma\nAutomatic Item Generation is Double-edged Sword\n\n\n\nVideos and labs\n\nHow to Conceive Assessments on the Internet (lecture video)\nHow to Conceive Digital Transformation of Assessment (lecture video)\nHow to Conceive Learning Science Implications (lecture video)\n\n\n\nChoiFran’s Play\n\nFive tries, three right. Has anything been learned? Draft · Learning Objective 1\nA test online, every day. How long does it last? Draft · Learning Objective 4\nOne set of questions for the exam and for practice. Why not? Draft · Learning Objectives 2 and 3\n18,000 questions from one template. How many are different? Draft · Learning Objective 5",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Why a test stops teaching</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-002-learning-loop/index.html",
+    "href": "AEN-002-learning-loop/index.html",
+    "title": "2  Diagnose, give feedback, check without help",
+    "section": "",
+    "text": "2.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diagnose, give feedback, check without help</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-002-learning-loop/index.html#learning-objectives",
+    "href": "AEN-002-learning-loop/index.html#learning-objectives",
+    "title": "2  Diagnose, give feedback, check without help",
+    "section": "",
+    "text": "Describe the learning loop and say what each step passes to the next.\nState the evidence each step needs, and predict what goes wrong when a step is skipped.\nDistinguish performance with help from performance without help.\nTell a misconception from a slip or a guess, and explain why one wrong answer is not enough.\nComplete a one-page design record of the loop for your own subject.",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diagnose, give feedback, check without help</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-002-learning-loop/index.html#summary",
+    "href": "AEN-002-learning-loop/index.html#summary",
+    "title": "2  Diagnose, give feedback, check without help",
+    "section": "2.2 Summary",
+    "text": "2.2 Summary\n\nThe learning loop has three steps, diagnose, give feedback, check without help, and a way back from the third to the first.\nEach step passes something on: a cause with its certainty, a repair to be tested, and success alone or a new answer to read.\nDiagnosis needs tasks in which different errors look different. Feedback needs a cause, a goal and a learner who acts. The check needs a task that is new, parallel and done without help.\nWhen a step is skipped, the product still looks finished. What is missing shows only later, when the learner is alone.\nPerformance with help and performance without help are different facts. They can move in opposite directions, so report them separately.\nA misconception repeats, a slip does not, and a guess has no method behind it. Under the assumptions of the example, one matching wrong answer made the misconception 60% likely, and two made it 87%.\nThe one-page design record states the loop for one skill in eight lines. The rest of the book fills it in.",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diagnose, give feedback, check without help</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-002-learning-loop/index.html#explore-further",
+    "href": "AEN-002-learning-loop/index.html#explore-further",
+    "title": "2  Diagnose, give feedback, check without help",
+    "section": "2.3 Explore further",
+    "text": "2.3 Explore further\n\nAnalogies\n\nTrinity of Assessment\nItem Model is Automatic Treatment Generator\nCognitive Diagnostic Model is a Mechanic’s Diagnostic Scan\nItem Modeling for Multiple-Choice Items is Distractor Modeling\nItem Model is Automatic Feedback Generator\nThe Learning Loop is One Weekly Cello Lesson\nPerformance With Help is Singing Next to a Strong Voice\nAn Error Label is a Teacher’s First Guess About a Wrong Note\n\n\n\nVideos and labs\n\nHow to Conceive Knowledge Modeling in Adaptive Learning (lecture video, in Korean)\nHow to Conceive Technological Implications of Digital Knowledge (lecture video)\n\n\n\nChoiFran’s Play\n\nCan you find the error behind a wrong answer? Draft · Learning Objectives 3 and 4\nOne step is skipped. What goes wrong? Draft · Learning Objectives 1 and 2",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diagnose, give feedback, check without help</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-003-forward-and-reverse/index.html",
+    "href": "AEN-003-forward-and-reverse/index.html",
+    "title": "3  Assessment engineering, forward and reverse",
+    "section": "",
+    "text": "3.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Assessment engineering, forward and reverse</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-003-forward-and-reverse/index.html#learning-objectives",
+    "href": "AEN-003-forward-and-reverse/index.html#learning-objectives",
+    "title": "3  Assessment engineering, forward and reverse",
+    "section": "",
+    "text": "Explain what engineering adds to test design: explicit, repeatable and checkable decisions.\nContrast forward design with reverse engineering.\nName the three levels at which reverse engineering works, and what each recovers.\nAssign drafting, checking and deciding to AI or to people, with a reason.\nRelate assessment engineering to evidence-centered design and item generation.",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Assessment engineering, forward and reverse</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-003-forward-and-reverse/index.html#summary",
+    "href": "AEN-003-forward-and-reverse/index.html#summary",
+    "title": "3  Assessment engineering, forward and reverse",
+    "section": "3.2 Summary",
+    "text": "3.2 Summary\n\nEngineering makes the decisions behind an assessment explicit, repeatable and checkable. The unit of work moves from the item to the model behind it.\nForward design goes from a claim to evidence, a task model, an item model and items. Every part has a reason, and the work is slow.\nReverse engineering goes from existing material to a description of how it is built. It uses what is already there. It cannot tell you what the material should have asked, and some reasons are not in the material at all.\nAREA uses AI to draft the recovered model at three levels: the model behind an item or item family, the task model behind a set of items, and the knowledge model behind a test or curriculum. People verify it before anything is built from it.\nAn item model is a template written afterward, from the verified model.\nAI may draft, a program should compute whatever can be computed, people check meaning, and a person decides and answers for it. The order of the checks matters: in the simulated example, showing an approval first raised the unclear wordings missed from 32 to 53.\nEvidence-centered design asks why, item generation asks how to produce, and assessment engineering holds the two together and keeps the result in repair.",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Assessment engineering, forward and reverse</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-003-forward-and-reverse/index.html#explore-further",
+    "href": "AEN-003-forward-and-reverse/index.html#explore-further",
+    "title": "3  Assessment engineering, forward and reverse",
+    "section": "3.3 Explore further",
+    "text": "3.3 Explore further\n\nAnalogies\n\nEvidence-Centered Design is a Detective Deciding What Clues Would Prove the Case\nThe OMG and AREA Round Trip is Blueprints and As-Built Drawings\nTask Model Development is City-Building Game\nOntology Model is a Field Guide to Birds\nDraft, Verify, Decide is a Newsroom\nEngineering a Test is Building Cellos From Drawings, Not by Feel\nThree Levels of Recovery are Learning a Song, a Style and the Rules of Harmony\n\n\n\nVideos and labs\n\nIntroducing Assessment Engineering (lecture video, in Korean)\nHow to Conceive Reverse Engineering in Digital Knowledge (lecture video)\nA Survey on Automatic Item Generation (lecture video)\n\n\n\nChoiFran’s Play\n\nTwo checks are better than one. Are they? Draft · Learning Objective 4\nOne good question. What can it tell you? Draft · Learning Objectives 2 and 3\nThree experts, one plan. The same question? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part I — The learning loop",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Assessment engineering, forward and reverse</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-004-domains-construct-maps/index.html",
+    "href": "AEN-004-domains-construct-maps/index.html",
+    "title": "4  Domains, construct maps and progressions",
+    "section": "",
+    "text": "4.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Domains, construct maps and progressions</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-004-domains-construct-maps/index.html#learning-objectives",
+    "href": "AEN-004-domains-construct-maps/index.html#learning-objectives",
+    "title": "4  Domains, construct maps and progressions",
+    "section": "",
+    "text": "Define a domain and say what lies inside and outside it.\nBuild a construct map whose levels describe ways of thinking, not just scores.\nDistinguish a prerequisite from the order in which topics are taught.\nUse a progression to decide what to assess next.\nCheck a progression against learner responses and revise it.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Domains, construct maps and progressions</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-004-domains-construct-maps/index.html#summary",
+    "href": "AEN-004-domains-construct-maps/index.html#summary",
+    "title": "4  Domains, construct maps and progressions",
+    "section": "4.2 Summary",
+    "text": "4.2 Summary\n\nA domain is defined when someone else can decide whether a new task belongs. State what lies outside, and why.\nDescribing kinds of task by rules creates a universe to sample from. Sample by kind, because the most frequent tasks may be the least informative.\nA construct map describes one idea by ways of thinking. Each level should predict which items a learner gets wrong, and how.\nThe same score can hide opposite ways of thinking.\nA prerequisite is a claim about learners: without X, no Y. The order of chapters is a fact about a book.\nTo decide what to assess next, list the ways of thinking that still fit and choose a task on which they disagree. After a failure, look at the prerequisites.\nA progression is a hypothesis. Let learners fit nowhere, count the learners who break an arrow, compare with all learners, revise, and test again with new ones.\nIn the learning loop, the map says where the learner is (diagnose), what the next step is (give feedback), and what arriving would look like (check without help).",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Domains, construct maps and progressions</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-004-domains-construct-maps/index.html#explore-further",
+    "href": "AEN-004-domains-construct-maps/index.html#explore-further",
+    "title": "4  Domains, construct maps and progressions",
+    "section": "4.3 Explore further",
+    "text": "4.3 Explore further\n\nAnalogies\n\nComputerized Item Modeling is Universe Creator\nExclusion is a Timetable’s “Does Not Run” Notes\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nLearning Progression is Learning to Ride a Bicycle\nCAFA is Machine Metacognition\nA Prerequisite is Boiling the Water, Not Chopping the Parsley First\nRevising a Progression is Reordering a Method Book After Watching Fifty Students\n\n\n\nVideos and labs\n\nDomain Modeling in Digital Knowledge (lecture video)\nLearning Science Implications (lecture video)\n\n\n\nChoiFran’s Play\n\nThree right answers. Do you know what the learner thinks? Draft · Learning Objectives 2, 4 and 5\nIt comes first in the book. Is it needed? Draft · Learning Objective 3\nIt’s about decimals. Does it belong? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Domains, construct maps and progressions</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-005-claims-evidence-task-models/index.html",
+    "href": "AEN-005-claims-evidence-task-models/index.html",
+    "title": "5  Claims, evidence and task models",
+    "section": "",
+    "text": "5.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Claims, evidence and task models</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-005-claims-evidence-task-models/index.html#learning-objectives",
+    "href": "AEN-005-claims-evidence-task-models/index.html#learning-objectives",
+    "title": "5  Claims, evidence and task models",
+    "section": "",
+    "text": "Write a claim that says what a learner knows or can do.\nState the evidence that would support a claim and the evidence that would weaken it.\nSpecify a task model: what stays fixed, what may vary, and why.\nTrace each item back to a claim.\nJudge whether a task draws out the intended thinking or something irrelevant.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Claims, evidence and task models</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-005-claims-evidence-task-models/index.html#summary",
+    "href": "AEN-005-claims-evidence-task-models/index.html#summary",
+    "title": "5  Claims, evidence and task models",
+    "section": "5.2 Summary",
+    "text": "5.2 Summary\n\nAn assessment is an argument: from what we see, by a reason, to a claim, unless something else explains it.\nA claim is about a learner, names something to be seen, could be false, and is as large as the decision needs.\nWrite down the evidence on both sides. Evidence is strong when learners without the ability would answer differently.\nA task model says what is fixed, what varies and matters, and what varies and should not matter, each with a reason tied to the evidence.\nThe chain is claim, evidence, task model, item model, item. The task model says what a task must ask for. The item model says how to make one.\nTrace back every item. Look for orphans, for claims without items, and for items that everyone answers correctly for different reasons.\nIrrelevant difficulty spoils the meaning of wrong answers, irrelevant ease that of right ones. What is irrelevant depends on the claim.\nIn the learning loop, claims and task models make a wrong answer readable (diagnose), give feedback something to aim at (give feedback), and say what a new item must have in common with the old one (check without help).",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Claims, evidence and task models</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-005-claims-evidence-task-models/index.html#explore-further",
+    "href": "AEN-005-claims-evidence-task-models/index.html#explore-further",
+    "title": "5  Claims, evidence and task models",
+    "section": "5.3 Explore further",
+    "text": "5.3 Explore further\n\nAnalogies\n\nEvidence-Centered Design is a Detective Deciding What Clues Would Prove the Case\nValidity Argument is a Lawyer Building a Case\nTask Model Development is City-Building Game\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nConstruct-Irrelevant Variance is a Singing Contest Judged Through Different Microphones\n\n\n\nVideos and labs\n\nTask and Item Model in Evidence-Centered Design (lecture video)\n\n\n\nChoiFran’s Play\n\nThey solved it. Does that show what you claim? Draft · Learning Objectives 2 and 5\nEveryone gets it right. Good question? Draft · Learning Objective 3\nTen quiz questions. What is each one for? Draft · Learning Objective 4\n“Understands ratios.” Who could prove you wrong? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Claims, evidence and task models</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-006-task-model-maps-blueprints/index.html",
+    "href": "AEN-006-task-model-maps-blueprints/index.html",
+    "title": "6  Task model maps and blueprints that branch",
+    "section": "",
+    "text": "6.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Task model maps and blueprints that branch</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-006-task-model-maps-blueprints/index.html#learning-objectives",
+    "href": "AEN-006-task-model-maps-blueprints/index.html#learning-objectives",
+    "title": "6  Task model maps and blueprints that branch",
+    "section": "",
+    "text": "Place task models along a scale to form a task model map.\nTurn a map into a blueprint with stated coverage and difficulty.\nCompare a fixed blueprint with one that branches.\nSet a routing rule and estimate how many learners it sends to the wrong branch.\nCheck that every path through a branching test covers the same domain.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Task model maps and blueprints that branch</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-006-task-model-maps-blueprints/index.html#summary",
+    "href": "AEN-006-task-model-maps-blueprints/index.html#summary",
+    "title": "6  Task model maps and blueprints that branch",
+    "section": "6.2 Summary",
+    "text": "6.2 Summary\n\nA task model map places task models on one scale by what makes them demanding. Predict with a rule, try out several items for each, and look at every model that lands elsewhere.\nA blueprint states coverage and difficulty separately. Coverage follows from the claim, difficulty from the decision.\nA branching test has a routing module and second-stage modules. It measures learners at the ends better, needs more items, and gains little in the middle.\nA routing rule starts from the boundary where both modules are equally informative. Misrouting can be estimated in advance. Report its direction and how far from the boundary it occurs.\nMoving the cut exchanges one mistake for the other. A longer routing module or a middle module reduces both.\nEvery path must cover the same areas in the same proportion. Only the difficulty may differ.\nRaw scores of different paths cannot be compared. Report on the common scale, or say what learners can do.\nIn the learning loop, maps and branching blueprints spend questions where they still tell us something (diagnose) and supply new questions at the same place on the map (check without help).",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Task model maps and blueprints that branch</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-006-task-model-maps-blueprints/index.html#explore-further",
+    "href": "AEN-006-task-model-maps-blueprints/index.html#explore-further",
+    "title": "6  Task model maps and blueprints that branch",
+    "section": "6.3 Explore further",
+    "text": "6.3 Explore further\n\nAnalogies\n\nTask Model Development is City-Building Game\nItem Difficulty is a Climbing Wall’s Route Grade\nAIG is Multistage Sampling\nMultistage Testing is a Ski School’s Warm-Up Run\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nA Task Model Map is a Shelf Where Kinds of Pieces Stand From Easy to Hard\nAssembling a Test Form is Building a Concert Program\nDecision Consistency is Hearing the Same Cellists Again Next Day\nPaths With the Same Coverage are Two City Tours, One With Stairs and One Without\n\n\n\nVideos and labs\n\nPsychometric Implications of Digital Knowledge (lecture video)\nArticle reading: Comparison of several computer-based test designs (lecture video)\n\n\n\nChoiFran’s Play\n\nA few questions decide which test you get. How often are they wrong? Draft · Learning Objective 4\nOne test for everyone, or two ways through it? Draft · Learning Objective 3\nTwo learners, two paths. Did both get percent questions? Draft · Learning Objective 5\nWhich of these tasks is harder? Draft · Learning Objective 1\nFifteen questions. Which ones? Draft · Learning Objective 2",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Task model maps and blueprints that branch</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-007-item-models-generation/index.html",
+    "href": "AEN-007-item-models-generation/index.html",
+    "title": "7  Item models and rule-based generation",
+    "section": "",
+    "text": "7.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Item models and rule-based generation</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-007-item-models-generation/index.html#learning-objectives",
+    "href": "AEN-007-item-models-generation/index.html#learning-objectives",
+    "title": "7  Item models and rule-based generation",
+    "section": "",
+    "text": "Explain what an item model is and how it differs from an item.\nSeparate the features that change what an item measures from those that do not.\nWrite the key of an item family as a rule or a function.\nExclude combinations and give the reason for each exclusion.\nCount the items in a family and verify a sample by hand.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Item models and rule-based generation</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-007-item-models-generation/index.html#summary",
+    "href": "AEN-007-item-models-generation/index.html#summary",
+    "title": "7  Item models and rule-based generation",
+    "section": "7.2 Summary",
+    "text": "7.2 Summary\n\nAn item is one question. An item model is the template behind many: a stem with slots, elements with their values, rules for the key and the wrong options, and exclusions.\nRadicals change what an item measures or how hard it is; incidentals are meant to change neither. Both labels are predictions until learners have answered.\nWrite the key as a function of the independent values, or as a decision rule that covers every case. Compute the rest.\nEvery exclusion has a reason: no single right answer, another skill is measured, or the situation makes no sense. Search all combinations for options that coincide.\nThe number of combinations is a product. Exclusions overlap, so count what is left. Report the number of different problems, too.\nVerify a sample from every kind by another route than the rule. If a key is wrong, repair the rule, not the item.\nIn the running example 1080 combinations became 408 items and 107 different problems.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Item models and rule-based generation</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-007-item-models-generation/index.html#explore-further",
+    "href": "AEN-007-item-models-generation/index.html#explore-further",
+    "title": "7  Item models and rule-based generation",
+    "section": "7.3 Explore further",
+    "text": "7.3 Explore further\n\nAnalogies\n\nItem Model is Manifested Idea\nRadicals and Incidentals is Bungeoppang’s Filling and Its Fish Pattern\nItem Family is Every Car a Configurator Can Build\nExclusion is a Timetable’s “Does Not Run” Notes\nTruth Table is Checking a Calculator With Pencil and Paper\n\n\n\nVideos and labs\n\nA Survey on Automatic Item Generation (lecture video)\nHow to Conceive Item Calibration Modeling, part 2 (lecture video)\nApproaches to Create Item Models: Weak and Strong Theories (lecture video)\n\n\n\nChoiFran’s Play\n\nHow many items hide in one template? Draft · Learning Objectives 4 and 5\n25% off, now $60. What was it before? Draft · Learning Objective 3\nNew words, same test. Or is it? Draft · Learning Objective 2",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Item models and rule-based generation</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-008-task-difficulty/index.html",
+    "href": "AEN-008-task-difficulty/index.html",
+    "title": "8  What makes a task hard",
+    "section": "",
+    "text": "8.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>What makes a task hard</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-008-task-difficulty/index.html#learning-objectives",
+    "href": "AEN-008-task-difficulty/index.html#learning-objectives",
+    "title": "8  What makes a task hard",
+    "section": "",
+    "text": "Distinguish difficulty found from data from difficulty set by design.\nIdentify the task features and thinking steps that make an item harder.\nSeparate relevant difficulty from irrelevant difficulty.\nPlace an item model on the five levels of item modeling.\nPredict the order of difficulty of a set of items and test the prediction with responses.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>What makes a task hard</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-008-task-difficulty/index.html#summary",
+    "href": "AEN-008-task-difficulty/index.html#summary",
+    "title": "8  What makes a task hard",
+    "section": "8.2 Summary",
+    "text": "8.2 Summary\n\nDifficulty from data is what happened when a stated group answered. Difficulty by design is what we expect from the features of an item before anyone answers. Each needs the other.\nItems are hard because of the thinking steps they load: understand, form the relation, plan, compute, decide. Features load these steps only if learners take them, so look for side roads.\nRelevant difficulty comes from what the claim names; everything else is irrelevant. Ask whether it is in the claim, whether a skilled learner would still be stopped, and whether it stops one group more.\nAn item model is generative, descriptive, explanatory, predictive or adaptive, according to the evidence about the difficulty of its items.\nPredict an order in writing, try the items, compare the pairs, explain the largest surprise, and test the revised rule with new responses.\nIn the example, 24 of 25 pairs came out as predicted, and the one that failed taught us the most: learners had counted up.",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>What makes a task hard</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-008-task-difficulty/index.html#explore-further",
+    "href": "AEN-008-task-difficulty/index.html#explore-further",
+    "title": "8  What makes a task hard",
+    "section": "8.3 Explore further",
+    "text": "8.3 Explore further\n\nAnalogies\n\nItem Difficulty is a Climbing Wall’s Route Grade\nRadicals and Incidentals is Bungeoppang’s Filling and Its Fish Pattern\nConstruct-Irrelevant Variance is a Singing Contest Judged Through Different Microphones\nItem Modeling is Multilevel Modeling\nItem Modeling is Thermostat\nThe Step That Makes a Task Hard is the One Bar Where Everybody Stops\nThe Five Levels of Item Modeling are Five Stages of Writing Practice Pieces for Cello\n\n\n\nVideos and labs\n\nHow to Conceive Item Calibration Modeling, part 1 (lecture video)\nHow to Conceive Cognitive Science Implications of Digital Knowledge (lecture video)\nArticle reading: A Cognitive Design System Approach to Generating Valid Tests (lecture video, in Korean)\nArticle reading: Difficulty Modeling and Automatic Generation of Quantitative Items (lecture video, in Korean)\nArticle reading: Using Cognitive Psychology to Generate Items and Predict Item Characteristics (lecture video, in Korean)\n\n\n\nChoiFran’s Play\n\nWhich change makes the item harder? Draft · Learning Objectives 2 and 3\nWhich question will be hardest? Say it first. Draft · Learning Objective 5\nThe program names a difficulty. Does it know it? Draft · Learning Objective 4\n“This one is hard.” How do they know? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part II — Forward design",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>What makes a task hard</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-009-knowledge-models-for-ai/index.html",
+    "href": "AEN-009-knowledge-models-for-ai/index.html",
+    "title": "9  Knowledge models that AI can follow",
+    "section": "",
+    "text": "9.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Knowledge models that AI can follow</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-009-knowledge-models-for-ai/index.html#learning-objectives",
+    "href": "AEN-009-knowledge-models-for-ai/index.html#learning-objectives",
+    "title": "9  Knowledge models that AI can follow",
+    "section": "",
+    "text": "Explain what a knowledge model is and why both people and machines must be able to read it.\nExpress a small domain as values, categories and relations.\nUse the intersection rule to decide the key of each combination.\nFind contradictory and ambiguous combinations and decide what to do with them.\nExplain why a language model with no explicit knowledge model can write fluent but wrong items.",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Knowledge models that AI can follow</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-009-knowledge-models-for-ai/index.html#summary",
+    "href": "AEN-009-knowledge-models-for-ai/index.html#summary",
+    "title": "9  Knowledge models that AI can follow",
+    "section": "9.2 Summary",
+    "text": "9.2 Summary\n\nA knowledge model states what there is in a small domain and how it is related, in a form that people can criticize and a machine can follow. A table serves both.\nValues, categories and relations are its material. Is-a, part-of and comes-before are three different relations; test them with a sentence.\nFor each value, list the options it allows, taken alone. The options that belong to every set of a combination are the ones the model accepts. If there is exactly one, it is the key.\nNo option left is a contradiction: impossible, missing or a mistake. Several left is an ambiguity: a synonym, a missing question or two right answers. Repair the cause, and write a reason for every exclusion.\nIn the example a careful first draft had 7 usable combinations out of 24. After repair it had 11, and every other one had a stated reason.\nA language model knows what texts usually say. Without an explicit model it can write items that are fluent and wrong, with explanations to match. Let the model fix the key and the language model write the sentence.\nA consistent model can still be false. Someone who knows the subject must approve the cells.",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Knowledge models that AI can follow</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-009-knowledge-models-for-ai/index.html#explore-further",
+    "href": "AEN-009-knowledge-models-for-ai/index.html#explore-further",
+    "title": "9  Knowledge models that AI can follow",
+    "section": "9.3 Explore further",
+    "text": "9.3 Explore further\n\nAnalogies\n\nOntology Model is a Field Guide to Birds\nIntersection Rule is Finding a Meeting Time Everyone Is Free\nExclusion is a Timetable’s “Does Not Run” Notes\nDraft, Verify, Decide is a Newsroom\nFluent Output Without Knowledge is Singing Beautifully in a Language You Do Not Speak\n\n\n\nVideos and labs\n\nHow to Conceive Ontology Modeling (lecture video)\nHow to Conceive Knowledge Modeling (lecture video)\nHow to Conceive the Roles of Knowledge Representations (lecture video)\n\n\n\nChoiFran’s Play\n\nTwo answers are right. What is wrong with the question? Draft · Learning Objectives 3 and 4\nCan a machine read what you know about averages? Draft · Learning Objectives 1 and 2\nIt is well written. Is it right? Draft · Learning Objective 5",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Knowledge models that AI can follow</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-010-draft-verify-decide/index.html",
+    "href": "AEN-010-draft-verify-decide/index.html",
+    "title": "10  Draft, verify, decide",
+    "section": "",
+    "text": "10.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Draft, verify, decide</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-010-draft-verify-decide/index.html#learning-objectives",
+    "href": "AEN-010-draft-verify-decide/index.html#learning-objectives",
+    "title": "10  Draft, verify, decide",
+    "section": "",
+    "text": "Keep drafting, verifying and deciding apart, and say who does each.\nWrite a request to AI that gives the purpose, the source and the limits.\nCheck a draft against its source: is it there, and does it mean that?\nVerify a draft model against answers worked out by hand.\nTest a check by planting errors it should catch.\nRecord what was verified and what was not.",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Draft, verify, decide</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-010-draft-verify-decide/index.html#summary",
+    "href": "AEN-010-draft-verify-decide/index.html#summary",
+    "title": "10  Draft, verify, decide",
+    "section": "10.2 Summary",
+    "text": "10.2 Summary\n\nDrafting, verifying and deciding are different kinds of work. The drafter does not verify alone, and what verifies does not decide.\nA request that names the purpose, the source and the limits, and asks for the support of each statement, produces a draft that can be checked.\nFor every statement ask two questions. Is it there? can be answered by a search, does it mean that? only by reading.\nRun a drafted model on cases worked out by hand beforehand. Include every possible answer, both sides of each boundary and the likely mistakes. Easy cases prove little.\nTest a check with planted errors in a copy, and count by kind. A silent check that was never tested tells you nothing.\nRules first, readers second. In the example, rules caught 16 of 20 planted errors, and all those they missed were errors of meaning.\nRecord what was checked, against what, by whom, with what result, and what was not checked. A named person decides.",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Draft, verify, decide</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-010-draft-verify-decide/index.html#explore-further",
+    "href": "AEN-010-draft-verify-decide/index.html#explore-further",
+    "title": "10  Draft, verify, decide",
+    "section": "10.3 Explore further",
+    "text": "10.3 Explore further\n\nAnalogies\n\nDraft, Verify, Decide is a Newsroom\nVibe-Coding the Template is Having a Suit Made With Fittings\nWhere-Check and Why-Check is Finding “Refund” in a Contract\nPlanted Control is an Editor Seeding Typos for a Proofreader\nCertificate is a Home Inspector’s Report\n\n\n\nVideos and labs\n\nNavigating the AI Landscape: Best Practices for Implementing Generative AI in Assessment (workshop video, in Korean)\n\n\n\nChoiFran’s Play\n\n“No errors found.” Do you believe it? Draft · Learning Objective 5\nRight three times out of three. Is the rule right? Draft · Learning Objective 4\nIt gives a source. Does the source say so? Draft · Learning Objective 3\nThe AI checked its own work. Is it checked? Draft · Learning Objective 1\n“Verified.” Verified what? Draft · Learning Objective 6",
+    "crumbs": [
+      "Part III — AI with knowledge",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Draft, verify, decide</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-011-item-to-model/index.html",
+    "href": "AEN-011-item-to-model/index.html",
+    "title": "11  From an item to the model behind it",
+    "section": "",
+    "text": "11.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>From an item to the model behind it</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-011-item-to-model/index.html#learning-objectives",
+    "href": "AEN-011-item-to-model/index.html#learning-objectives",
+    "title": "11  From an item to the model behind it",
+    "section": "",
+    "text": "Explain that recovery aims at the model behind an item, not at the item’s surface or its template.\nApply six variation strategies to one item.\nDecide which parts of an item are fixed and which may vary, and justify each choice.\nWrite an expert item writer’s unstated knowledge as explicit rules.\nWrite an item model from a recovered model, and check both by regenerating the original item.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>From an item to the model behind it</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-011-item-to-model/index.html#summary",
+    "href": "AEN-011-item-to-model/index.html#summary",
+    "title": "11  From an item to the model behind it",
+    "section": "11.2 Summary",
+    "text": "11.2 Summary\n\nThe item, the model behind the item and the item model are three things. Recovery aims at the second; the third is written from it.\nRecord parts, roles and links. Parts alone are a clock in pieces.\nOne item does not state its purpose. Ask, or decide and sign.\nSix strategies, context, cognitive level, components, wording, roles and extra information, show what matters by changing one thing at a time.\nEvery part is fixed, variable or dependent, with a reason that names what would go wrong.\nExperts apply rules they do not state. Broken variants, choices, rejected drafts and extreme cases bring them out as condition, because consequence.\nCheck the model by regenerating the original, and also by what it refuses. If the model turns out better than the item, record the difference.\nThat new items keep the old difficulty is a claim to be tested.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>From an item to the model behind it</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-011-item-to-model/index.html#explore-further",
+    "href": "AEN-011-item-to-model/index.html#explore-further",
+    "title": "11  From an item to the model behind it",
+    "section": "11.3 Explore further",
+    "text": "11.3 Explore further\n\nAnalogies\n\nItem Model is Manifested Idea\nAssessment Reverse Engineering is a Chef Recreating a Dish from Its Taste\nBest Practice for AIG is the 3Rs\nRadicals and Incidentals is Bungeoppang’s Filling and Its Fish Pattern\nKey-Irrelevant Variable is the Wrapping Paper on the Same Gift\n\n\n\nVideos and labs\n\nReverse Engineering in Digital Knowledge (lecture video)\n\n\n\nChoiFran’s Play\n\nYou have one item. What is the machine behind it? Draft · Learning Objectives 3 and 4\nSame question, other words. Still the same? Draft · Learning Objectives 2 and 3\nThe template gives back the original question. Is it a good template? Draft · Learning Objective 5\nYou swapped the numbers. Is that a model? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>From an item to the model behind it</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-012-item-set-to-task-model/index.html",
+    "href": "AEN-012-item-set-to-task-model/index.html",
+    "title": "12  From an item set to a task model",
+    "section": "",
+    "text": "12.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>From an item set to a task model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-012-item-set-to-task-model/index.html#learning-objectives",
+    "href": "AEN-012-item-set-to-task-model/index.html#learning-objectives",
+    "title": "12  From an item set to a task model",
+    "section": "",
+    "text": "Explain why several items are needed to recover a task model.\nGroup items by what they ask the learner to do, not by how they look.\nWrite a task model that covers a set of items, and state what it leaves out.\nOrder groups of items into a difficulty ladder.\nTest a recovered task model on items that were not used to build it.\nFind the tasks that an item set never asks for.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>From an item set to a task model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-012-item-set-to-task-model/index.html#summary",
+    "href": "AEN-012-item-set-to-task-model/index.html#summary",
+    "title": "12  From an item set to a task model",
+    "section": "12.2 Summary",
+    "text": "12.2 Summary\n\nA task model says what is given, what is asked, which links lead from one to the other, what may vary, and what counts as evidence. It is not an item and not an item model.\nOne item fits many task models. Several items that differ in chosen ways show what matters and what is appearance.\nGroup by demand: given, asked, links. Settings, words and formats mislead people and AI alike.\nState what the model leaves out. A model that no item could contradict says nothing.\nA difficulty ladder orders the groups by format, cognitive level, steps or components. It is a prediction, to be checked with responses.\nHold items out, freeze the model, predict, then look. After a revision, test again with new items.\nA coverage grid shows tasks that are never asked. Each empty cell is a gap, outside the claim, or not a real task, and a person decides which.\nIn the learning loop, the task model names what was failed (diagnose), what to say (give feedback), and which new question asks for the same thing (check without help).",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>From an item set to a task model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-012-item-set-to-task-model/index.html#explore-further",
+    "href": "AEN-012-item-set-to-task-model/index.html#explore-further",
+    "title": "12  From an item set to a task model",
+    "section": "12.3 Explore further",
+    "text": "12.3 Explore further\n\nAnalogies\n\nItem Model is Manifested Idea\nRadicals and Incidentals is Bungeoppang’s Filling and Its Fish Pattern\nItem Difficulty is a Climbing Wall’s Route Grade\nOver-fitting is Too Much Talker\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nThe Common Task is the One Hand Movement in Four Different Pieces\nCross-Validation is Quizzing Yourself on Unstudied Flashcards\n\n\n\nVideos and labs\n\nTask and Item Model in Evidence-Centered Design (lecture video)\nReverse Engineering in Digital Knowledge (lecture video)\nGenerative Psychometric Modeling (lecture video)\nValidity Implications of Assessment Engineering (lecture video)\n\n\n\nChoiFran’s Play\n\nWhich of these items are really the same task? Draft · Learning Objectives 2 and 5\n19 good questions. What do they never ask? Draft · Learning Objective 6\nYou have one question. What does it really ask? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>From an item set to a task model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-013-curriculum-to-knowledge-model/index.html",
+    "href": "AEN-013-curriculum-to-knowledge-model/index.html",
+    "title": "13  From a test or curriculum to a knowledge model",
+    "section": "",
+    "text": "13.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>From a test or curriculum to a knowledge model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-013-curriculum-to-knowledge-model/index.html#learning-objectives",
+    "href": "AEN-013-curriculum-to-knowledge-model/index.html#learning-objectives",
+    "title": "13  From a test or curriculum to a knowledge model",
+    "section": "",
+    "text": "Turn curriculum statements into concepts, skills and relations.\nPropose prerequisites among standards, and mark which are claims that need evidence.\nFind gaps and overlaps between a curriculum and a test.\nCheck each statement extracted by AI against the source text.\nJudge whether a small knowledge model is good enough for its use.\nRecord the source and the reuse terms of every item and standard used.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>From a test or curriculum to a knowledge model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-013-curriculum-to-knowledge-model/index.html#summary",
+    "href": "AEN-013-curriculum-to-knowledge-model/index.html#summary",
+    "title": "13  From a test or curriculum to a knowledge model",
+    "section": "13.2 Summary",
+    "text": "13.2 Summary\n\nA knowledge model holds concepts, skills and named relations, each with an identifier, a source and a version.\nRead a curriculum statement for its nouns, verbs and connecting words. Record implied skills as implied.\nAn arrow means prerequisite, not cause. It is stated, proposed or tested, and the record says which.\nTest an arrow by asking how many learners who fail the earlier skill pass the later one, with a tolerance set beforehand. Then read the items.\nA model may contain no circles.\nLaying a test over a curriculum shows gaps, overlaps and stray items. A tick for the topic is not yet a match in demand.\nCheck every extracted statement twice: where is it, and does the passage show why? True statements without a source need one.\nA model is good enough for a use, not in general. Write the questions first.\nRecord source and terms at the moment of copying. Unclear terms mean: do not use.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>From a test or curriculum to a knowledge model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-013-curriculum-to-knowledge-model/index.html#explore-further",
+    "href": "AEN-013-curriculum-to-knowledge-model/index.html#explore-further",
+    "title": "13  From a test or curriculum to a knowledge model",
+    "section": "13.3 Explore further",
+    "text": "13.3 Explore further\n\nAnalogies\n\nOntology Model is a Field Guide to Birds\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nAssessments on Textbook is CIA Integration\nWhere-Check and Why-Check is Finding “Refund” in a Contract\nTurning Curriculum Prose Into Linked Concepts is Drawing a Family Tree From Grandmother’s Stories\nA Prerequisite is Boiling the Water, Not Chopping the Parsley First\nA Small Knowledge Model is a Hand-Drawn Map to the Party\n\n\n\nVideos and labs\n\nOntology Modeling (lecture video)\n\n\n\nChoiFran’s Play\n\nStuck on one skill. Which others should you look at? Draft · Learning Objective 2\nDoes this test ask about what was taught? Draft · Learning Objective 3\nThe AI read it for you. Did it read it right? Draft · Learning Objectives 1 and 4\nA map of what comes first. Is it good enough? Draft · Learning Objective 5",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>From a test or curriculum to a knowledge model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-014-round-trip/index.html",
+    "href": "AEN-014-round-trip/index.html",
+    "title": "14  The round trip",
+    "section": "",
+    "text": "14.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The round trip</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-014-round-trip/index.html#learning-objectives",
+    "href": "AEN-014-round-trip/index.html#learning-objectives",
+    "title": "14  The round trip",
+    "section": "",
+    "text": "Describe a round trip from items to a model and back to items.\nCompare original and regenerated items, and record what was kept, lost and added.\nDecide whether a loss matters for the intended use.\nCombine design from claims with recovery from items.\nRevise a model and repeat the round trip until the result is stable.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The round trip</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-014-round-trip/index.html#summary",
+    "href": "AEN-014-round-trip/index.html#summary",
+    "title": "14  The round trip",
+    "section": "14.2 Summary",
+    "text": "14.2 Summary\n\nA round trip goes from items to a model and back to items, with the way back made from the model alone.\nRecord what was kept, lost and added. Take the features from the originals too, not only from the model.\nA loss matters if a conclusion that you want to draw rests on it. That depends on the use.\nThe same structure does not guarantee the same difficulty. Set a margin beforehand, and call sets equivalent only if the whole interval lies inside it.\nA comparison finds only what someone thought of comparing. Ask a fresh reader how to solve the items without the skill.\nDesign from claims and recovery from items correct each other. Recovery alone never finds what was not asked.\nStop after two clean rounds in a row with new items. If the same loss returns, change the form of the model.\nStable is not right. The round trip shows that the model says what the items do. The claim and the learners decide whether that is worth doing.",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The round trip</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-014-round-trip/index.html#explore-further",
+    "href": "AEN-014-round-trip/index.html#explore-further",
+    "title": "14  The round trip",
+    "section": "14.3 Explore further",
+    "text": "14.3 Explore further\n\nAnalogies\n\nThe OMG and AREA Round Trip is Blueprints and As-Built Drawings\nAssessment Reverse Engineering is a Chef Recreating a Dish from Its Taste\nA Round Trip is Writing Down a Song by Ear and Singing It Back\nDesign Meeting Recovery is a Tunnel Dug From Both Sides of the Mountain\n\n\n\nVideos and labs\n\nReverse Engineering in Digital Knowledge (lecture video)\n\n\n\nChoiFran’s Play\n\nYou have one item. What is the machine behind it? Draft · Learning Objective 2\nThe new questions look like the old ones. Are they? Draft · Learning Objectives 3 and 5\nTake it apart, build it again. The same? Draft · Learning Objectives 1 and 4",
+    "crumbs": [
+      "Part IV — Reverse engineering",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>The round trip</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-015-diagnostic-wrong-options/index.html",
+    "href": "AEN-015-diagnostic-wrong-options/index.html",
+    "title": "15  Wrong options that diagnose",
+    "section": "",
+    "text": "15.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Wrong options that diagnose</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-015-diagnostic-wrong-options/index.html#learning-objectives",
+    "href": "AEN-015-diagnostic-wrong-options/index.html#learning-objectives",
+    "title": "15  Wrong options that diagnose",
+    "section": "",
+    "text": "Distinguish a wrong option that only attracts from one that diagnoses.\nWrite the error rule behind each wrong option.\nLabel each wrong option with a misconception, and treat the label as a hypothesis.\nCheck that no two errors give the same option and that none gives the key.\nUse response data to judge whether the options work as intended.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Wrong options that diagnose</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-015-diagnostic-wrong-options/index.html#summary",
+    "href": "AEN-015-diagnostic-wrong-options/index.html#summary",
+    "title": "15  Wrong options that diagnose",
+    "section": "15.2 Summary",
+    "text": "15.2 Summary\n\nA wrong option can attract and it can diagnose. Only an option made from a particular misunderstanding tells us why an answer was wrong.\nAn error rule is an instruction that turns the question into the wrong option. Write the rules first, and let the options follow.\nA label names the misunderstanding behind the rule. It is a hypothesis about the learner: say so, look for repetition, and give feedback that helps even if it is wrong.\nThe collision check: no rule may give the key, and no two rules the same option. When they do, change the question.\nRecompute every key. A drafted item can present an error as the right answer and explain it well.\nResponse data show whether an option is used, whether strong learners avoid it, where in the score range it is popular, and whether choices of the same rule go together.\nOne choice is weak evidence; several are much stronger. How much is needed depends on what will be done with it.\nIn the learning loop, options that diagnose give the step diagnose a cause to name and the step give feedback something to say. New questions made from the same rules serve to check without help.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Wrong options that diagnose</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-015-diagnostic-wrong-options/index.html#explore-further",
+    "href": "AEN-015-diagnostic-wrong-options/index.html#explore-further",
+    "title": "15  Wrong options that diagnose",
+    "section": "15.3 Explore further",
+    "text": "15.3 Explore further\n\nAnalogies\n\nDistractor in Multiple-Choice Items is Granted Entrapment\nItem Modeling for Multiple-Choice Items is Distractor Modeling\nCognitive Diagnostic Model is a Mechanic’s Diagnostic Scan\nItem Model is Automatic Feedback Generator\nItem Analysis is a Choir Director Listening to Each Voice\nAn Error Label is a Teacher’s First Guess About a Wrong Note\n\n\n\nVideos and labs\n\nLearning Science Implications (lecture video)\nArticle Reading: Yang and others, 2021 (lecture video)\nValidity Implications of Assessment Engineering (lecture video)\n\n\n\nChoiFran’s Play\n\nWhich mistake produces this wrong answer? Draft · Learning Objectives 2, 3 and 4\nNobody picks this wrong answer. Is that good? Draft · Learning Objective 5\nMany chose this wrong answer. Why? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Wrong options that diagnose</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-016-profile-and-level/index.html",
+    "href": "AEN-016-profile-and-level/index.html",
+    "title": "16  Profile and level",
+    "section": "",
+    "text": "16.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Profile and level</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-016-profile-and-level/index.html#learning-objectives",
+    "href": "AEN-016-profile-and-level/index.html#learning-objectives",
+    "title": "16  Profile and level",
+    "section": "",
+    "text": "Distinguish a level on one scale from a profile of separate skills.\nBuild a Q-matrix that links items to skills.\nRead an estimate of level together with its uncertainty.\nExplain how an adaptive test chooses the next item.\nDistinguish adaptive testing from adaptive learning.\nDecide when there is enough evidence to stop asking.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Profile and level</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-016-profile-and-level/index.html#summary",
+    "href": "AEN-016-profile-and-level/index.html#summary",
+    "title": "16  Profile and level",
+    "section": "16.2 Summary",
+    "text": "16.2 Summary\n\nA level says how far along a learner is. A profile says which skills are there and which are missing. The same level can belong to very different profiles: among simulated learners with one middle score there were 7 profiles.\nA Q-matrix states which skills each item needs. It needs single-skill items, and it is a hypothesis: one wrong entry showed itself through an unusually high slip, and reading the item explained it.\nAn estimate without its uncertainty is half a result. If the cut is inside the likely range, the test has not decided.\nAn adaptive test asks the item that tells most, near an even chance and with sharp separation. It gains most for learners far from the middle.\nAdaptive testing wants to know. Adaptive learning wants to help, and expects the learner to change. The most informative item is not always the most helpful one.\nStop when the evidence is enough for the decision at hand. This depends on what a mistake would cost. Set a limit, and plan for “we cannot tell”.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Profile and level</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-016-profile-and-level/index.html#explore-further",
+    "href": "AEN-016-profile-and-level/index.html#explore-further",
+    "title": "16  Profile and level",
+    "section": "16.3 Explore further",
+    "text": "16.3 Explore further\n\nAnalogies\n\nCognitive Diagnostic Model is a Mechanic’s Diagnostic Scan\nQ-Matrix is a Music Teacher’s Chart of Techniques per Piece\nStandard Error of Measurement is also an Average\nElo Rating System is an Online Game’s Matchmaking Score\nCAFA is Machine Metacognition\nA Score Band is the Needle of a Tuner\nAn Adaptive Test is the Optician Asking “Better With This Lens, or With This One?”\nAdaptive Testing and Adaptive Learning are an Audition and a Lesson\n\n\n\nVideos and labs\n\nHow to Conceive Psychometric Implications of Digital Knowledge (lecture video)\nHow to Conceive Item Response Theory Modeling (lecture video)\nHow to Conceive Test Design and Development (lecture video)\nHow to Conceive Technological Implications of Digital Knowledge (lecture video)\n\n\n\nChoiFran’s Play\n\nHow sure are we after each answer? Draft · Learning Objectives 3 and 6\nOne test for all, or one for each? Draft · Learning Objective 5\nFour questions are left. Which one next? Draft · Learning Objective 4\nThey know everything it needs. Why do they fail? Draft · Learning Objective 2\nBoth have six right. Same next lesson? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Profile and level</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-017-feedback-that-teaches/index.html",
+    "href": "AEN-017-feedback-that-teaches/index.html",
+    "title": "17  Feedback that teaches",
+    "section": "",
+    "text": "17.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Feedback that teaches</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-017-feedback-that-teaches/index.html#learning-objectives",
+    "href": "AEN-017-feedback-that-teaches/index.html#learning-objectives",
+    "title": "17  Feedback that teaches",
+    "section": "",
+    "text": "Distinguish feedback for one option, for a level and for a sequence of answers.\nWrite a hint that points at the error without giving the answer away.\nDistinguish feedback about the task, the process and self-regulation.\nMatch the firmness of feedback to the certainty of the diagnosis.\nJudge whether feedback taught anything by giving a new parallel item.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Feedback that teaches</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-017-feedback-that-teaches/index.html#summary",
+    "href": "AEN-017-feedback-that-teaches/index.html#summary",
+    "title": "17  Feedback that teaches",
+    "section": "17.2 Summary",
+    "text": "17.2 Summary\n\nFeedback comes in three sizes. For one option it reads an error, for a level it reads a set of answers, and for a sequence it reads their order. Each returns something different.\nA good hint points at the error, fits only that error, leaves a step, hides the answer and is short.\nCount the options that a message leaves open. When only one is left, a correct retry is no evidence.\nFeedback can be about the task, the process or self-regulation. Choose by what the learner lacks: the form, a way of working or the habit of checking.\nLet the certainty of the diagnosis set the firmness: ask first, suggest, name it. The costlier a wrong message, the surer you must be.\nFeedback has taught something when the learner succeeds on a new parallel item without help. To credit the feedback, compare with learners who did not get it.\nIn the simulated example, giving the answer produced 97% correct retries and 34% on new items; the hint produced 72% and 53%.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Feedback that teaches</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-017-feedback-that-teaches/index.html#explore-further",
+    "href": "AEN-017-feedback-that-teaches/index.html#explore-further",
+    "title": "17  Feedback that teaches",
+    "section": "17.3 Explore further",
+    "text": "17.3 Explore further\n\nAnalogies\n\nItem Model is Automatic Feedback Generator\nCAFA is Machine Metacognition\nItem Model is Automatic Treatment Generator\nThree Sizes of Feedback are a Word About a Note, a Piece and a Month\nA Good Hint is Humming the First Two Notes\nFeedback is What the Cello Teacher Says After the Wrong Note\nMatching Feedback to Certainty is a Choir Director Who Is Not Sure Who Was Flat\n\n\n\nVideos and labs\n\nCAFA Modeling Practice: Feedback Modeler (lecture video)\nCAFA Modeling Practice: Feedback Modeler (lecture video, in Korean)\nHow to Conceive Learning Science Implications of Digital Knowledge (lecture video)\nHow to Conceive Validity Implications of Assessment Engineering (lecture video)\n\n\n\nChoiFran’s Play\n\nCan you find the error behind a wrong answer? Draft · Learning Objectives 2 and 5\n“You always make this mistake.” Do they? Draft · Learning Objective 4\n“Wrong, try again.” Is that feedback? Draft · Learning Objectives 1 and 3",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Feedback that teaches</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-018-sequence-and-practice/index.html",
+    "href": "AEN-018-sequence-and-practice/index.html",
+    "title": "18  Sequence, practice, and the check without AI",
+    "section": "",
+    "text": "18.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Sequence, practice, and the check without AI</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-018-sequence-and-practice/index.html#learning-objectives",
+    "href": "AEN-018-sequence-and-practice/index.html#learning-objectives",
+    "title": "18  Sequence, practice, and the check without AI",
+    "section": "",
+    "text": "Design a practice sequence of parallel items with rising difficulty.\nSpace and mix practice, and explain why it helps.\nPlan how help is withdrawn as the learner improves.\nExplain why AI help can raise practice scores without raising learning.\nSet a rule for mastery and state the errors it will make.\nDesign a final check that the learner takes without help.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Sequence, practice, and the check without AI</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-018-sequence-and-practice/index.html#summary",
+    "href": "AEN-018-sequence-and-practice/index.html#summary",
+    "title": "18  Sequence, practice, and the check without AI",
+    "section": "18.2 Summary",
+    "text": "18.2 Summary\n\nPractice with parallel items, and let difficulty rise through more of the skill. Keep every answer possible at every level.\nSpread practice over days and mix kinds that are easily confused. Practice scores will be lower for a while, and what is learned will usually last longer.\nPlan the stages of help and a rule for moving between them that goes both ways and ends with no help.\nA practice score with help is the joint product of learner and help. AI help can raise it without any learning, so record help with every item and count only unaided answers towards mastery.\nA mastery rule makes two errors, the false advance and the false hold. Compute both, state them with the rule, and use more items when errors are costly.\nThe final check uses new parallel items, some time later, without help, and leads to a next step. Learners know about it from the first day.",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Sequence, practice, and the check without AI</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-018-sequence-and-practice/index.html#explore-further",
+    "href": "AEN-018-sequence-and-practice/index.html#explore-further",
+    "title": "18  Sequence, practice, and the check without AI",
+    "section": "18.3 Explore further",
+    "text": "18.3 Explore further\n\nAnalogies\n\nAIG is Prep Test Maker\nElo Rating System is an Online Game’s Matchmaking Score\nItem Model is Automatic Treatment Generator\nCAFA is Machine Metacognition\nCriterion-Referenced Interpretation is a Driving Test\nSpacing and Mixing Practice is Playing Three Pieces a Day, Not One Piece All Day\nFading Help is a Teacher Who Plays Along More and More Softly\nPerformance With Help is Singing Next to a Strong Voice\nDecision Consistency is Hearing the Same Cellists Again Next Day\n\n\n\nVideos and labs\n\nFrom Testing to Learning: How Assessment as Learning is Reshaping Education with AI (training video)\nArticle reading: Automatic Generation of Cloze Items for Repeated Testing (lecture video)\n\n\n\nChoiFran’s Play\n\nWhat happens when the help goes away? Draft · Learning Objectives 3 and 4\nEight of ten right. Can this learner move on? Draft · Learning Objective 5\nFive sentences to practice. Which one comes first? Draft · Learning Objectives 1 and 2\nThey passed the last test. Are they ready? Draft · Learning Objective 6",
+    "crumbs": [
+      "Part V — Adaptive learning",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>Sequence, practice, and the check without AI</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-019-one-agent/index.html",
+    "href": "AEN-019-one-agent/index.html",
+    "title": "19  One agent: turns by rule and by model",
+    "section": "",
+    "text": "19.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>One agent: turns by rule and by model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-019-one-agent/index.html#learning-objectives",
+    "href": "AEN-019-one-agent/index.html#learning-objectives",
+    "title": "19  One agent: turns by rule and by model",
+    "section": "",
+    "text": "Describe an agent by its goal, its boundary and its turns.\nDecide for each turn whether a rule or a model should take it.\nPlace the points where a person must decide.\nTest an agent with planned cases, including wrong and off-topic input.\nState what an agent may record about a learner and what it must not.",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>One agent: turns by rule and by model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-019-one-agent/index.html#summary",
+    "href": "AEN-019-one-agent/index.html#summary",
+    "title": "19  One agent: turns by rule and by model",
+    "section": "19.2 Summary",
+    "text": "19.2 Summary\n\nAn agent is described by a goal that can be seen to be reached, a boundary that says what happens at its edge, and turns.\nA turn that a fixed rule can take is given to the rule. Cut turns up until the part that needs language stands alone.\nAfter every model turn comes a check by rule, and behind the check a default. Useful checks are a closed list, a way out, quoted evidence, a tested limit of certainty and a sample read by people.\nIn the simulated example, letting the rule go first cut wrong labels from 23% to 16%. A limit of certainty cut them to 7%, at the price of passing 26% of the reasons to the trainer.\nA person decides what is hard to undo, what touches someone’s standing or safety, what lies outside the boundary and what changes the agent. The person needs evidence, time and a real way to say no.\nTest with planned cases: right, wrong, odd, off-topic and outside the rules. Write the expected behavior first, run model turns several times, and do not overrate a clean result.\nStore only what a named decision uses, show it to the learner and say when it is deleted. What a learner volunteers is not yours to keep.",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>One agent: turns by rule and by model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-019-one-agent/index.html#explore-further",
+    "href": "AEN-019-one-agent/index.html#explore-further",
+    "title": "19  One agent: turns by rule and by model",
+    "section": "19.3 Explore further",
+    "text": "19.3 Explore further\n\nAnalogies\n\nDraft, Verify, Decide is a Newsroom\nPlanted Control is an Editor Seeding Typos for a Proofreader\nAn Agent is an Accompanist Who Follows the Singer\nRule Turns and Model Turns are the Written Notes and the Improvised Solo\nA Hand-Off and a Checkpoint are Passing the Melody and Waiting for the Conductor\nConfidentiality and Anonymity is Paying in Cash or by Card\n\n\n\nVideos and labs\n\nChatbot Maker (lecture video, in Korean)\nCAFA AIG Modeling Practice: Troubleshooter (lecture video)\n\n\n\nChoiFran’s Play\n\nA learner has changed the subject. Who notices: a rule, a model or a person? Draft · Learning Objectives 2 and 3\nIt remembers everything about you. Good? Draft · Learning Objectives 1 and 5\nIt passed every test. Is it ready? Draft · Learning Objective 4",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>One agent: turns by rule and by model</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-020-agent-hand-offs/index.html",
+    "href": "AEN-020-agent-hand-offs/index.html",
+    "title": "20  Agents that hand work over",
+    "section": "",
+    "text": "20.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Agents that hand work over</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-020-agent-hand-offs/index.html#learning-objectives",
+    "href": "AEN-020-agent-hand-offs/index.html#learning-objectives",
+    "title": "20  Agents that hand work over",
+    "section": "",
+    "text": "Decide when one job should be split among several agents.\nDefine the record that one agent hands to the next.\nExplain how an early error travels down a chain, and place checks to stop it.\nDistinguish a hand-off from a checkpoint.\nTrace a wrong result back to the agent that caused it.",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Agents that hand work over</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-020-agent-hand-offs/index.html#summary",
+    "href": "AEN-020-agent-hand-offs/index.html#summary",
+    "title": "20  Agents that hand work over",
+    "section": "20.2 Summary",
+    "text": "20.2 Summary\n\nBegin with one agent. Split when the parts need different settings, must not see the same things, can be tested alone or need an independent second look.\nEvery split adds a hand-off. In the example, three better agents beat one with a good record (16% against 22% wrong jobs) and lost with a careless one (24%).\nA hand-off record has fixed fields: job and version, maker and source, content, certainty, what was and was not checked, and what is asked. It must be enough, no more than enough and readable by a rule.\nAn early error is multiplied, gains credibility and loses its trail. Small error rates add up along a chain.\nPlace checks early, before the work fans out, and compare with something outside the chain. Different checks catch far more than the same check repeated: 1.1% against 4.2% wrong results in the simulation.\nAt a hand-off the work moves on. At a checkpoint it waits for a person, and without a decision nothing happens.\nTo trace a wrong result, find the first record whose input was right and whose output was wrong. Confirm by running again from there, correct everyone who was affected and repair the check as well as the agent.",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Agents that hand work over</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-020-agent-hand-offs/index.html#explore-further",
+    "href": "AEN-020-agent-hand-offs/index.html#explore-further",
+    "title": "20  Agents that hand work over",
+    "section": "20.3 Explore further",
+    "text": "20.3 Explore further\n\nAnalogies\n\nCertificate is a Home Inspector’s Report\nDraft, Verify, Decide is a Newsroom\nSplitting a Job Among Agents is Turning a Solo Into a String Quartet\nA Hand-Off Record is the Shift-Change Sheet on a Hospital Ward\nAn Early Error in a Chain is a Wrong Tuning Note at the Start of the Rehearsal\nA Hand-Off and a Checkpoint are Passing the Melody and Waiting for the Conductor\n\n\n\nVideos and labs\n\nMulti-Agent Context Routing and Orchestration: CAFA Training (lecture video)\n\n\n\nChoiFran’s Play\n\nA right answer, marked wrong. Who made the mistake? Draft · Learning Objectives 3 and 5\nThree AI helpers or one? Draft · Learning Objective 1\nFour AI agents worked on it. So it was checked? Draft · Learning Objectives 2 and 4",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Agents that hand work over</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-021-deliver-score-feedback/index.html",
+    "href": "AEN-021-deliver-score-feedback/index.html",
+    "title": "21  Deliver, score and give feedback",
+    "section": "",
+    "text": "21.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Deliver, score and give feedback</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-021-deliver-score-feedback/index.html#learning-objectives",
+    "href": "AEN-021-deliver-score-feedback/index.html#learning-objectives",
+    "title": "21  Deliver, score and give feedback",
+    "section": "",
+    "text": "Choose fixed, staged or adaptive delivery for a purpose.\nWrite a rubric that a person and an AI can apply in the same way.\nExplain in outline how AI scores an essay, and what it cannot see.\nTurn rubric scores into feedback a learner can use.\nDecide when a score must go to a person.",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Deliver, score and give feedback</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-021-deliver-score-feedback/index.html#summary",
+    "href": "AEN-021-deliver-score-feedback/index.html#summary",
+    "title": "21  Deliver, score and give feedback",
+    "section": "21.2 Summary",
+    "text": "21.2 Summary\n\nChoose delivery by the decision. At a single cut a fixed form is about as precise as an adaptive test of the same length (standard error 0.45 and 0.45). Over a wide range staged or adaptive delivery wins.\nA rubric works for people and AI alike when its levels say what must be there. Add rules for doubtful cases and anchor papers near the borders, and repair the words when scorers disagree.\nAI scores a text by rules, by measured features or with a language model. It does not see whether the report is true, who wrote it, what was meant or what is missing. Its explanation is a claim to be checked, not a look inside.\nFeedback has three parts: the learner’s own words, the requirement of the next level and one step that the learner takes. Then comes a new task without help.\nAn AI scorer is accepted for a use by a rule written beforehand, applied to each criterion and each group, and a named person decides. In the example a good total hid two faults that cancelled each other.\nSingle scores go to a person near the cut, when something is unusual, when the consequences are serious, when the learner asks, and at random. A second run of the same AI is no second reader.",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Deliver, score and give feedback</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-021-deliver-score-feedback/index.html#explore-further",
+    "href": "AEN-021-deliver-score-feedback/index.html#explore-further",
+    "title": "21  Deliver, score and give feedback",
+    "section": "21.3 Explore further",
+    "text": "21.3 Explore further\n\nAnalogies\n\nMultistage Testing is a Ski School’s Warm-Up Run\nAIG is Relief Pitcher for Computer Adaptive Test\nConstructed-Response Item is Cooking the Dish Yourself\nInter-Rater Reliability is Two Radiologists Reading the Same Scan\nAn Adaptive Test is the Optician Asking “Better With This Lens, or With This One?”\nAnalytic and Holistic Scoring is a Hotel’s Separate Ratings and Its Overall Stars\nAutomated Essay Scoring is an App That Grades Your Cello Playing\nFeedback is What the Cello Teacher Says After the Wrong Note\n\n\n\nVideos and labs\n\nHow to Conceive Psychometric Implications of Digital Knowledge (lecture video)\n\n\n\nChoiFran’s Play\n\nThe AI has scored them all. Which ones should a person read? Draft · Learning Objective 5\nOne test for all, or one for each? Draft · Learning Objective 1\n“Explained very clearly.” How many points is that? Draft · Learning Objectives 2 and 3\n“Cause: one of three.” And what do I do now? Draft · Learning Objective 4",
+    "crumbs": [
+      "Part VI — Agents",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Deliver, score and give feedback</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-022-calibrating-item-families/index.html",
+    "href": "AEN-022-calibrating-item-families/index.html",
+    "title": "22  Calibrating item families",
+    "section": "",
+    "text": "22.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Calibrating item families</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-022-calibrating-item-families/index.html#learning-objectives",
+    "href": "AEN-022-calibrating-item-families/index.html#learning-objectives",
+    "title": "22  Calibrating item families",
+    "section": "",
+    "text": "Explain why items from one family are calibrated together.\nSeparate variation between families from variation within a family.\nFit a simple family model and interpret its estimates.\nDecide whether one difficulty value can stand for a whole family.\nEvaluate a difficulty predicted by AI against response data.\nExplain how calibrated families reduce field testing.",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Calibrating item families</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-022-calibrating-item-families/index.html#summary",
+    "href": "AEN-022-calibrating-item-families/index.html#summary",
+    "title": "22  Calibrating item families",
+    "section": "22.2 Summary",
+    "text": "22.2 Summary\n\nAn item model prints more items than anyone can calibrate one by one. Siblings share a structure, so what is known about some can be used for the others.\nDifficulty varies between families, which is wanted, and within a family, which decides whether one value will do.\nTwo steps fit a simple family model: calibrate a sample of siblings; then subtract the average squared standard error from the variance of their difficulties. The root is the within-family standard deviation \\(s\\).\nThe share between families describes the bank (0.92 in the example, with three loose families in it). The decision about one family rests on \\(s\\) and on the use: for short checks we suggest at most 0.25 logits; for a level from many items more is acceptable.\nA loose family often hides a radical. Split by it, “percentage of an amount” became two tight families.\nTest an AI’s prediction on its average error, its correlation within families and against simple predictions, and combine it with data according to its worth. In the example it correlated at 0.89 over all items and at 0.03 within families.\nCalibrated families move the field test from items to item models. New siblings of tight families need none; the saving in the example was 53%. Watching the answers in use remains.",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Calibrating item families</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-022-calibrating-item-families/index.html#explore-further",
+    "href": "AEN-022-calibrating-item-families/index.html#explore-further",
+    "title": "22  Calibrating item families",
+    "section": "22.3 Explore further",
+    "text": "22.3 Explore further\n\nAnalogies\n\nItem Modeling is Multilevel Modeling\nAutomatic Item Generation is Machine Gun\nIsomorphism is a Daughter Who Takes After Her Father\nBest Practice for AIG is the 3Rs\nAIG is Prep Test Maker\n\n\n\nVideos and labs\n\nHow to Conceive Item Calibration Modeling in Digital Knowledge (lecture video, part 2)\nHow to Conceive Psychometric Implications of Digital Knowledge (lecture video)\n\n\n\nChoiFran’s Play\n\nAre items from one template equally hard? Draft · Learning Objectives 2 and 4\nHundreds of new questions. Must every one be tried out? Draft · Learning Objective 6\nThe AI says how hard it is. Believe it? Draft · Learning Objective 5\nFifty people tried it. Believe the result? Draft · Learning Objectives 1 and 3",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Calibrating item families</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-023-quality-and-agreement/index.html",
+    "href": "AEN-023-quality-and-agreement/index.html",
+    "title": "23  Quality control and agreement with human scorers",
+    "section": "",
+    "text": "23.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Quality control and agreement with human scorers</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-023-quality-and-agreement/index.html#learning-objectives",
+    "href": "AEN-023-quality-and-agreement/index.html#learning-objectives",
+    "title": "23  Quality control and agreement with human scorers",
+    "section": "",
+    "text": "Check a generated family for wrong keys and duplicates, and test the check itself.\nAssemble parallel forms and check that they are equivalent.\nMonitor item exposure and plan for a leak.\nCompute and interpret agreement between AI and human scores.\nCompare AI agreement with the agreement between two people.",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Quality control and agreement with human scorers</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-023-quality-and-agreement/index.html#summary",
+    "href": "AEN-023-quality-and-agreement/index.html#summary",
+    "title": "23  Quality control and agreement with human scorers",
+    "section": "23.2 Summary",
+    "text": "23.2 Summary\n\nA generated family can have wrong keys, duplicates and faulty sentences even when its rule is correct. In the example, 19 of 96 items had two correct options.\nReading a small sample speaks about the average. Check every item by rule where you can, and review the knowledge and the rule that produce the items.\nTest the check with planted faults, and report its catch rate for each kind of fault.\nForms built from one plan of item models are comparable by design. To call them equivalent, set a margin and show that the interval for the difference lies inside it. Compare the spread and the share at the cut as well.\nWatch the highest exposure rate, not the average, for items and for item models. Have a leak plan and a backup form on the first day.\nExact agreement ignores chance; kappa ignores the size of a miss; weighted kappa counts it; the standardized mean difference shows severity. Show the table with them.\nJudge an AI beside two people. “As good as people” is praise only when the people agree well.",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Quality control and agreement with human scorers</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-023-quality-and-agreement/index.html#explore-further",
+    "href": "AEN-023-quality-and-agreement/index.html#explore-further",
+    "title": "23  Quality control and agreement with human scorers",
+    "section": "23.3 Explore further",
+    "text": "23.3 Explore further\n\nAnalogies\n\nPlanted Control is an Editor Seeding Typos for a Proofreader\nCertificate is a Home Inspector’s Report\nParallel Forms is Two Charity-Run Courses of Equal Length and Climb\nExam Leak in AIG promotes Learning\nInter-Rater Reliability is Two Radiologists Reading the Same Scan\nItem Exposure is a Choir’s Favorite Encore\nQuadratic Weighted Kappa is Guessing Someone’s Shirt Size\n\n\n\nVideos and labs\n\nArticle reading: Evaluating the quality of medical multiple-choice items created with automated processes (lecture video)\nArticle reading: Creating parallel forms to support on-demand testing (lecture video)\nHow to Conceive Psychometric Implications of Digital Knowledge (lecture video)\nHow to Conceive Assessments on the Internet (lecture video)\n\n\n\nChoiFran’s Play\n\nTwo pairs agree equally often. Would you trust both? Draft · Learning Objectives 4 and 5\nYour question bank is worn out. Buy more questions? Draft · Learning Objective 3\nTwo tests with the same average. Is it fair to swap them? Draft · Learning Objective 2\nThe check found nothing. Is everything right? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Quality control and agreement with human scorers</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-024-validity-fairness-teacher/index.html",
+    "href": "AEN-024-validity-fairness-teacher/index.html",
+    "title": "24  Validity, fairness and the teacher’s role",
+    "section": "",
+    "text": "24.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Validity, fairness and the teacher's role</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-024-validity-fairness-teacher/index.html#learning-objectives",
+    "href": "AEN-024-validity-fairness-teacher/index.html#learning-objectives",
+    "title": "24  Validity, fairness and the teacher’s role",
+    "section": "",
+    "text": "Build a validity argument for a use in learning.\nShow that a generated family still represents the construct.\nCheck a module for fairness across groups of learners.\nDecide what a teacher must keep in their own hands.\nJudge whether using the module helped learners.\nReport what the finished module can and cannot claim.",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Validity, fairness and the teacher's role</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-024-validity-fairness-teacher/index.html#summary",
+    "href": "AEN-024-validity-fairness-teacher/index.html#summary",
+    "title": "24  Validity, fairness and the teacher’s role",
+    "section": "24.2 Summary",
+    "text": "24.2 Summary\n\nValidity belongs to a use. State the learner, the decision and the cost of an error before looking for evidence.\nA validity argument is a chain: scoring, generalization, representation, use. Look for what would defeat each link, and work on the weakest.\nA family repeats the limits of its item model. Compare it with the plan of the topic: which tasks have no items, and what do the items ask that the plan does not?\nA gap between groups is not yet unfairness. Compare learners of equal skill, find the reason, and repair the rule that produced the item. Check access, scores and help as well.\nThe teacher keeps decisions that are hard to undo, need knowledge of the learner or express a value. Oversight needs time and evidence.\nTo judge whether a module helped, compare similar learners on a check without help, now and later. In the example the lead was 4.7 items with help, 2.5 without it and 1.5 after four weeks.\nEnd with one page that says what is shown, what is supported, what is assumed and what is not claimed.",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Validity, fairness and the teacher's role</span>"
+    ]
+  },
+  {
+    "objectID": "AEN-024-validity-fairness-teacher/index.html#explore-further",
+    "href": "AEN-024-validity-fairness-teacher/index.html#explore-further",
+    "title": "24  Validity, fairness and the teacher’s role",
+    "section": "24.3 Explore further",
+    "text": "24.3 Explore further\n\nAnalogies\n\nValidity Argument is a Lawyer Building a Case\nContent Validity Evidence is a Packing List Checked Against the Itinerary\nDifferential Item Functioning is a Recipe That Fails at High Altitude\nAIG is TEA Time\nControl Group is a Cold Remedy That Works in Seven Days\nScore Inflation is Holding a Lamp to the Thermometer\n\n\n\nVideos and labs\n\nDigital assessment capacity of teachers for personalized learning in the classroom (lecture video, in Korean)\nHow to Conceive Validity Implications of Assessment Engineering (lecture video)\nHow to Conceive Social Implications of Digital Knowledge (lecture video)\nArticle reading: Teachers and technology: Digital literacy through professional development (lecture video)\n\n\n\nChoiFran’s Play\n\nThe same gap on both questions. Which one is unfair? Draft · Learning Objective 3\nDozens of questions on percentages. Is that enough? Draft · Learning Objective 2\nResults went up. Did the program help? Draft · Learning Objective 5\nThe program recommends it. Who decides? Draft · Learning Objectives 4 and 6\nTen good questions. Is the decision good too? Draft · Learning Objective 1",
+    "crumbs": [
+      "Part VII — Evidence",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Validity, fairness and the teacher's role</span>"
+    ]
+  }
+]
