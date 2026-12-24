@@ -433,7 +433,7 @@ window.Quarto = {
 <section id="summary" class="level2" data-number="23.2">
 <h2 data-number="23.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">23.2</span> Summary</h2>
 <ul>
-<li>Missing values are MCAR, MAR or MNAR, at the student or the cluster level. Listwise deletion is valid only under MCAR; mean and other single imputations distort slopes, cluster means and standard errors.</li>
+<li>Missing values are MCAR, MAR or MNAR, at the student or the cluster level. Listwise deletion biases within-school slopes when missingness depends on the outcome, and it distorts cluster means under every mechanism; mean and other single imputations distort slopes, cluster means and standard errors.</li>
 <li>Multiple imputation is valid under MAR when the imputations are proper and the imputation model contains the outcome, all analysis variables and the clustering, preferably as random effects. Combine with Rubin’s rules: <span class="math inline">\(T = \bar U + (1 + 1/M)B\)</span>.</li>
 <li>Mixed models handle a missing outcome under MAR by likelihood; a missing predictor needs imputation, a joint model, or a Bayesian model.</li>
 <li>Sampling weights in a multilevel model are level-specific and enter a pseudo-likelihood; student weights must be scaled (size or effective). Weights matter when the design is informative given the model; compare weighted and unweighted estimates.</li>

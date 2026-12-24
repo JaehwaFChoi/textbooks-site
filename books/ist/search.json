@@ -14,7 +14,7 @@
     "href": "index.html#contents",
     "title": "Introduction to Statistics",
     "section": "",
-    "text": "Part I — Describing data\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — From samples to inference\n\nProbability and sampling distributions\nHypothesis testing and the z test\nOne-sample t test, effect sizes and interval estimates\nIndependent-samples t test\nDependent-samples t test\nStatistical power, effect size and sample size\n\n\n\nPart III — Comparing several groups\n\nOne-way analysis of variance and multiple comparisons\nFactorial analysis of variance and interaction\nRepeated-measures analysis of variance\n\n\n\nPart IV — Categorical and rank-based methods\n\nChi-square goodness-of-fit test\nChi-square test of independence\nNonparametric tests\n\n\n\nPart V — Regression\n\nSimple linear regression\nMultiple regression",
+    "text": "Part I — Describing data\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — From samples to inference\n\nProbability and sampling distributions\nHypothesis testing and the z test\nOne-sample t test, effect sizes and interval estimates\nIndependent-samples t test\nDependent-samples t test\nStatistical power, effect size and sample size\n\n\n\nPart III — Comparing several groups\n\nOne-way analysis of variance and multiple comparisons\nFactorial analysis of variance and interaction\nRepeated-measures analysis of variance\n\n\n\nPart IV — Categorical and rank-based methods\n\nChi-square goodness-of-fit test\nChi-square test of independence\nNonparametric tests\n\n\n\nPart V — Regression\n\nSimple linear regression\nMultiple regression\n\n\n\nPart VI — Collecting data, probability and proportions\n\nAsking questions and collecting data\nComparing distributions\nProbability rules and simulation\nRandom variables and the binomial distribution\nInference for one proportion\nInference for two proportions",
     "crumbs": [
       "Introduction to Statistics"
     ]
@@ -897,6 +897,270 @@
     "crumbs": [
       "Part V — Regression",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Multiple regression</span>"
+    ]
+  },
+  {
+    "objectID": "IST-021-asking-questions-collecting-data/index.html",
+    "href": "IST-021-asking-questions-collecting-data/index.html",
+    "title": "21  Asking questions and collecting data",
+    "section": "",
+    "text": "21.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Asking questions and collecting data</span>"
+    ]
+  },
+  {
+    "objectID": "IST-021-asking-questions-collecting-data/index.html#learning-objectives",
+    "href": "IST-021-asking-questions-collecting-data/index.html#learning-objectives",
+    "title": "21  Asking questions and collecting data",
+    "section": "",
+    "text": "Write a question that data can answer, naming the population, the variable and the parameter.\nDistinguish an observational study from an experiment, and say what each allows us to conclude.\nChoose and carry out a simple random, stratified, cluster or systematic sample.\nIdentify undercoverage, nonresponse and response bias in a study, and say which way they push the result.\nDesign an experiment with comparison, random assignment, replication and control, and add blinding or blocks where they help.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Asking questions and collecting data</span>"
+    ]
+  },
+  {
+    "objectID": "IST-021-asking-questions-collecting-data/index.html#summary",
+    "href": "IST-021-asking-questions-collecting-data/index.html#summary",
+    "title": "21  Asking questions and collecting data",
+    "section": "21.2 Summary",
+    "text": "21.2 Summary\n\nA question that data can answer names a population, a variable and a parameter.\nIn an observational study the researchers record; in an experiment they assign a treatment. Only random assignment supports a claim about a cause. A prospective study follows people forward; a retrospective study looks back.\nA random sample is drawn by a chance device: simple random, stratified (some of every group), cluster (all of some groups) or systematic (every \\(k\\)th).\nSampling error is the scatter from chance, and larger samples reduce it. Bias is a tilt of the plan, and larger samples do not reduce it.\nUndercoverage leaves people off the list, nonresponse loses people who were drawn, and response bias distorts the answers. Always say which way the result is pushed.\nA good experiment has comparison, random assignment, replication and control. Placebos and blinding keep expectations out; blocks take a known difference out of the comparison.\nPeople take part by informed consent, at little risk and with their answers kept confidential, and a review board checks the plan first.\nRandom sampling decides for whom a result holds. Random assignment decides whether it is about a cause.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Asking questions and collecting data</span>"
+    ]
+  },
+  {
+    "objectID": "IST-021-asking-questions-collecting-data/index.html#explore-further",
+    "href": "IST-021-asking-questions-collecting-data/index.html#explore-further",
+    "title": "21  Asking questions and collecting data",
+    "section": "21.3 Explore further",
+    "text": "21.3 Explore further\n\nAnalogies\n\nA Question Data Can Answer is the Order Form for the Choir Robes\nOperational Definition is a Fitness App’s ‘Active Day’\nParameter and Statistic is the Election Result and the Exit Poll\nCorrelational and Causal-Comparative Research is Practice Hours and Childhood Lessons\nRandom Assignment is Drawing Team Names from a Hat\nRandom Sampling is the Business of the Office of Registrar\nStratified and Cluster Sampling is Tasting a Box of Assorted Chocolates\nSystematic Sampling and Periodicity is Checking Traffic Every 7th Day\nSampling Error and Sampling Bias is Two Fishing Nets\nNonresponse Bias is a Phone Poll at 2 p.m. on a Weekday\nSocial Desirability and Acquiescence is the Dentist’s ‘You Floss Every Day, Right?’\nBlinding is Comparing an Old Cello and a New One in the Dark\nBlocking is Dividing Each Voice Part Between Two Rooms\nControl Group is a Cold Remedy That Works in Seven Days\n\n\n\nChoiFran’s Play\n\nA small group lives in this town. Is it in your sample? Draft · Learning Objective 3\nWho decided which group each student was in? Draft · Learning Objective 2\nYou asked 2,000 people. Can the answer still be wrong? Draft · Learning Objective 4\nWould you know what to answer here? Draft · Learning Objective 4\n“Are phones bad for students?” Can data answer that? Draft · Learning Objective 1\nChance made the teams. Why is one of them better already? Draft · Learning Objective 5",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Asking questions and collecting data</span>"
+    ]
+  },
+  {
+    "objectID": "IST-022-comparing-distributions/index.html",
+    "href": "IST-022-comparing-distributions/index.html",
+    "title": "22  Comparing distributions",
+    "section": "",
+    "text": "22.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Comparing distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-022-comparing-distributions/index.html#learning-objectives",
+    "href": "IST-022-comparing-distributions/index.html#learning-objectives",
+    "title": "22  Comparing distributions",
+    "section": "",
+    "text": "Compute a five-number summary and draw a box plot.\nIdentify outliers with a stated rule, and say what to do with them.\nRead dotplots, histograms and box plots, and say what each one hides.\nCompare two distributions in shape, center, spread and unusual values, in context.\nPredict how summaries change when a score is removed or the units change.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Comparing distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-022-comparing-distributions/index.html#summary",
+    "href": "IST-022-comparing-distributions/index.html#summary",
+    "title": "22  Comparing distributions",
+    "section": "22.2 Summary",
+    "text": "22.2 Summary\n\nThe five-number summary is the smallest score, \\(Q_1\\), the median, \\(Q_3\\) and the largest score. A box plot draws it.\nBy the 1.5 × IQR rule, a score beyond \\(Q_1 - 1.5 \\times \\text{IQR}\\) or \\(Q_3 + 1.5 \\times \\text{IQR}\\) is an outlier. The rule finds such scores; the reason decides what happens to them.\nA dotplot shows every score, a histogram the shape of a large group, and a box plot the quartiles of many groups. A box plot hides clusters, gaps and the number of scores.\nCompare two distributions in shape, center, spread and unusual values, with comparing words and in context.\nThe median and the IQR are resistant to extreme scores. The mean, the standard deviation and the range are not.\nAdding a constant moves the center and leaves the spread. Multiplying by a constant multiplies both.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Comparing distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-022-comparing-distributions/index.html#explore-further",
+    "href": "IST-022-comparing-distributions/index.html#explore-further",
+    "title": "22  Comparing distributions",
+    "section": "22.3 Explore further",
+    "text": "22.3 Explore further\n\nAnalogies\n\nQuartile is 25 Cents\nInter-Quartile Range is Trimmed Fish Size\nBox Plot is the Price Summary on a Hotel Booking Site\nOutlier is the Odd Month on a Household Budget\nHistogram and Bar Chart is Jars of Candy and Children in Height Bands\nComparing Two Distributions is Choosing Between Two Bus Lines\nLinear Transformation is a Photocopier’s Zoom and Slide\nMedian is the Middle Child\n\n\n\nChoiFran’s Play\n\nOne student says 40 hours. Do you throw them out? Draft · Learning Objective 2\nCan arithmetic make a class normal? Draft · Learning Objective 5\nTwo classes, one box plot. Are they alike? Draft · Learning Objective 3\nOne line is usually faster. Do you take it? Draft · Learning Objective 4",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Comparing distributions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-023-probability-rules-simulation/index.html",
+    "href": "IST-023-probability-rules-simulation/index.html",
+    "title": "23  Probability rules and simulation",
+    "section": "",
+    "text": "23.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Probability rules and simulation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-023-probability-rules-simulation/index.html#learning-objectives",
+    "href": "IST-023-probability-rules-simulation/index.html#learning-objectives",
+    "title": "23  Probability rules and simulation",
+    "section": "",
+    "text": "List the outcomes of a chance process and use the complement to find a probability.\nFind the probability that one event or another happens.\nFind conditional and joint probabilities from a table or a tree.\nDistinguish independent events from events that cannot happen together.\nDesign and run a simulation, and explain why long-run shares settle down.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Probability rules and simulation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-023-probability-rules-simulation/index.html#summary",
+    "href": "IST-023-probability-rules-simulation/index.html#summary",
+    "title": "23  Probability rules and simulation",
+    "section": "23.2 Summary",
+    "text": "23.2 Summary\n\nThe sample space lists all outcomes of a chance process. Counting outcomes gives a probability only when they are equally likely.\n\\(P(A^c) = 1 - P(A)\\). For “at least one”, find the probability of “none” and take it from one.\n\\(P(A \\text{ or } B) = P(A) + P(B) - P(A \\text{ and } B)\\). The last term is zero only for mutually exclusive events.\n\\(P(B \\mid A) = P(A \\text{ and } B) / P(A)\\): the condition names the group you divide by, so its order matters. In a tree, multiply along a path and add the paths. With a low base rate, much of the evidence points to the wrong cases.\nIndependent events leave each other’s probabilities unchanged; mutually exclusive events rule each other out.\nA simulation needs a model, a trial, many repetitions and a summary. By the law of large numbers its share approaches the probability, because early surpluses are outweighed and not because they are repaid.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Probability rules and simulation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-023-probability-rules-simulation/index.html#explore-further",
+    "href": "IST-023-probability-rules-simulation/index.html#explore-further",
+    "title": "23  Probability rules and simulation",
+    "section": "23.3 Explore further",
+    "text": "23.3 Explore further\n\nAnalogies\n\nCounting Outcomes is Counting Socks, Not Colors\nProbability Rules are a Spare Phone Charger\nProbability is the 70% Chance of Rain\nConditional Probability is a Smoke Alarm Going Off\nAn AI Detector’s Flag is the Beep at the Store Exit\nIndependent and Mutually Exclusive Events are a Red Light and a Blue Car\nThe Gambler’s Fallacy is Waiting for Your Song on Shuffle\nMonte Carlo Method is “Have You Tried It?”\n\n\n\nChoiFran’s Play\n\nThe detector flagged this essay. Was it AI? Draft · Learning Objective 3\nYou get four numbers, I get seven. Who wins? Draft · Learning Objective 1\nMost men train for secondary school. Are most secondary teachers men? Draft · Learning Objective 3\nNobody does both. So they have nothing to do with each other? Draft · Learning Objective 4\nFive heads in a row. Is this coin broken? Draft · Learning Objective 5",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Probability rules and simulation</span>"
+    ]
+  },
+  {
+    "objectID": "IST-024-random-variables-binomial/index.html",
+    "href": "IST-024-random-variables-binomial/index.html",
+    "title": "24  Random variables and the binomial distribution",
+    "section": "",
+    "text": "24.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Random variables and the binomial distribution</span>"
+    ]
+  },
+  {
+    "objectID": "IST-024-random-variables-binomial/index.html#learning-objectives",
+    "href": "IST-024-random-variables-binomial/index.html#learning-objectives",
+    "title": "24  Random variables and the binomial distribution",
+    "section": "",
+    "text": "Build and read the probability distribution of a discrete random variable.\nCompute and interpret its mean and standard deviation.\nFind the mean and standard deviation after a change of scale, and for sums and differences of independent variables.\nRecognize a binomial setting and compute its probabilities.\nJudge whether a count is surprising, from the mean, standard deviation and shape of the distribution.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Random variables and the binomial distribution</span>"
+    ]
+  },
+  {
+    "objectID": "IST-024-random-variables-binomial/index.html#summary",
+    "href": "IST-024-random-variables-binomial/index.html#summary",
+    "title": "24  Random variables and the binomial distribution",
+    "section": "24.2 Summary",
+    "text": "24.2 Summary\n\nA discrete random variable gives a number to each outcome. Its distribution lists the values with their probabilities, which add to one.\n\\(\\mu_X = \\sum x\\,P(X = x)\\) is the long-run average; \\(\\sigma_X\\) is the typical distance from it.\nFor \\(Y = a + bX\\), the mean becomes \\(a + b\\mu_X\\) and the standard deviation \\(|b|\\sigma_X\\). For independent variables, means add or subtract, and variances always add.\nA binomial setting has two results, independent trials, a fixed \\(n\\) and the same \\(p\\). Then \\(P(X = k) = \\binom{n}{k} p^k (1-p)^{n-k}\\), \\(\\mu_X = np\\) and \\(\\sigma_X = \\sqrt{np(1-p)}\\).\nTo judge a count, compare it with \\(np\\), measure the distance in standard deviations, and find the probability of a result at least as extreme. Shares from small samples vary more than shares from large ones.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Random variables and the binomial distribution</span>"
+    ]
+  },
+  {
+    "objectID": "IST-024-random-variables-binomial/index.html#explore-further",
+    "href": "IST-024-random-variables-binomial/index.html#explore-further",
+    "title": "24  Random variables and the binomial distribution",
+    "section": "24.3 Explore further",
+    "text": "24.3 Explore further\n\nAnalogies\n\nProbability Distribution is One Bag of Sand Spread Over the Garden Beds\nExpected Value and Standard Deviation are a Baker’s Plan for a Customer Who Has Not Come In Yet\nCombining Spreads is Walking Three Blocks East and Four Blocks North\nLinear Transformation is a Photocopier’s Zoom and Slide\nA Difference Score is Weighing a Cat by Weighing Yourself Twice\nThe Binomial Setting is Twelve Seeds in an Egg Carton\nA Share From Few Trials is the Perfect Score of a Café With Three Reviews\nThe Gambler’s Fallacy is Waiting for Your Song on Shuffle\nP-value is Son-in-law Contest\n\n\n\nChoiFran’s Play\n\nYou know nothing. Can you still pass? Draft · Learning Objective 4\nTwo matches, or one match counted twice. Is that the same? Draft · Learning Objective 3\nA day with far more boys than girls. In the big hospital or in the small one? Draft · Learning Objective 5",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Random variables and the binomial distribution</span>"
+    ]
+  },
+  {
+    "objectID": "IST-025-inference-one-proportion/index.html",
+    "href": "IST-025-inference-one-proportion/index.html",
+    "title": "25  Inference for one proportion",
+    "section": "",
+    "text": "25.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Inference for one proportion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-025-inference-one-proportion/index.html#learning-objectives",
+    "href": "IST-025-inference-one-proportion/index.html#learning-objectives",
+    "title": "25  Inference for one proportion",
+    "section": "",
+    "text": "Describe the sampling distribution of a sample proportion and check the conditions for using it.\nBuild a confidence interval for a population proportion and interpret it in context.\nExplain what a margin of error is, and find the sample size that gives a wanted margin.\nCarry out the \\(z\\) test for one proportion and interpret its \\(p\\) value in context.\nChoose a better method when the counts are small, and write up the result.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Inference for one proportion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-025-inference-one-proportion/index.html#summary",
+    "href": "IST-025-inference-one-proportion/index.html#summary",
+    "title": "25  Inference for one proportion",
+    "section": "25.2 Summary",
+    "text": "25.2 Summary\n\nA sample proportion \\(\\hat{p} = X/n\\) estimates the population proportion \\(p\\). It is the mean of scores of one and zero.\nSample proportions vary around \\(p\\) with standard error \\(\\sqrt{p(1 - p)/n}\\), and their distribution is close to normal when the sample is random, no more than a tenth of the population, and large enough to hold at least ten cases of each kind.\nThe usual interval is \\(\\hat{p} \\pm z_{\\text{crit}}\\sqrt{\\hat{p}(1 - \\hat{p})/n}\\). The part after the plus-minus sign is the margin of error. Halving it takes four times the sample.\nTo plan a sample, solve the margin for \\(n\\), use one half if you have no better guess, and round up.\nThe \\(z\\) test compares \\(\\hat{p}\\) with \\(p_0\\) and uses \\(p_0\\) in its standard error. A large \\(p\\) value means that we fail to reject \\(H_0\\) and not that \\(H_0\\) is true.\nWith small counts, use the plus-four interval and the exact binomial test.\nReport the count, the sample size, the method, the test and the interval, and say how the sample was drawn.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Inference for one proportion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-025-inference-one-proportion/index.html#explore-further",
+    "href": "IST-025-inference-one-proportion/index.html#explore-further",
+    "title": "25  Inference for one proportion",
+    "section": "25.3 Explore further",
+    "text": "25.3 Explore further\n\nAnalogies\n\nParameter and Statistic is the Election Result and the Exit Poll\nSampling Distribution is Bitcoin\nStandard Error is also an Average\nInterval Estimation is Hide and Seek\nThe Margin of Error is the Grain in a Night Photo\nSample Size Planning is Rolling a Die to Catch a Loaded One\nTest Statistic is Department of Education\nP-value is Son-in-law Contest\nThe Usual Interval With Few Cases is a Choir of Eighty With Three Basses\nAn Expectancy Table is Telling a Climber How Many Like Her Reached the Top\n\n\n\nChoiFran’s Play\n\n“95% sure,” they all say. How often are they right? Draft · Learning Objectives 2 and 5\nA small town and a whole country. Which one needs the bigger poll? Draft · Learning Objective 3",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Inference for one proportion</span>"
+    ]
+  },
+  {
+    "objectID": "IST-026-inference-two-proportions/index.html",
+    "href": "IST-026-inference-two-proportions/index.html",
+    "title": "26  Inference for two proportions",
+    "section": "",
+    "text": "26.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Inference for two proportions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-026-inference-two-proportions/index.html#learning-objectives",
+    "href": "IST-026-inference-two-proportions/index.html#learning-objectives",
+    "title": "26  Inference for two proportions",
+    "section": "",
+    "text": "Describe the sampling distribution of a difference between two proportions.\nBuild an interval for the difference and say what it means when it contains zero.\nCarry out the \\(z\\) test with a pooled proportion.\nConnect the test, the interval and the chi-square test.\nWrite up the result, and judge its size and whether it supports a causal claim.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Inference for two proportions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-026-inference-two-proportions/index.html#summary",
+    "href": "IST-026-inference-two-proportions/index.html#summary",
+    "title": "26  Inference for two proportions",
+    "section": "26.2 Summary",
+    "text": "26.2 Summary\n\nThe difference \\(\\hat{p}_1 - \\hat{p}_2\\) estimates \\(p_1 - p_2\\). For independent groups the variances of the two proportions add.\nCheck the conditions: random samples or random assignment, independence, and at least ten cases of both kinds in each group: observed counts for the interval, counts expected at the pooled proportion for the test.\nThe interval for the difference uses each group’s own proportion. If it contains zero, no difference is one of the possible values, and the ends of the interval show what else is possible.\nThe \\(z\\) test of \\(H_0\\!: p_1 = p_2\\) uses the pooled proportion, because it assumes that the two are equal.\nFor two groups and a yes-or-no outcome, \\(\\chi^2 = z^2\\): the chi-square test and the two-tailed \\(z\\) test are the same test. Only the \\(z\\) test and the interval keep the direction.\nWith small counts, add one success and one failure to each group for the interval, and use Fisher’s exact test.\nReport both proportions, the difference in percentage points and its interval. Speak of a cause only when chance formed the groups.",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Inference for two proportions</span>"
+    ]
+  },
+  {
+    "objectID": "IST-026-inference-two-proportions/index.html#explore-further",
+    "href": "IST-026-inference-two-proportions/index.html#explore-further",
+    "title": "26  Inference for two proportions",
+    "section": "26.3 Explore further",
+    "text": "26.3 Explore further\n\nAnalogies\n\nSampling Distribution of the Difference is Weighing Bags From Two Farm Stands\nAn Interval That Contains Zero is a Blurred Photo Finish\nObserved Power is the Echo of Your Own Shout\nInterval Estimation is Hide and Seek\nShuffling the Labels is Handing Out the Red and Blue Bibs Again\nP-value is Son-in-law Contest\nA Large Ratio is a Concert Whose Audience Tripled From Two to Six\nStatistical and Practical Significance is a One-Cent Price Drop\nRandom Assignment is Drawing Team Names from a Hat\n\n\n\nChoiFran’s Play\n\nThe reminder seems to work. Could shuffled cards do the same? Draft · Learning Objective 3\nNo difference, or a huge one? This study can’t tell. Draft · Learning Objective 2",
+    "crumbs": [
+      "Part VI — Collecting data, probability and proportions",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Inference for two proportions</span>"
     ]
   }
 ]
