@@ -1,0 +1,2900 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.12.3">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>SPSS code for Regression Analysis</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
+
+
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-5e274166a03c42312389440f7d1e46d2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<style>
+/* Look of the online appendices (scripts/build_labs.py). Colours follow
+   site/hub/index.html. */
+:root { --ink: #1d1d1f; --muted: #5b5b66; --card: #f5f5f7; --line: #dcdce3; --accent: #1f5fa8; --ok: #17633a; --okbg: #e3f3e9; --warn: #7a4a00; --warnbg: #fdf0d9; }
+body { color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+#title-block-header { margin-bottom: 1.25rem; }
+.title { font-size: 2rem; }
+nav[role="doc-toc"] a.active { color: var(--accent) !important; border-left-color: var(--accent) !important; }
+
+/* Notice and guide */
+.notice { background: #fdf4e3; border-radius: .75rem; padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+.notice p:last-child { margin-bottom: 0; }
+details.guide, details.chapters { background: var(--card); border-radius: .75rem; margin-bottom: 1.25rem; padding: 0 1.25rem; }
+details.guide > summary, details.chapters > summary { color: var(--accent); cursor: pointer; font-weight: 600; padding: .85rem 0; }
+details[open] { padding-bottom: .75rem; }
+details.chapters ul { list-style: none; margin: 0; padding: 0; }
+details.chapters li a { display: block; padding: .45rem 0; text-decoration: none; }
+
+/* On the site: links to the book */
+.home::before { content: "\2190\00a0"; }
+
+/* Chapter */
+h2.anchored { border-bottom: 0; font-size: 1.5rem; margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.files p { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.files a { border: 1px solid var(--accent); border-radius: .5rem; font-size: .95rem; padding: .45rem .9rem; text-decoration: none; overflow-wrap: anywhere; }
+.files a.code-file { background: var(--accent); color: #fff; font-weight: 600; }
+.files a:hover, .files a:focus-visible { text-decoration: underline; }
+
+/* One block of code */
+.block { border: 1px solid var(--line); border-radius: .75rem; margin-bottom: 1.25rem; overflow: hidden; }
+.block-head { background: var(--card); border-bottom: 1px solid var(--line); padding: .6rem 1rem; }
+.block-head p { align-items: center; display: flex; flex-wrap: wrap; gap: .35rem .75rem; margin: 0; }
+.block-title { flex: 1 1 12rem; font-weight: 600; }
+.status { border-radius: 1rem; font-size: .85rem; padding: .1rem .7rem; background: #e8e8ee; color: var(--muted); }
+.status.checked { background: var(--okbg); color: var(--ok); }
+.status.differs { background: var(--warnbg); color: var(--warn); }
+.copy { background: #fff; border: 1px solid var(--line); border-radius: .5rem; color: var(--accent); font-size: .85rem; padding: .2rem .75rem; }
+.copy:hover { border-color: var(--accent); }
+.block div.sourceCode, .block pre { background: #fff; border: 0; margin: 0; }
+.block pre { overflow-x: auto; padding: .85rem 1rem; }
+.block pre code { font-size: .9rem; white-space: pre !important; overflow-wrap: normal; }
+
+@media (min-width: 768px) { details.chapters { display: none; } }
+@media (max-width: 767.98px) {
+  .title { font-size: 1.6rem; }
+  h2.anchored { font-size: 1.3rem; }
+  .copy { padding: .45rem .9rem; }
+  .files a { flex: 1 1 100%; text-align: center; padding: .65rem .9rem; }
+}
+@media print { details.chapters { display: none; } }
+</style>
+
+
+</head>
+
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Chapters</h2>
+   
+  <ul class="collapse">
+  <li><a href="#REG-001" id="toc-REG-001" class="nav-link active" data-scroll-target="#REG-001">Chapter 1. Modeling and simple linear regression</a></li>
+  <li><a href="#REG-002" id="toc-REG-002" class="nav-link" data-scroll-target="#REG-002">Chapter 2. Statistical control: partial and part correlation</a></li>
+  <li><a href="#REG-003" id="toc-REG-003" class="nav-link" data-scroll-target="#REG-003">Chapter 3. Multiple linear regression</a></li>
+  <li><a href="#REG-004" id="toc-REG-004" class="nav-link" data-scroll-target="#REG-004">Chapter 4. Categorical predictors and dummy coding</a></li>
+  <li><a href="#REG-005" id="toc-REG-005" class="nav-link" data-scroll-target="#REG-005">Chapter 5. Regression assumptions</a></li>
+  <li><a href="#REG-006" id="toc-REG-006" class="nav-link" data-scroll-target="#REG-006">Chapter 6. Diagnostics: outliers, influence, multicollinearity</a></li>
+  <li><a href="#REG-007" id="toc-REG-007" class="nav-link" data-scroll-target="#REG-007">Chapter 7. Model building and selection: hierarchical blocks and R² change</a></li>
+  <li><a href="#REG-008" id="toc-REG-008" class="nav-link" data-scroll-target="#REG-008">Chapter 8. Bootstrap and robust regression</a></li>
+  <li><a href="#REG-009" id="toc-REG-009" class="nav-link" data-scroll-target="#REG-009">Chapter 9. Reporting a multiple regression analysis</a></li>
+  <li><a href="#REG-010" id="toc-REG-010" class="nav-link" data-scroll-target="#REG-010">Chapter 10. Prediction, overfitting and cross-validation</a></li>
+  <li><a href="#REG-011" id="toc-REG-011" class="nav-link" data-scroll-target="#REG-011">Chapter 11. Regularized regression: ridge and lasso</a></li>
+  <li><a href="#REG-012" id="toc-REG-012" class="nav-link" data-scroll-target="#REG-012">Chapter 12. Moderation and interaction</a></li>
+  <li><a href="#REG-013" id="toc-REG-013" class="nav-link" data-scroll-target="#REG-013">Chapter 13. Mediation</a></li>
+  <li><a href="#REG-014" id="toc-REG-014" class="nav-link" data-scroll-target="#REG-014">Chapter 14. Causal inference and the limits of statistical control</a></li>
+  <li><a href="#REG-015" id="toc-REG-015" class="nav-link" data-scroll-target="#REG-015">Chapter 15. Logistic regression</a></li>
+  <li><a href="#REG-016" id="toc-REG-016" class="nav-link" data-scroll-target="#REG-016">Chapter 16. Ordinal regression</a></li>
+  <li><a href="#REG-017" id="toc-REG-017" class="nav-link" data-scroll-target="#REG-017">Chapter 17. Multinomial regression</a></li>
+  <li><a href="#REG-018" id="toc-REG-018" class="nav-link" data-scroll-target="#REG-018">Chapter 18. The generalized linear model</a></li>
+  <li><a href="#REG-019" id="toc-REG-019" class="nav-link" data-scroll-target="#REG-019">Chapter 19. Poisson and count regression</a></li>
+  <li><a href="#REG-020" id="toc-REG-020" class="nav-link" data-scroll-target="#REG-020">Chapter 20. Nonlinear regression</a></li>
+  <li><a href="#REG-021" id="toc-REG-021" class="nav-link" data-scroll-target="#REG-021">Chapter 21. Bayesian regression</a></li>
+  <li><a href="#REG-022" id="toc-REG-022" class="nav-link" data-scroll-target="#REG-022">Chapter 22. Factor models and composite predictors</a></li>
+  <li><a href="#REG-023" id="toc-REG-023" class="nav-link" data-scroll-target="#REG-023">Chapter 23. Multilevel regression</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">SPSS code for <em>Regression Analysis</em></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="../../../books/reg/index.html" class="home"><em>Regression Analysis</em></a></p>
+<div class="notice">
+<p><strong>The SPSS code on this page may contain errors.</strong> The book’s analyses are run in Python and R, and every number in the book comes from those two. The SPSS syntax was written from the program’s documentation and has not been run in SPSS. <em>Checked in PSPP</em> means that GNU PSPP, a free program that reads part of the SPSS language, ran the block and the results compared with the book agree, apart from small differences where they depend on random numbers. <em>Run in PSPP; differs from the book</em> means that PSPP ran the block but shows at least one value unlike the book’s, and a comment in the block says how. <em>Not run</em> means that the block was written from the documentation only. If your output differs from the book, trust the book’s numbers and check the code first.</p>
+</div>
+<details class="guide">
+<summary>
+How to run the SPSS code
+</summary>
+<p>These steps follow the <em>IBM SPSS Statistics 31 Core System User’s Guide</em>. Menus differ a little between versions.</p>
+<ol type="1">
+<li><strong>Download</strong> the chapter’s syntax file (<code>.sps</code>) and its data file (<code>.csv</code>) into one folder, for example <code>C:\textbook</code>.</li>
+<li><strong>Open the syntax.</strong> In SPSS choose <em>File &gt; Open &gt; Syntax…</em> and select the <code>.sps</code> file. It opens in the Syntax Editor.</li>
+<li><strong>Set the folder.</strong> Near the top of the file is a line that starts with <code>CD</code>. Put the path of your folder between the quotation marks. On a Mac it looks like <code>CD '/Users/yourname/textbook'.</code></li>
+<li><strong>Load the data.</strong> Run the first block, <em>Data</em>, before any other. It reads the <code>.csv</code> file; you do not have to open the data yourself.</li>
+<li><strong>Run the code.</strong> To run everything, choose <em>Run &gt; All</em>. To run one block, highlight it and choose <em>Run &gt; Selection</em>, or click the Run button (the triangle that points right). If nothing is highlighted, the command where the cursor stands is run.</li>
+<li><strong>Read the output.</strong> Tables appear in a separate window, the Viewer. An error message appears there too, just below the command that caused it.</li>
+</ol>
+<p>Every SPSS command ends with a period. If you copy only part of a block, take the period with it. Run the blocks from top to bottom, because later blocks use variables that earlier ones create.</p>
+</details>
+<details class="chapters">
+<summary>
+Choose a chapter
+</summary>
+<ul>
+<li><a href="#REG-001">Chapter 1. Modeling and simple linear regression</a></li>
+<li><a href="#REG-002">Chapter 2. Statistical control: partial and part correlation</a></li>
+<li><a href="#REG-003">Chapter 3. Multiple linear regression</a></li>
+<li><a href="#REG-004">Chapter 4. Categorical predictors and dummy coding</a></li>
+<li><a href="#REG-005">Chapter 5. Regression assumptions</a></li>
+<li><a href="#REG-006">Chapter 6. Diagnostics: outliers, influence, multicollinearity</a></li>
+<li><a href="#REG-007">Chapter 7. Model building and selection: hierarchical blocks and R² change</a></li>
+<li><a href="#REG-008">Chapter 8. Bootstrap and robust regression</a></li>
+<li><a href="#REG-009">Chapter 9. Reporting a multiple regression analysis</a></li>
+<li><a href="#REG-010">Chapter 10. Prediction, overfitting and cross-validation</a></li>
+<li><a href="#REG-011">Chapter 11. Regularized regression: ridge and lasso</a></li>
+<li><a href="#REG-012">Chapter 12. Moderation and interaction</a></li>
+<li><a href="#REG-013">Chapter 13. Mediation</a></li>
+<li><a href="#REG-014">Chapter 14. Causal inference and the limits of statistical control</a></li>
+<li><a href="#REG-015">Chapter 15. Logistic regression</a></li>
+<li><a href="#REG-016">Chapter 16. Ordinal regression</a></li>
+<li><a href="#REG-017">Chapter 17. Multinomial regression</a></li>
+<li><a href="#REG-018">Chapter 18. The generalized linear model</a></li>
+<li><a href="#REG-019">Chapter 19. Poisson and count regression</a></li>
+<li><a href="#REG-020">Chapter 20. Nonlinear regression</a></li>
+<li><a href="#REG-021">Chapter 21. Bayesian regression</a></li>
+<li><a href="#REG-022">Chapter 22. Factor models and composite predictors</a></li>
+<li><a href="#REG-023">Chapter 23. Multilevel regression</a></li>
+</ul>
+</details>
+<section id="REG-001" class="level2">
+<h2 class="anchored" data-anchor-id="REG-001">Chapter 1. Modeling and simple linear regression</h2>
+<p><a href="../../../books/reg/REG-001-modeling-simple-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-001/spss.sps" class="code-file" download="REG-001-spss.sps">Download the SPSS file</a> <a href="files/REG-001/quiz_hours.csv" download="quiz_hours.csv">quiz_hours.csv</a> <a href="files/REG-001/study_exam.csv" download="study_exam.csv">study_exam.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-001 Simple linear regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* study_exam.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='study_exam.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F2.0 study_hours F4.1 exam F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=study_hours exam /STATISTICS=MEAN STDDEV.
+CORRELATIONS /VARIABLES=study_hours exam.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 to 6: the line, the analysis of variance, the tests</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=exam
+  /METHOD=ENTER study_hours
+  /SAVE PRED(yhat) RESID(e).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: predicted scores and residuals of the first students</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>LIST VARIABLES=student study_hours exam yhat e
+  /CASES=FROM 1 TO 6.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: the mean score at eight hours, with its interval</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* Subtract eight from the hours: the constant is then the predicted
+* mean at eight hours, with its standard error and interval.
+COMPUTE hours8 = study_hours - 8.
+REGRESSION
+  /STATISTICS=COEFF CI(95)
+  /DEPENDENT=exam
+  /METHOD=ENTER hours8.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: both intervals for every student in the file</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* LMCI and UMCI bound the mean; LICI and UICI bound one new score.
+REGRESSION
+  /STATISTICS=COEFF
+  /DEPENDENT=exam
+  /METHOD=ENTER study_hours
+  /SAVE MCIN ICIN.</code></pre>
+</div>
+</section>
+<section id="REG-002" class="level2">
+<h2 class="anchored" data-anchor-id="REG-002">Chapter 2. Statistical control: partial and part correlation</h2>
+<p><a href="../../../books/reg/REG-002-statistical-control/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-002/spss.sps" class="code-file" download="REG-002-spss.sps">Download the SPSS file</a> <a href="files/REG-002/homework.csv" download="homework.csv">homework.csv</a> <a href="files/REG-002/schools.csv" download="schools.csv">schools.csv</a> <a href="files/REG-002/suppressor.csv" download="suppressor.csv">suppressor.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-002 Statistical control: the worked example in SPSS.
+* Change the folder below to the one that holds
+* homework.csv and suppressor.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='homework.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 prior F2.0 homework F4.1 math F3.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: zero-order correlations</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=math homework prior /STATISTICS=MEAN STDDEV.
+CORRELATIONS /VARIABLES=math homework prior.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 and 4: partial and part correlations from residuals</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /DEPENDENT=math /METHOD=ENTER prior
+  /SAVE RESID(e_math).
+REGRESSION /DEPENDENT=homework /METHOD=ENTER prior
+  /SAVE RESID(e_hw).
+* Both residuals: partial. Whole score with one residual: part.
+CORRELATIONS /VARIABLES=e_math e_hw.
+CORRELATIONS /VARIABLES=math e_hw.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 and 3: the partial correlation and its test</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>PARTIAL CORR /VARIABLES=math homework BY prior
+  /SIGNIFICANCE=TWOTAIL /STATISTICS=CORR.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 4 and 5: the slope before and after control</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER homework.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER homework prior.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Suppression example: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='suppressor.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 vocab F2.0 speed F3.0 reading F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Suppression example: correlations and the joint model</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>CORRELATIONS /VARIABLES=reading vocab speed.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=reading /METHOD=ENTER vocab speed.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Suppression example: partial and part correlations</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF ZPP
+  /DEPENDENT=reading /METHOD=ENTER vocab speed.</code></pre>
+</div>
+</section>
+<section id="REG-003" class="level2">
+<h2 class="anchored" data-anchor-id="REG-003">Chapter 3. Multiple linear regression</h2>
+<p><a href="../../../books/reg/REG-003-multiple-linear-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-003/spss.sps" class="code-file" download="REG-003-spss.sps">Download the SPSS file</a> <a href="files/REG-003/achievement.csv" download="achievement.csv">achievement.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-003 Multiple linear regression: the worked example in SPSS syntax.
+* Change the folder below to the one that holds achievement.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='achievement.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F4.0 prior F4.0 study F4.1 efficacy F4.2 math F4.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=math prior study efficacy
+  /STATISTICS=MEAN STDDEV.
+CORRELATIONS /VARIABLES=math prior study efficacy.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2, 3 and 6: overall model, coefficients, intervals, collinearity</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95) TOL
+  /DEPENDENT=math
+  /METHOD=ENTER prior study efficacy
+  /SAVE PRED(yhat) RESID(e).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: the added-variable slope of study hours</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /DEPENDENT=math /METHOD=ENTER prior efficacy
+  /SAVE RESID(e_math).
+REGRESSION /DEPENDENT=study /METHOD=ENTER prior efficacy
+  /SAVE RESID(e_study).
+REGRESSION /STATISTICS=COEFF /DEPENDENT=e_math /METHOD=ENTER e_study.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: zero-order, partial and part correlations</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* The square of each part correlation is the unique share of variance.
+REGRESSION
+  /STATISTICS=COEFF ZPP
+  /DEPENDENT=math
+  /METHOD=ENTER prior study efficacy.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: hierarchical entry with the F test of the change</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=math
+  /METHOD=ENTER prior
+  /METHOD=ENTER study
+  /METHOD=ENTER efficacy.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: study hours and self-efficacy entered as one block</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=math
+  /METHOD=ENTER prior
+  /METHOD=ENTER study efficacy.</code></pre>
+</div>
+</section>
+<section id="REG-004" class="level2">
+<h2 class="anchored" data-anchor-id="REG-004">Chapter 4. Categorical predictors and dummy coding</h2>
+<p><a href="../../../books/reg/REG-004-categorical-predictors/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-004/spss.sps" class="code-file" download="REG-004-spss.sps">Download the SPSS file</a> <a href="files/REG-004/courses.csv" download="courses.csv">courses.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-004 Categorical predictors: the worked example in SPSS.
+* Change the folder below to the one that holds
+* courses.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='courses.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 format A11 pretest F2.0 tutor F2.0
+    score F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe</span> <span class="status differs">Run in PSPP; differs from the book</span></p>
+</div>
+<pre class="spss"><code>* PSPP rounds the tutored share .425 to .43; the book shows 42%.
+FORMATS score pretest tutor (F8.2).
+MEANS TABLES=score pretest tutor BY format
+  /CELLS=COUNT MEAN STDDEV.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: dummy codes, Traditional as the reference</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE blended = (format = 'Blended').
+COMPUTE online = (format = 'Online').
+REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=score
+  /METHOD=ENTER blended online.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: the same model as an analysis of variance</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>RECODE format ('Traditional'=1) ('Blended'=2) ('Online'=3)
+  INTO fmt.
+VALUE LABELS fmt 1 'Traditional' 2 'Blended' 3 'Online'.
+ONEWAY score BY fmt /STATISTICS=DESCRIPTIVES.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: effect codes and contrast codes</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE e1 = (fmt = 1) - (fmt = 3).
+COMPUTE e2 = (fmt = 2) - (fmt = 3).
+COMPUTE c1 = 1/3 - (fmt = 1).
+COMPUTE c2 = ((fmt = 2) - (fmt = 3))/2.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER e1 e2.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER c1 c2.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: add the covariates</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=score
+  /METHOD=ENTER pretest tutor blended online.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 6: test format as a whole</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=score
+  /METHOD=ENTER pretest tutor
+  /METHOD=ENTER blended online.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 5 and 6: adjusted means and all comparisons</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>UNIANOVA score BY fmt WITH pretest tutor
+  /PRINT=PARAMETER
+  /EMMEANS=TABLES(fmt) WITH(pretest=MEAN tutor=MEAN)
+    COMPARE ADJ(LSD)
+  /DESIGN=pretest tutor fmt.</code></pre>
+</div>
+</section>
+<section id="REG-005" class="level2">
+<h2 class="anchored" data-anchor-id="REG-005">Chapter 5. Regression assumptions</h2>
+<p><a href="../../../books/reg/REG-005-regression-assumptions/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-005/spss.sps" class="code-file" download="REG-005-spss.sps">Download the SPSS file</a> <a href="files/REG-005/reading.csv" download="reading.csv">reading.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-005 Regression assumptions: the worked example in SPSS.
+* Change the folder below to the one that holds
+* reading.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='reading.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 classroom F2.0 hours F4.1 vocab F3.0
+    comp F5.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: fit the model</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=comp
+  /METHOD=ENTER hours vocab
+  /SAVE PRED(yhat) RESID(e).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 and 3: plot the residuals</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GRAPH /SCATTERPLOT(BIVAR)=yhat WITH e.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: linearity, the squared predicted value</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE yhat2 = yhat**2.
+REGRESSION /STATISTICS=COEFF
+  /DEPENDENT=comp /METHOD=ENTER hours vocab yhat2.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: Breusch-Pagan test from an auxiliary regression</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* The test statistic is the number of cases times R Square of this
+* regression, a chi-square with two degrees of freedom.
+COMPUTE e2 = e**2.
+REGRESSION /STATISTICS=R ANOVA
+  /DEPENDENT=e2 /METHOD=ENTER hours vocab.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: the same test in one command</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* MBP is the studentized (modified) form that the book uses.
+UNIANOVA comp WITH hours vocab
+  /PRINT=PARAMETER MBP
+  /DESIGN=hours vocab.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: normality of the residuals</span> <span class="status differs">Run in PSPP; differs from the book</span></p>
+</div>
+<pre class="spss"><code>* PSPP corrects skewness and kurtosis for sample size; the book does not.
+EXAMINE VARIABLES=e /PLOT=NPPLOT /STATISTICS=DESCRIPTIVES.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: do classroom means of the residuals differ?</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>ONEWAY e BY classroom.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: robust (HC3) standard errors</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>UNIANOVA comp WITH hours vocab
+  /PRINT=PARAMETER
+  /ROBUST=HC3
+  /DESIGN=hours vocab.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: cluster-robust standard errors</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* GENLIN applies no correction for a small number of classrooms and
+* uses a normal distribution, so its standard errors and intervals
+* are somewhat smaller than those in the book.
+GENLIN comp WITH hours vocab
+  /MODEL hours vocab DISTRIBUTION=NORMAL LINK=IDENTITY
+  /REPEATED SUBJECT=classroom WITHINSUBJECT=student
+    CORRTYPE=INDEPENDENT COVB=ROBUST
+  /PRINT SOLUTION.</code></pre>
+</div>
+</section>
+<section id="REG-006" class="level2">
+<h2 class="anchored" data-anchor-id="REG-006">Chapter 6. Diagnostics: outliers, influence, multicollinearity</h2>
+<p><a href="../../../books/reg/REG-006-regression-diagnostics/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-006/spss.sps" class="code-file" download="REG-006-spss.sps">Download the SPSS file</a> <a href="files/REG-006/classes.csv" download="classes.csv">classes.csv</a> <a href="files/REG-006/reading.csv" download="reading.csv">reading.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-006 Regression diagnostics: the worked example in SPSS.
+* Change the folder below to the one that holds
+* classes.csv and reading.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='classes.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=class F2.0 homework F4.1 growth F4.1 case A1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 1: fit</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=growth
+  /METHOD=ENTER homework.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 2: leverage, residuals and influence</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* SPSS saves centered leverage: add 1/n for the values in the book.
+REGRESSION
+  /STATISTICS=COEFF
+  /DEPENDENT=growth
+  /METHOD=ENTER homework
+  /SAVE LEVER(h_c) SRESID(r_int) SDRESID(r_del) COOK(d)
+    SDBETA(dfb0 dfb1) SDFIT(dff).
+COMPUTE h = h_c + 1/30.
+TEMPORARY.
+SELECT IF (case &lt;&gt; '').
+LIST VARIABLES=class case h r_int r_del d dfb0 dfb1 dff.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 3: refit without class C</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>TEMPORARY.
+SELECT IF (case &lt;&gt; 'C').
+REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=growth
+  /METHOD=ENTER homework.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='reading.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 fluency F3.0 decoding F4.1 vocab F3.0
+    comp F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Steps 1 and 2: fit, tolerance and VIF</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>CORRELATIONS /VARIABLES=comp fluency decoding vocab.
+REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95) TOL
+  /DEPENDENT=comp
+  /METHOD=ENTER fluency decoding vocab.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Step 2: condition indices</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF TOL COLLIN
+  /DEPENDENT=comp
+  /METHOD=ENTER fluency decoding vocab.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Step 3: test the two predictors together</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=comp
+  /METHOD=ENTER vocab
+  /METHOD=ENTER fluency decoding.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Step 4: a composite of the two</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=fluency decoding /SAVE.
+COMPUTE composite = (Zfluency + Zdecoding)/2.
+REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95) TOL
+  /DEPENDENT=comp
+  /METHOD=ENTER composite vocab.</code></pre>
+</div>
+</section>
+<section id="REG-007" class="level2">
+<h2 class="anchored" data-anchor-id="REG-007">Chapter 7. Model building and selection: hierarchical blocks and R² change</h2>
+<p><a href="../../../books/reg/REG-007-model-building/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-007/spss.sps" class="code-file" download="REG-007-spss.sps">Download the SPSS file</a> <a href="files/REG-007/reading.csv" download="reading.csv">reading.csv</a> <a href="files/REG-007/reading_new.csv" download="reading_new.csv">reading_new.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-007 Model building: the worked example in SPSS.
+* Change the folder below to the one that holds
+* reading.csv and reading_new.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='reading.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 ses F5.2 prior F3.0 hours F3.1
+    motivation F4.2 screen F3.1 sleep F4.1 siblings F2.0 commute F2.0
+    sport F3.1 music F3.1 breakfast F2.0 pets F2.0 reading F3.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: Model A, background</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=reading /METHOD=ENTER ses prior.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: Model B, add leisure reading</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=reading /METHOD=ENTER ses prior hours.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: Model C, add motivation</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=reading /METHOD=ENTER ses prior hours motivation.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: Model D, the kitchen-sink block</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=reading
+  /METHOD=ENTER ses prior hours motivation
+    screen sleep siblings commute sport music breakfast
+    pets.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 to 5: tests of each block, AIC and BIC</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* SELECTION prints the Akaike and the Schwarz (BIC) criterion.
+REGRESSION
+  /STATISTICS=COEFF R ANOVA CHANGE SELECTION
+  /DEPENDENT=reading
+  /METHOD=ENTER ses prior
+  /METHOD=ENTER hours
+  /METHOD=ENTER motivation
+  /METHOD=ENTER screen sleep siblings commute sport music breakfast
+    pets.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 6: what forward selection would have done</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CHANGE
+  /CRITERIA=PIN(.05) POUT(.10)
+  /DEPENDENT=reading
+  /METHOD=FORWARD ses prior hours motivation
+    screen sleep siblings commute sport music breakfast
+    pets.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: read the new students</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='reading_new.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 ses F5.2 prior F3.0 hours F4.1
+    motivation F4.2 screen F3.1 sleep F4.1 siblings F2.0 commute F2.0
+    sport F3.1 music F3.1 breakfast F2.0 pets F2.0 reading F3.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: predict the new students with Model C</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* Type the coefficients of Model C from its table in place of the
+* zeros. Predictive R Square is 1 - (sum of err2)/(sum of dev2).
+COMPUTE yhat = 0 + 0*ses + 0*prior + 0*hours + 0*motivation.
+COMPUTE err2 = (reading - yhat)**2.
+AGGREGATE /OUTFILE=* MODE=ADDVARIABLES
+  /BREAK= /m_reading=MEAN(reading).
+COMPUTE dev2 = (reading - m_reading)**2.
+DESCRIPTIVES VARIABLES=err2 dev2 /STATISTICS=SUM.</code></pre>
+</div>
+</section>
+<section id="REG-008" class="level2">
+<h2 class="anchored" data-anchor-id="REG-008">Chapter 8. Bootstrap and robust regression</h2>
+<p><a href="../../../books/reg/REG-008-bootstrap-robust-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-008/spss.sps" class="code-file" download="REG-008-spss.sps">Download the SPSS file</a> <a href="files/REG-008/attendance.csv" download="attendance.csv">attendance.csv</a> <a href="files/REG-008/tutoring.csv" download="tutoring.csv">tutoring.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-008 Bootstrap and robust regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* tutoring.csv and attendance.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='tutoring.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F2.0 hours F4.1 gain F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 1: the usual analysis</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=gain
+  /METHOD=ENTER hours
+  /SAVE PRED(yhat) RESID(e).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 2: residual spread below and above the median</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>RANK VARIABLES=hours /NTILES(2) INTO half.
+MEANS TABLES=e BY half /CELLS=COUNT STDDEV.
+GRAPH /SCATTERPLOT(BIVAR)=yhat WITH e.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 3: robust (HC3) standard error</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>UNIANOVA gain WITH hours
+  /PRINT=PARAMETER
+  /ROBUST=HC3
+  /DESIGN=hours.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 4: the bootstrap</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* The resamples are random: expect values close to the book, not
+* equal to it.
+SET SEED=2026.
+BOOTSTRAP
+  /SAMPLING METHOD=SIMPLE
+  /VARIABLES TARGET=gain INPUT=hours
+  /CRITERIA CILEVEL=95 CITYPE=PERCENTILE NSAMPLES=2000
+  /MISSING USERMISSING=EXCLUDE.
+REGRESSION /STATISTICS=COEFF
+  /DEPENDENT=gain /METHOD=ENTER hours.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='attendance.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F2.0 absences F2.0 score F2.0 flag F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Step 1: least squares with all students</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=score
+  /METHOD=ENTER absences.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Step 1: the typical students only</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>TEMPORARY.
+SELECT IF (flag = 0).
+REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=score
+  /METHOD=ENTER absences.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B, Step 2: the Huber M-estimate</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* SPSS has no command for it, so this program repeats weighted least
+* squares. The scale is the median absolute deviation over 0.6745.
+MATRIX.
+GET d /FILE=* /VARIABLES=absences score.
+COMPUTE n = NROW(d).
+COMPUTE x = {MAKE(n, 1, 1), d(:, 1)}.
+COMPUTE y = d(:, 2).
+COMPUTE b = INV(T(x)*x)*T(x)*y.
+LOOP #i = 1 TO 100.
+  COMPUTE e = y - x*b.
+  COMPUTE g = GRADE(e).
+  COMPUTE s = e.
+  COMPUTE s(g) = e.
+  COMPUTE med = (s(n/2) + s(n/2 + 1))/2.
+  COMPUTE a = ABS(e - med).
+  COMPUTE g = GRADE(a).
+  COMPUTE s = a.
+  COMPUTE s(g) = a.
+  COMPUTE scale = (s(n/2) + s(n/2 + 1))/2/0.6745.
+  COMPUTE u = ABS(e)/scale.
+  COMPUTE w = (u &lt;= 1.345) + (u &gt; 1.345)*1.345/(u + (u = 0)).
+  COMPUTE xw = x &amp;* (w*{1, 1}).
+  COMPUTE b = INV(T(xw)*x)*T(xw)*y.
+END LOOP.
+PRINT b /TITLE='Huber: constant, then slope' /FORMAT=F8.3.
+PRINT scale /TITLE='Robust residual scale' /FORMAT=F8.3.
+END MATRIX.</code></pre>
+</div>
+</section>
+<section id="REG-009" class="level2">
+<h2 class="anchored" data-anchor-id="REG-009">Chapter 9. Reporting a multiple regression analysis</h2>
+<p><a href="../../../books/reg/REG-009-reporting-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-009/spss.sps" class="code-file" download="REG-009-spss.sps">Download the SPSS file</a> <a href="files/REG-009/stats_course.csv" download="stats_course.csv">stats_course.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-009 Reporting a regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* stats_course.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='stats_course.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 math F2.0 study F4.1 anxiety F4.2 exam F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: plan the sample size</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* An effect of f2 for the whole model is a multiple partial
+* correlation of SQRT(f2/(1 + f2)). SPSS may define the
+* noncentrality differently from the book, so the sample size can
+* differ by a few students.
+POWER UNIVARIATE LINEAR
+  /PARAMETERS SIGNIFICANCE=0.05 POWER=0.80
+    TOTAL_PREDICTORS=3 TEST_PREDICTORS=3 PARTIAL_CORR=0.3612.
+POWER UNIVARIATE LINEAR
+  /PARAMETERS SIGNIFICANCE=0.05 POWER=0.80
+    TOTAL_PREDICTORS=3 TEST_PREDICTORS=1 PARTIAL_CORR=0.2182.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: screen, students without an anxiety score</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE no_anx = MISSING(anxiety).
+MEANS TABLES=exam math BY no_anx /CELLS=COUNT MEAN STDDEV.
+T-TEST GROUPS=no_anx(0 1) /VARIABLES=exam math.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: describe the complete cases</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>SELECT IF (no_anx = 0).
+DESCRIPTIVES VARIABLES=exam math study anxiety
+  /STATISTICS=MEAN STDDEV MIN MAX SKEWNESS.
+CORRELATIONS /VARIABLES=exam math study anxiety.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 4 and 5: fit the model</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA CI(95) TOL
+  /DEPENDENT=exam
+  /METHOD=ENTER math study anxiety
+  /SAVE PRED(yhat) RESID(e).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: check the residuals</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GRAPH /SCATTERPLOT(BIVAR)=yhat WITH e.
+EXAMINE VARIABLES=e /PLOT=NPPLOT /STATISTICS=DESCRIPTIVES.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 4 and 6: influence and unique shares of variance</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* The square of each part correlation is the unique share. SPSS
+* saves centered leverage: add 1/n for the values in the book.
+REGRESSION
+  /STATISTICS=COEFF ZPP
+  /DEPENDENT=exam
+  /METHOD=ENTER math study anxiety
+  /SAVE COOK(d) LEVER(h_c).
+DESCRIPTIVES VARIABLES=d h_c /STATISTICS=MAX.</code></pre>
+</div>
+</section>
+<section id="REG-010" class="level2">
+<h2 class="anchored" data-anchor-id="REG-010">Chapter 10. Prediction, overfitting and cross-validation</h2>
+<p><a href="../../../books/reg/REG-010-prediction-cross-validation/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-010/spss.sps" class="code-file" download="REG-010-spss.sps">Download the SPSS file</a> <a href="files/REG-010/folds.csv" download="folds.csv">folds.csv</a> <a href="files/REG-010/new_cohort.csv" download="new_cohort.csv">new_cohort.csv</a> <a href="files/REG-010/students.csv" download="students.csv">students.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-010 Prediction and cross-validation: the worked example in SPSS.
+* Change the folder below to the one that holds
+* students.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='students.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F2.0 prior F2.0 study F4.1 efficacy F4.2
+    attendance F5.1 homework F3.0 sleep F3.1 screen F3.1 commute F2.0
+    siblings F2.0 clubs F2.0 reading F2.0 music F2.0 math F3.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 1 and 2: Models A, B and C in the sample</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER prior.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER prior study efficacy attendance.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER prior study efficacy
+    attendance homework sleep screen commute siblings clubs
+    reading music.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: training and leave-one-out error of Model B</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* Each leave-one-out error is the residual divided by one minus the
+* leverage, so no model has to be fitted again. For Model A or C,
+* change the list of predictors in GET x.
+MATRIX.
+GET x /FILE=* /VARIABLES=prior study efficacy attendance.
+GET y /FILE=* /VARIABLES=math.
+COMPUTE n = NROW(x).
+COMPUTE x = {MAKE(n, 1, 1), x}.
+COMPUTE a = INV(T(x)*x).
+COMPUTE e = y - x*(a*T(x)*y).
+COMPUTE h = RSUM((x*a) &amp;* x).
+COMPUTE loo = e/(1 - h).
+PRINT SQRT(MSSQ(e)/n) /TITLE='Training RMSE' /FORMAT=F8.3.
+PRINT MSSQ(loo) /TITLE='PRESS' /FORMAT=F10.2.
+PRINT SQRT(MSSQ(loo)/n) /TITLE='Leave-one-out RMSE' /FORMAT=F8.3.
+END MATRIX.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: ten-fold cross-validation of Model B</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* The folds are drawn at random, so expect a value close to the one
+* in the book, not equal to it.
+SET SEED=2026.
+COMPUTE u = RV.UNIFORM(0, 1).
+RANK VARIABLES=u /RANK INTO order.
+COMPUTE fold = MOD(order, 10) + 1.
+MATRIX.
+GET x /FILE=* /VARIABLES=prior study efficacy attendance.
+GET y /FILE=* /VARIABLES=math.
+GET f /FILE=* /VARIABLES=fold.
+COMPUTE n = NROW(x).
+COMPUTE x = {MAKE(n, 1, 1), x}.
+COMPUTE k = NCOL(x).
+COMPUTE sse = 0.
+LOOP #j = 1 TO 10.
+  COMPUTE keep = (f &lt;&gt; #j)*MAKE(1, k, 1).
+  COMPUTE xt = x &amp;* keep.
+  COMPUTE b = INV(T(xt)*x)*T(xt)*y.
+  COMPUTE sse = sse + MSSQ((y - x*b) &amp;* (f = #j)).
+END LOOP.
+PRINT SQRT(sse/n) /TITLE='Ten-fold RMSE' /FORMAT=F8.3.
+END MATRIX.</code></pre>
+</div>
+</section>
+<section id="REG-011" class="level2">
+<h2 class="anchored" data-anchor-id="REG-011">Chapter 11. Regularized regression: ridge and lasso</h2>
+<p><a href="../../../books/reg/REG-011-regularized-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-011/spss.sps" class="code-file" download="REG-011-spss.sps">Download the SPSS file</a> <a href="files/REG-011/folds.csv" download="folds.csv">folds.csv</a> <a href="files/REG-011/new_cohort.csv" download="new_cohort.csv">new_cohort.csv</a> <a href="files/REG-011/survey.csv" download="survey.csv">survey.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-011 Regularized regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* survey.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='survey.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 prior F4.1 study F4.1 homework F4.1
+    attendance F4.1 efficacy F4.1 interest F4.1 anxiety F4.1
+    mindset F4.1 grit F4.1 peer F4.1 teacher F4.1 parent F4.1
+    belonging F4.1 sleep F4.1 screen F4.1 commute F4.1 clubs F4.1
+    reading F4.1 music F4.1 siblings F4.1 math F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Least squares with all twenty predictors</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION
+  /STATISTICS=COEFF R ANOVA TOL
+  /DEPENDENT=math
+  /METHOD=ENTER prior study homework attendance efficacy interest
+    anxiety mindset grit peer teacher parent belonging sleep screen
+    commute clubs reading music siblings.
+CORRELATIONS /VARIABLES=efficacy interest anxiety.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Least squares, points per standard deviation</span> <span class="status differs">Run in PSPP; differs from the book</span></p>
+</div>
+<pre class="spss"><code>* SPSS divides by the standard deviation with n - 1, the book by the
+* one with n: these coefficients are larger by half a percent.
+* PSPP therefore differs from the book in the second decimal.
+DESCRIPTIVES VARIABLES=prior study homework attendance efficacy interest
+    anxiety mindset grit peer teacher parent belonging sleep screen
+    commute clubs reading music siblings /SAVE.
+REGRESSION
+  /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math
+  /METHOD=ENTER Zprior TO Zsiblings.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 1 to 5: ridge, lasso and elastic net by CATREG</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* CATREG standardizes the outcome as well and writes the penalty on
+* its own scale, so its penalties are not those of the book. The
+* folds are random, and SPSS 29 and later also has separate commands
+* for these methods. PRINT=REGU lists the coefficients for each
+* penalty with the cross-validated error. For ridge regression or
+* the elastic net, replace LASSO(0, 1, .02) by RIDGE(0, 1, .02) or
+* ENET(0, 1, .1)(0, 1, .02).
+SET SEED=2026.
+CATREG VARIABLES=math prior study homework attendance efficacy interest
+    anxiety mindset grit peer teacher parent belonging sleep screen
+    commute clubs reading music siblings
+  /ANALYSIS=math(LEVEL=NUME) WITH
+    prior study homework attendance efficacy interest
+    anxiety mindset grit peer teacher parent belonging sleep screen
+    commute clubs reading music siblings(LEVEL=NUME)
+  /DISCRETIZATION=math(MULTIPLYING)
+    prior study homework attendance efficacy interest
+    anxiety mindset grit peer teacher parent belonging sleep screen
+    commute clubs reading music siblings(MULTIPLYING)
+  /MISSING=ALL(LISTWISE)
+  /REGULARIZATION=LASSO(0, 1, .02)
+  /RESAMPLE=CROSSVAL(10)
+  /PRINT=R COEFF REGU
+  /PLOT=REGU(ALL).</code></pre>
+</div>
+</section>
+<section id="REG-012" class="level2">
+<h2 class="anchored" data-anchor-id="REG-012">Chapter 12. Moderation and interaction</h2>
+<p><a href="../../../books/reg/REG-012-moderation-interaction/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-012/spss.sps" class="code-file" download="REG-012-spss.sps">Download the SPSS file</a> <a href="files/REG-012/anxiety.csv" download="anxiety.csv">anxiety.csv</a> <a href="files/REG-012/tutoring.csv" download="tutoring.csv">tutoring.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-012 Moderation and interaction: the worked example in SPSS.
+* Change the folder below to the one that holds
+* anxiety.csv and tutoring.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='anxiety.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 study F4.1 anxiety F4.2 math F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A: describe and center</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=study anxiety math
+  /STATISTICS=MEAN STDDEV MIN MAX.
+CORRELATIONS /VARIABLES=study anxiety.
+AGGREGATE /OUTFILE=* MODE=ADDVARIABLES
+  /m_study=MEAN(study) /m_anx=MEAN(anxiety) /s_anx=SD(anxiety).
+COMPUTE x = study - m_study.
+COMPUTE m = anxiety - m_anx.
+COMPUTE xm = x*m.
+COMPUTE xm_raw = study*anxiety.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Steps 1 to 3: additive, raw and centered models</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER study anxiety.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER study anxiety xm_raw.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER x m xm.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 2: test of the product term</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=math /METHOD=ENTER x m /METHOD=ENTER xm.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 4: simple slopes</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* Move the zero of anxiety to one standard deviation below or above
+* the mean: the coefficient of x is then the simple slope there.
+COMPUTE m_lo = m + s_anx.
+COMPUTE m_hi = m - s_anx.
+COMPUTE xm_lo = x*m_lo.
+COMPUTE xm_hi = x*m_hi.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER x m_lo xm_lo.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER x m_hi xm_hi.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='tutoring.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 program A6 prior F2.0 math F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: dummies, centered prior score and products</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>AGGREGATE /OUTFILE=* MODE=ADDVARIABLES
+  /m_prior=MEAN(prior).
+COMPUTE x = prior - m_prior.
+COMPUTE peer = (program = 'peer').
+COMPUTE online = (program = 'online').
+COMPUTE x_peer = x*peer.
+COMPUTE x_online = x*online.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER x peer online.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER x peer online x_peer x_online.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: the interaction as a whole</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=math /METHOD=ENTER x peer online
+  /METHOD=ENTER x_peer x_online.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: simple slopes for the two tutoring groups</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* Make each group the reference in turn: the coefficient of x is
+* then the slope in that group.
+COMPUTE none = (program = 'none').
+COMPUTE x_none = x*none.
+REGRESSION /STATISTICS=COEFF CI(95)
+  /DEPENDENT=math /METHOD=ENTER x none online x_none x_online.
+REGRESSION /STATISTICS=COEFF CI(95)
+  /DEPENDENT=math /METHOD=ENTER x none peer x_none x_peer.</code></pre>
+</div>
+</section>
+<section id="REG-013" class="level2">
+<h2 class="anchored" data-anchor-id="REG-013">Chapter 13. Mediation</h2>
+<p><a href="../../../books/reg/REG-013-mediation/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-013/spss.sps" class="code-file" download="REG-013-spss.sps">Download the SPSS file</a> <a href="files/REG-013/homework.csv" download="homework.csv">homework.csv</a> <a href="files/REG-013/support.csv" download="support.csv">support.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-013 Mediation: the worked example in SPSS.
+* Change the folder below to the one that holds
+* support.csv and homework.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='support.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 support F2.0 efficacy F4.1 math F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Describe</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=support efficacy math
+  /STATISTICS=MEAN STDDEV.
+CORRELATIONS /VARIABLES=support efficacy math.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: the three regressions</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER support.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=efficacy /METHOD=ENTER support.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=math /METHOD=ENTER support efficacy.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 to 4: indirect effect, Sobel test and bootstrap</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* SPSS has no command for an indirect effect (many users install the
+* PROCESS macro). This program computes it. The resamples are
+* random, so the bootstrap values are close to the book, not equal.
+SET SEED=2026 MXLOOPS=5000.
+MATRIX.
+GET d /FILE=* /VARIABLES=support efficacy math.
+COMPUTE n = NROW(d).
+COMPUTE one = MAKE(n, 1, 1).
+COMPUTE x = {one, d(:, 1)}.
+COMPUTE z = {one, d(:, 1), d(:, 2)}.
+COMPUTE m = d(:, 2).
+COMPUTE y = d(:, 3).
+COMPUTE ba = INV(T(x)*x)*T(x)*m.
+COMPUTE bb = INV(T(z)*z)*T(z)*y.
+COMPUTE va = MSSQ(m - x*ba)/(n - 2)*INV(T(x)*x).
+COMPUTE vb = MSSQ(y - z*bb)/(n - 3)*INV(T(z)*z).
+COMPUTE ab = ba(2)*bb(3).
+COMPUTE se = SQRT(bb(3)**2*va(2, 2) + ba(2)**2*vb(3, 3)).
+PRINT ab /TITLE='Indirect effect' /FORMAT=F8.4.
+PRINT se /TITLE='Sobel standard error' /FORMAT=F8.4.
+PRINT (ab/se) /TITLE='z' /FORMAT=F8.3.
+PRINT (ab - 1.959964*se) /TITLE='Lower limit' /FORMAT=F8.4.
+PRINT (ab + 1.959964*se) /TITLE='Upper limit' /FORMAT=F8.4.
+COMPUTE k = 5000.
+COMPUTE boot = MAKE(k, 1, 0).
+LOOP #i = 1 TO k.
+  COMPUTE i = TRUNC(UNIFORM(n, 1)*n) + 1.
+  COMPUTE xb = x(i, :).
+  COMPUTE zb = z(i, :).
+  COMPUTE ba = INV(T(xb)*xb)*T(xb)*m(i).
+  COMPUTE bb = INV(T(zb)*zb)*T(zb)*y(i).
+  COMPUTE boot(#i) = ba(2)*bb(3).
+END LOOP.
+COMPUTE g = GRADE(boot).
+COMPUTE sorted = boot.
+COMPUTE sorted(g) = boot.
+PRINT sorted(125) /TITLE='Bootstrap 2.5%' /FORMAT=F8.3.
+PRINT sorted(4876) /TITLE='Bootstrap 97.5%' /FORMAT=F8.3.
+END MATRIX.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='homework.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 load F4.1 study F4.1 grade F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: no total effect, two indirect paths</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=grade /METHOD=ENTER load.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=study /METHOD=ENTER load.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=grade /METHOD=ENTER load study.</code></pre>
+</div>
+</section>
+<section id="REG-014" class="level2">
+<h2 class="anchored" data-anchor-id="REG-014">Chapter 14. Causal inference and the limits of statistical control</h2>
+<p><a href="../../../books/reg/REG-014-causal-inference/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-014/spss.sps" class="code-file" download="REG-014-spss.sps">Download the SPSS file</a> <a href="files/REG-014/lottery.csv" download="lottery.csv">lottery.csv</a> <a href="files/REG-014/roles.csv" download="roles.csv">roles.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-014 Causal inference: the worked example in SPSS.
+* Change the folder below to the one that holds
+* roles.csv and lottery.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='roles.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F4.0 prior F5.2 tutor F3.1 hwdone F2.0 score F4.1
+    commend F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Part 2: which variables to control</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>CORRELATIONS /VARIABLES=tutor prior hwdone score commend.
+* Model A, no controls.
+REGRESSION /STATISTICS=COEFF R CI(95)
+  /DEPENDENT=score /METHOD=ENTER tutor.
+* Model B, the confounder.
+REGRESSION /STATISTICS=COEFF R CI(95)
+  /DEPENDENT=score /METHOD=ENTER tutor prior.
+* Model C, adding the mediator.
+REGRESSION /STATISTICS=COEFF R CI(95)
+  /DEPENDENT=score /METHOD=ENTER tutor prior hwdone.
+* Model D, the confounder and the collider.
+REGRESSION /STATISTICS=COEFF R CI(95)
+  /DEPENDENT=score /METHOD=ENTER tutor prior commend.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Part 3: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='lottery.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 invited F2.0 prior F2.0 sessions F2.0
+    score F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Part 3: least squares and the two stages by hand</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* The last standard error is not valid: it treats the fitted
+* sessions as if they were observed. The next block corrects it.
+REGRESSION /STATISTICS=COEFF R CI(95)
+  /DEPENDENT=score /METHOD=ENTER sessions prior.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=sessions /METHOD=ENTER invited prior
+  /SAVE PRED(fitted).
+REGRESSION /STATISTICS=COEFF R CI(95)
+  /DEPENDENT=score /METHOD=ENTER fitted prior.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Part 3: two-stage least squares</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>2SLS score WITH sessions prior
+  /INSTRUMENTS=invited prior
+  /CONSTANT.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Part 3: means for the Wald estimator</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>FORMATS score sessions prior (F8.2).
+SORT CASES BY invited.
+SPLIT FILE BY invited.
+DESCRIPTIVES VARIABLES=score sessions prior /STATISTICS=MEAN.
+SPLIT FILE OFF.</code></pre>
+</div>
+</section>
+<section id="REG-015" class="level2">
+<h2 class="anchored" data-anchor-id="REG-015">Chapter 15. Logistic regression</h2>
+<p><a href="../../../books/reg/REG-015-logistic-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-015/spss.sps" class="code-file" download="REG-015-spss.sps">Download the SPSS file</a> <a href="files/REG-015/persistence.csv" download="persistence.csv">persistence.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-015 Logistic regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* persistence.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='persistence.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 gpa F4.2 mentor F2.0 persist F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe, and why not a straight line</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>FREQUENCIES VARIABLES=persist mentor.
+CROSSTABS TABLES=mentor BY persist /CELLS=COUNT ROW.
+REGRESSION /STATISTICS=COEFF R
+  /DEPENDENT=persist /METHOD=ENTER gpa mentor.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: Model A, GPA only</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>LOGISTIC REGRESSION VARIABLES persist WITH gpa.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2, 3, 5 and 7: Model B</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>LOGISTIC REGRESSION VARIABLES persist WITH gpa mentor
+  /PRINT=CI(95).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2, 5 and 6: history, block tests, Hosmer-Lemeshow</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>LOGISTIC REGRESSION VARIABLES persist
+  /METHOD=ENTER gpa
+  /METHOD=ENTER mentor
+  /PRINT=GOODFIT ITER(1) CI(95)
+  /CLASSPLOT
+  /SAVE=PRED(p_hat)
+  /CRITERIA=CUT(.5).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: predicted probabilities for six profiles</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* Add rows with a GPA and mentoring status but no value of persist
+* before the model is fitted: SAVE then fills in p_hat for them.
+LIST VARIABLES=student gpa mentor persist p_hat
+  /CASES=FROM 1 TO 10.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: ROC curve and its area</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>ROC p_hat BY persist (1)
+  /PLOT=CURVE(REFERENCE) /PRINT=SE COORDINATES.</code></pre>
+</div>
+</section>
+<section id="REG-016" class="level2">
+<h2 class="anchored" data-anchor-id="REG-016">Chapter 16. Ordinal regression</h2>
+<p><a href="../../../books/reg/REG-016-ordinal-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-016/spss.sps" class="code-file" download="REG-016-spss.sps">Download the SPSS file</a> <a href="files/REG-016/proficiency.csv" download="proficiency.csv">proficiency.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-016 Ordinal regression: the worked example in SPSS syntax.
+* Change the folder below to the one that holds proficiency.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file and put the levels in order</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='proficiency.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F4.0 hours F4.1 tutor F1.0 level A12.
+RECODE level ('Below Basic'=1) ('Basic'=2) ('Proficient'=3)
+  ('Advanced'=4) INTO levnum.
+VALUE LABELS levnum 1 'Below Basic' 2 'Basic' 3 'Proficient'
+  4 'Advanced'.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: distribution with cumulative percentages</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>FREQUENCIES VARIABLES=levnum.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2, 3 and 5: the cumulative logit model and the test of parallel lines</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* PLUM subtracts the linear predictor from the thresholds, as the book
+* does.
+PLUM levnum WITH hours tutor
+  /LINK=LOGIT
+  /PRINT=FIT PARAMETER SUMMARY TPARALLEL
+  /SAVE=ESTPROB.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: odds ratios</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* PLUM prints no odds ratios. Type the two estimates from its table
+* here.
+* COMPUTE or_hours = EXP(estimate for hours).
+* COMPUTE or_tutor = EXP(estimate for tutor).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: predicted probabilities for four profiles</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* PLUM saves probabilities for the cases in the file. To predict a new
+* student, add a row with hours and tutor and an empty level before
+* running PLUM. The saved columns are the probabilities of the four
+* levels, lowest first.
+LIST /CASES=FROM 1 TO 10.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: a separate binary logistic regression at each cut</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE above1 = levnum &gt; 1.
+COMPUTE above2 = levnum &gt; 2.
+COMPUTE above3 = levnum &gt; 3.
+EXECUTE.
+LOGISTIC REGRESSION VARIABLES above1 WITH hours tutor.
+LOGISTIC REGRESSION VARIABLES above2 WITH hours tutor.
+LOGISTIC REGRESSION VARIABLES above3 WITH hours tutor.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 6: the other link functions</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>PLUM levnum WITH hours tutor /LINK=PROBIT /PRINT=FIT PARAMETER.
+PLUM levnum WITH hours tutor /LINK=CLOGLOG /PRINT=FIT PARAMETER.
+PLUM levnum WITH hours tutor /LINK=NLOGLOG /PRINT=FIT PARAMETER.
+PLUM levnum WITH hours tutor /LINK=CAUCHIT /PRINT=FIT PARAMETER.</code></pre>
+</div>
+</section>
+<section id="REG-017" class="level2">
+<h2 class="anchored" data-anchor-id="REG-017">Chapter 17. Multinomial regression</h2>
+<p><a href="../../../books/reg/REG-017-multinomial-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-017/spss.sps" class="code-file" download="REG-017-spss.sps">Download the SPSS file</a> <a href="files/REG-017/tracks.csv" download="tracks.csv">tracks.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-017 Multinomial regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* tracks.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='tracks.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 math F2.0 reading F2.0 track A8.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>RECODE track ('Business'=1) ('Arts'=2) ('STEM'=3) INTO trackn.
+VALUE LABELS trackn 1 'Business' 2 'Arts' 3 'STEM'.
+FREQUENCIES VARIABLES=trackn.
+FORMATS math reading (F8.2).
+MEANS TABLES=math reading BY trackn /CELLS=COUNT MEAN STDDEV.
+CORRELATIONS /VARIABLES=math reading.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2, 3, 6 and 7: the model, Business as the reference</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* LRT gives the likelihood-ratio test of each predictor. ESTPROB
+* saves one probability per track, PREDCAT the likeliest track.
+NOMREG trackn (BASE=FIRST ORDER=ASCENDING) WITH math reading
+  /MODEL=math reading
+  /INTERCEPT=INCLUDE
+  /PRINT=CLASSTABLE FIT PARAMETER SUMMARY LRT CPS MFI IC
+  /SAVE=ESTPROB(prob) PREDCAT(likeliest).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: relative risk ratios per ten points</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>COMPUTE math10 = math/10.
+COMPUTE read10 = reading/10.
+NOMREG trackn (BASE=FIRST ORDER=ASCENDING) WITH math10 read10
+  /MODEL=math10 read10
+  /INTERCEPT=INCLUDE
+  /PRINT=PARAMETER.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: the same model with Arts as the reference</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>NOMREG trackn (BASE=2 ORDER=ASCENDING) WITH math reading
+  /MODEL=math reading
+  /INTERCEPT=INCLUDE
+  /PRINT=PARAMETER.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 8: STEM against Business without the Arts students</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE stem = (trackn = 3).
+SELECT IF (trackn &lt;&gt; 2).
+FORMATS stem (F1.0).
+LOGISTIC REGRESSION VARIABLES stem WITH math reading.</code></pre>
+</div>
+</section>
+<section id="REG-018" class="level2">
+<h2 class="anchored" data-anchor-id="REG-018">Chapter 18. The generalized linear model</h2>
+<p><a href="../../../books/reg/REG-018-generalized-linear-model/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-018/spss.sps" class="code-file" download="REG-018-spss.sps">Download the SPSS file</a> <a href="files/REG-018/students.csv" download="students.csv">students.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-018 The generalized linear model: the worked example in SPSS.
+* Change the folder below to the one that holds
+* students.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='students.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 engage F4.2 mentor F2.0 score F4.1
+    passed F2.0 absences F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Describe</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=engage score absences
+  /STATISTICS=MEAN STDDEV VARIANCE MAX.
+FREQUENCIES VARIABLES=mentor passed.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A as an ordinary regression</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=score /METHOD=ENTER engage mentor.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A as a GLM: normal distribution, identity link</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>GENLIN score WITH engage mentor
+  /MODEL engage mentor DISTRIBUTION=NORMAL LINK=IDENTITY
+  /PRINT FIT SUMMARY SOLUTION.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B as a logistic regression</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>LOGISTIC REGRESSION VARIABLES passed WITH engage mentor
+  /PRINT=CI(95).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B as a GLM: binomial distribution, logit link</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>GENLIN passed (REFERENCE=FIRST) WITH engage mentor
+  /MODEL engage mentor DISTRIBUTION=BINOMIAL LINK=LOGIT
+  /PRINT FIT SUMMARY SOLUTION (EXPONENTIATED).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example C: Poisson distribution, log link</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>GENLIN absences WITH engage mentor
+  /MODEL engage mentor DISTRIBUTION=POISSON LINK=LOG
+  /PRINT FIT SUMMARY SOLUTION (EXPONENTIATED).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Choosing the family: days absent with a normal distribution</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R
+  /DEPENDENT=absences /METHOD=ENTER engage mentor.</code></pre>
+</div>
+</section>
+<section id="REG-019" class="level2">
+<h2 class="anchored" data-anchor-id="REG-019">Chapter 19. Poisson and count regression</h2>
+<p><a href="../../../books/reg/REG-019-count-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-019/spss.sps" class="code-file" download="REG-019-spss.sps">Download the SPSS file</a> <a href="files/REG-019/absences.csv" download="absences.csv">absences.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-019 Count regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* absences.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='absences.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 days F3.0 program F2.0 belonging F4.2
+    absences F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe the outcome</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>FORMATS absences (F8.0).
+FREQUENCIES VARIABLES=absences
+  /STATISTICS=MEAN MEDIAN VARIANCE MAXIMUM.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: days enrolled in the two groups</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>FORMATS days (F8.2).
+SORT CASES BY program.
+SPLIT FILE BY program.
+DESCRIPTIVES VARIABLES=days /STATISTICS=MEAN.
+SPLIT FILE OFF.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: Poisson model with an offset</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>COMPUTE logdays = LN(days).
+GENLIN absences WITH belonging program
+  /MODEL belonging program OFFSET=logdays
+    DISTRIBUTION=POISSON LINK=LOG
+  /PRINT FIT SUMMARY SOLUTION (EXPONENTIATED).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: standard errors adjusted for overdispersion</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>GENLIN absences WITH belonging program
+  /MODEL belonging program OFFSET=logdays
+    DISTRIBUTION=POISSON LINK=LOG
+  /CRITERIA SCALE=PEARSON
+  /PRINT FIT SUMMARY SOLUTION (EXPONENTIATED).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 4 and 5: negative binomial model</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* NEGBIN(MLE) estimates the dispersion parameter with the others.
+GENLIN absences WITH belonging program
+  /MODEL belonging program OFFSET=logdays
+    DISTRIBUTION=NEGBIN(MLE) LINK=LOG
+  /SAVE MEANPRED(mu)
+  /PRINT FIT SUMMARY SOLUTION (EXPONENTIATED).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 7: the same model without the offset</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>GENLIN absences WITH belonging program
+  /MODEL belonging program DISTRIBUTION=NEGBIN(MLE) LINK=LOG
+  /PRINT FIT SUMMARY SOLUTION (EXPONENTIATED).</code></pre>
+</div>
+</section>
+<section id="REG-020" class="level2">
+<h2 class="anchored" data-anchor-id="REG-020">Chapter 20. Nonlinear regression</h2>
+<p><a href="../../../books/reg/REG-020-nonlinear-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-020/spss.sps" class="code-file" download="REG-020-spss.sps">Download the SPSS file</a> <a href="files/REG-020/mastery.csv" download="mastery.csv">mastery.csv</a> <a href="files/REG-020/tutoring.csv" download="tutoring.csv">tutoring.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-020 Nonlinear regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* tutoring.csv and mastery.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='tutoring.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 hours F4.1 score F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 1: line, quadratic and cubic</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE hours2 = hours**2.
+COMPUTE hours3 = hours**3.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER hours.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER hours hours2.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER hours hours2 hours3.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 1: test of each added term</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA CHANGE
+  /DEPENDENT=score
+  /METHOD=ENTER hours /METHOD=ENTER hours2 /METHOD=ENTER hours3.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 2: a transformation and a spline</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* seg1 to seg3 are the hours spent in each segment, so that each
+* coefficient is the slope in that segment.
+COMPUTE loghours = LN(hours + 1).
+COMPUTE seg1 = MIN(hours, 10).
+COMPUTE seg2 = MAX(0, MIN(hours, 20) - 10).
+COMPUTE seg3 = MAX(0, hours - 20).
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER loghours.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=score /METHOD=ENTER seg1 seg2 seg3.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example A, Step 3: the asymptotic curve</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>MODEL PROGRAM a=83.9 s=51.7 c=0.05.
+COMPUTE PRED = a - (a - s)*EXP(-c*hours).
+NLR score
+  /PRED=PRED
+  /SAVE PRED(fit) RESID(e)
+  /CRITERIA=ITER 100 SSCON 1E-8 PCON 1E-8.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: read the second file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='mastery.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=week F2.0 mastered F3.0 prop F5.3.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: the linearized logistic curve</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE logit = LN(prop/(1 - prop)).
+REGRESSION /STATISTICS=COEFF R
+  /DEPENDENT=logit /METHOD=ENTER week.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Example B: the logistic curve with its ceiling estimated</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>MODEL PROGRAM u=0.95 k=0.4 t0=10.
+COMPUTE PRED = u/(1 + EXP(-k*(week - t0))).
+NLR prop
+  /PRED=PRED
+  /CRITERIA=ITER 100 SSCON 1E-8 PCON 1E-8.</code></pre>
+</div>
+</section>
+<section id="REG-021" class="level2">
+<h2 class="anchored" data-anchor-id="REG-021">Chapter 21. Bayesian regression</h2>
+<p><a href="../../../books/reg/REG-021-bayesian-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-021/spss.sps" class="code-file" download="REG-021-spss.sps">Download the SPSS file</a> <a href="files/REG-021/statscourse.csv" download="statscourse.csv">statscourse.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-021 Bayesian regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* statscourse.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='statscourse.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 quant F4.1 verbal F4.1 exam F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: least squares, the reference posterior</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* Under the reference prior the credible intervals equal these
+* confidence intervals.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=exam /METHOD=ENTER quant verbal.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: the pilot sample, first twenty students</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>TEMPORARY.
+SELECT IF (student &lt;= 20).
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95)
+  /DEPENDENT=exam /METHOD=ENTER quant verbal.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 1 and 5: the Bayesian procedure, reference prior</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* The Bayes factor here is of the JZS type and compares the model
+* with the null model: it is not the BIC approximation of the book.
+BAYES REGRESSION exam WITH quant verbal
+  /CRITERIA CILEVEL=95
+  /DESIGN COVARIATES=quant verbal
+  /INFERENCE ANALYSIS=BOTH
+  /PRIOR TYPE=REFERENCE
+  /ESTBF COMPUTATION=JZS COMPARE=NULL
+  /PLOT COVARIATES=quant verbal ERRORVAR=TRUE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: the agreeing prior in the Bayesian procedure</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* Prior mean 0.5 for the slope of quant. The variances are on the
+* scale of the error variance (prior guess 64): 0.05**2/64 for quant
+* and 1000**2/64, nearly flat, for the constant and verbal.
+BAYES REGRESSION exam WITH quant verbal
+  /CRITERIA CILEVEL=95
+  /DESIGN COVARIATES=quant verbal
+  /INFERENCE ANALYSIS=POSTERIOR
+  /PRIOR TYPE=CONJUGATE SHAPEPARAM=3 SCALEPARAM=128
+    MEANVECTOR=0 0.5 0
+    VMATRIX=15625; 0 0.0000390625; 0 0 15625.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: posterior means and SDs under two priors</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* The conjugate posterior by matrix algebra, for all students. The
+* prior means of the slope are 0.5 and 0.2.
+MATRIX.
+GET x /FILE=* /VARIABLES=quant verbal.
+GET y /FILE=* /VARIABLES=exam.
+COMPUTE n = NROW(x).
+COMPUTE x = {MAKE(n, 1, 1), x}.
+COMPUTE pinv = MDIAG({64/1000000; 64/0.0025; 64/1000000}).
+COMPUTE center = {0.5, 0.2}.
+LOOP #j = 1 TO 2.
+  COMPUTE m0 = {0; center(#j); 0}.
+  COMPUTE v = INV(pinv + T(x)*x).
+  COMPUTE m = v*(pinv*m0 + T(x)*y).
+  COMPUTE a = 3 + n/2.
+  COMPUTE b = 128 + (T(y)*y + T(m0)*pinv*m0
+    - T(m)*(pinv + T(x)*x)*m)/2.
+  PRINT m(2) /TITLE='Posterior mean, slope of quant' /FORMAT=F8.3.
+  PRINT SQRT(b/(a - 1)*v(2, 2)) /TITLE='Posterior SD' /FORMAT=F8.3.
+END LOOP.
+END MATRIX.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: Bayes factor from the BIC</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>MATRIX.
+GET x /FILE=* /VARIABLES=quant verbal.
+GET y /FILE=* /VARIABLES=exam.
+COMPUTE n = NROW(x).
+COMPUTE x2 = {MAKE(n, 1, 1), x}.
+COMPUTE x1 = x2(:, {1, 2}).
+COMPUTE s1 = MSSQ(y - x1*INV(T(x1)*x1)*T(x1)*y).
+COMPUTE s2 = MSSQ(y - x2*INV(T(x2)*x2)*T(x2)*y).
+COMPUTE dbic = n*LN(s2/s1) + LN(n).
+PRINT EXP(-dbic/2) /TITLE='BF10' /FORMAT=F8.2.
+PRINT EXP(dbic/2) /TITLE='BF01' /FORMAT=F8.1.
+END MATRIX.</code></pre>
+</div>
+</section>
+<section id="REG-022" class="level2">
+<h2 class="anchored" data-anchor-id="REG-022">Chapter 22. Factor models and composite predictors</h2>
+<p><a href="../../../books/reg/REG-022-factor-models/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-022/spss.sps" class="code-file" download="REG-022-spss.sps">Download the SPSS file</a> <a href="files/REG-022/survey.csv" download="survey.csv">survey.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-022 Factor models: the worked example in SPSS.
+* Change the folder below to the one that holds
+* survey.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='survey.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F3.0 sc1 F2.0 sc2 F2.0 sc3 F2.0 sc4 F2.0 ax1 F2.0
+    ax2 F2.0 ax3 F2.0 ax4 F2.0 math F2.0.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: correlations</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>CORRELATIONS /VARIABLES=sc1 sc2 sc3 sc4 ax1 ax2 ax3 ax4.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Steps 2 and 3: two factors, varimax and promax</span> <span class="status differs">Run in PSPP; differs from the book</span></p>
+</div>
+<pre class="spss"><code>* PSPP reverses the promax anxiety factor; the sign of a factor is arbitrary.
+FACTOR /VARIABLES=sc1 sc2 sc3 sc4 ax1 ax2 ax3 ax4
+  /PRINT=INITIAL EXTRACTION ROTATION
+  /PLOT=EIGEN
+  /CRITERIA=FACTORS(2) ITERATE(100)
+  /EXTRACTION=PAF
+  /ROTATION=VARIMAX.
+FACTOR /VARIABLES=sc1 sc2 sc3 sc4 ax1 ax2 ax3 ax4
+  /PRINT=EXTRACTION ROTATION
+  /CRITERIA=FACTORS(2) ITERATE(100)
+  /EXTRACTION=PAF
+  /ROTATION=PROMAX(4).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: parallel analysis</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* Eigenvalues of 1,000 random data sets with 400 cases and eight
+* variables: mean and 95th percentile of the first three.
+* Results depend on random draws; expect values close to, not equal to, the book's.
+SET SEED=2026 MXLOOPS=5000.
+MATRIX.
+COMPUTE n = 400.
+COMPUTE p = 8.
+COMPUTE k = 1000.
+COMPUTE ev = MAKE(k, 3, 0).
+LOOP #i = 1 TO k.
+  COMPUTE z = SQRT(-2*LN(UNIFORM(n, p)))
+    &amp;* COS(6.283185*UNIFORM(n, p)).
+  COMPUTE z = z - MAKE(n, 1, 1)*CSUM(z)/n.
+  COMPUTE z = z*INV(MDIAG(SQRT(CSSQ(z)))).
+  COMPUTE e = EVAL(SSCP(z)).
+  COMPUTE ev(#i, :) = {e(1), e(2), e(3)}.
+END LOOP.
+PRINT (CSUM(ev)/k) /TITLE='Mean eigenvalues' /FORMAT=F8.2.
+COMPUTE q = MAKE(1, 3, 0).
+LOOP #j = 1 TO 3.
+  COMPUTE v = ev(:, #j).
+  COMPUTE g = GRADE(v).
+  COMPUTE s = v.
+  COMPUTE s(g) = v.
+  COMPUTE q(#j) = s(950).
+END LOOP.
+PRINT q /TITLE='95th percentiles' /FORMAT=F8.2.
+END MATRIX.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: reliability</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>* SPSS syntax has no confirmatory factor analysis: the model of
+* Step 4 needs the separate program Amos.
+RELIABILITY /VARIABLES=sc1 sc2 sc3 sc4 /MODEL=ALPHA.
+RELIABILITY /VARIABLES=ax1 ax2 ax3 ax4 /MODEL=ALPHA.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: factor scores by the regression method</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>FACTOR /VARIABLES=sc1 sc2 sc3 sc4 ax1 ax2 ax3 ax4
+  /CRITERIA=FACTORS(2) ITERATE(100)
+  /EXTRACTION=PAF
+  /ROTATION=PROMAX(4)
+  /SAVE=REG(ALL fs).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 6: regression on composites and on the items</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>COMPUTE sc = MEAN(sc1, sc2, sc3, sc4).
+COMPUTE ax = MEAN(ax1, ax2, ax3, ax4).
+CORRELATIONS /VARIABLES=sc ax math.
+REGRESSION /STATISTICS=COEFF R ANOVA CI(95) TOL
+  /DEPENDENT=math /METHOD=ENTER sc ax.
+REGRESSION /STATISTICS=COEFF R ANOVA TOL
+  /DEPENDENT=math
+  /METHOD=ENTER sc1 sc2 sc3 sc4 ax1 ax2 ax3 ax4.</code></pre>
+</div>
+</section>
+<section id="REG-023" class="level2">
+<h2 class="anchored" data-anchor-id="REG-023">Chapter 23. Multilevel regression</h2>
+<p><a href="../../../books/reg/REG-023-multilevel-regression/index.html" class="home">Summary of this chapter</a></p>
+<div class="files">
+<p><a href="files/REG-023/spss.sps" class="code-file" download="REG-023-spss.sps">Download the SPSS file</a> <a href="files/REG-023/students.csv" download="students.csv">students.csv</a></p>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Top of the file</span></p>
+</div>
+<pre class="spss"><code>* Encoding: UTF-8.
+* REG-023 Multilevel regression: the worked example in SPSS.
+* Change the folder below to the one that holds
+* students.csv.
+CD 'C:\textbook'.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Data: read the file</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>GET DATA /TYPE=TXT /FILE='students.csv' /ARRANGEMENT=DELIMITED
+  /DELIMITERS=',' /QUALIFIER='"' /FIRSTCASE=2
+  /VARIABLES=student F4.0 school F2.0 private F2.0 ses F5.2 math F4.1.
+EXECUTE.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 1: describe; one regression that ignores schools</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>DESCRIPTIVES VARIABLES=math ses /STATISTICS=MEAN STDDEV.
+REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER ses.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Center SES on the school mean</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>SORT CASES BY school.
+AGGREGATE /OUTFILE=* MODE=ADDVARIABLES
+  /BREAK=school /m_ses=MEAN(ses).
+COMPUTE ses_c = ses - m_ses.
+DESCRIPTIVES VARIABLES=ses_c m_ses /STATISTICS=MEAN STDDEV.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 2: Model A, the null model</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* The intraclass correlation is the intercept variance divided by
+* the sum of the two variances in the output.
+MIXED math
+  /FIXED=INTERCEPT | SSTYPE(3)
+  /METHOD=ML
+  /PRINT=SOLUTION TESTCOV
+  /RANDOM=INTERCEPT | SUBJECT(school) COVTYPE(VC)
+  /SAVE=FIXPRED(fixed_a) PRED(eb_a).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 3: Model B, a level-1 predictor</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>MIXED math WITH ses_c
+  /FIXED=ses_c | SSTYPE(3)
+  /METHOD=ML
+  /PRINT=SOLUTION TESTCOV
+  /RANDOM=INTERCEPT | SUBJECT(school) COVTYPE(VC).</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: Model C, predictors at both levels</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>MIXED math WITH ses_c m_ses private
+  /FIXED=ses_c m_ses private | SSTYPE(3)
+  /METHOD=ML
+  /PRINT=SOLUTION TESTCOV
+  /RANDOM=INTERCEPT | SUBJECT(school) COVTYPE(VC)
+  /TEST='Contextual effect' m_ses 1 ses_c -1.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 4: the same predictors in a single-level regression</span> <span class="status checked">Checked in PSPP</span></p>
+</div>
+<pre class="spss"><code>REGRESSION /STATISTICS=COEFF R ANOVA
+  /DEPENDENT=math /METHOD=ENTER ses_c m_ses private.</code></pre>
+</div>
+<div class="block">
+<div class="block-head">
+<p><span class="block-title">Step 5: Model D, random slope and cross-level interaction</span> <span class="status">Not run</span></p>
+</div>
+<pre class="spss"><code>* The first model has the random slope only. Compare its -2 Log
+* Likelihood with that of Model C, then with that of Model D.
+MIXED math WITH ses_c m_ses private
+  /FIXED=ses_c m_ses private | SSTYPE(3)
+  /METHOD=ML
+  /PRINT=SOLUTION TESTCOV
+  /RANDOM=INTERCEPT ses_c | SUBJECT(school) COVTYPE(UN).
+MIXED math WITH ses_c m_ses private
+  /FIXED=ses_c m_ses private ses_c*private | SSTYPE(3)
+  /METHOD=ML
+  /PRINT=SOLUTION TESTCOV
+  /RANDOM=INTERCEPT ses_c | SUBJECT(school) COVTYPE(UN).</code></pre>
+</div>
+</section>
+
+</main>
+<!-- /main column -->
+<script>
+/* A Copy button in the head of each block (scripts/build_labs.py). */
+for (const block of document.querySelectorAll(".block")) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "copy";
+  button.textContent = "Copy";
+  button.setAttribute("aria-label", "Copy the code: " + block.querySelector(".block-title").textContent);
+  button.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(block.querySelector("pre").textContent.trimEnd() + "\n");
+      button.textContent = "Copied";
+    } catch {
+      button.textContent = "Select the code to copy it";
+    }
+    setTimeout(() => { button.textContent = "Copy"; }, 2000);
+  });
+  block.querySelector(".block-head p").append(button);
+}
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
