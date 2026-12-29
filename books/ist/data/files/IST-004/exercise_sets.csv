@@ -1,0 +1,10 @@
+set,i,x
+range,1,21
+range,2,37
+range,3,8
+office,1,4
+office,2,15
+office,3,17
+plants,1,13
+plants,2,35
+plants,3,12
