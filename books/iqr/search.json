@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Introduction to Quantitative Research",
     "section": "",
-    "text": "Contents\nHow quantitative research is planned, carried out and reported: describing data (shared with Introduction to Statistics), research ethics, design, validity and control, the literature review, problems, variables and hypotheses, experimental, quasi-experimental, correlational and survey designs, measurement quality, data preparation, choosing an analysis, and writing the proposal and report.\nAll books · ChoiFran’s Analogy",
+    "text": "Contents\nHow quantitative research is planned, carried out and reported: describing data (shared with Introduction to Statistics), research ethics, design, validity and control, the literature review, problems, variables and hypotheses, experimental, quasi-experimental, correlational, causal-comparative and survey designs, measurement quality, data preparation, choosing an analysis, and writing the proposal and report.\nAll books · ChoiFran’s Analogy\nTo practice: Data sets · ChoiFran’s Play",
     "crumbs": [
       "Introduction to Quantitative Research"
     ]
@@ -14,7 +14,7 @@
     "href": "index.html#contents",
     "title": "Introduction to Quantitative Research",
     "section": "",
-    "text": "Part I — Describing data (shared with IST)\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — Foundations of quantitative research\n\nQualities of quantitative research\nResearch ethics and protection of participants\nQuantitative research design, validity and control\nMastering the literature review\nResearch problems, variables and hypotheses\n\n\n\nPart III — Research designs\n\nExperimental design and validity\nQuasi-experimental and non-experimental designs\nCorrelational and causal-comparative research\nSurvey and sampling design\n\n\n\nPart IV — Measurement\n\nAssessment, measurement and testing\nMeasurement quality: validity, reliability and instruments\n\n\n\nPart V — Analysis and reporting\n\nData collection and preparation\nFrom question to analysis: inferential statistics for researchers\nWriting the research proposal and report",
+    "text": "Part I — Describing data (shared with Introduction to Statistics)\n\nIntroduction to statistics\nData representation\nMeasures of central tendency\nMeasures of dispersion\nNormal distributions and standard scores\nMeasures of association\n\n\n\nPart II — Foundations of quantitative research\n\nQualities of quantitative research\nResearch ethics and protection of participants\nQuantitative research design, validity and control\nMastering the literature review\nResearch problems, variables and hypotheses\n\n\n\nPart III — Research designs\n\nExperimental design and validity\nQuasi-experimental and non-experimental designs\nCorrelational and causal-comparative research\nSurvey and sampling design\n\n\n\nPart IV — Measurement\n\nAssessment, measurement and testing\nMeasurement quality: validity, reliability and instruments\n\n\n\nPart V — Analysis and reporting\n\nData collection and preparation\nFrom question to analysis: inferential statistics for researchers\nWriting the research proposal and report\nResearch with generative AI",
     "crumbs": [
       "Introduction to Quantitative Research"
     ]
@@ -26,7 +26,7 @@
     "section": "",
     "text": "1.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
     ]
   },
@@ -35,9 +35,9 @@
     "href": "IST-001-introduction-to-statistics/index.html#learning-objectives",
     "title": "1  Introduction to statistics",
     "section": "",
-    "text": "Explain what statistics is for, and distinguish descriptive from inferential statistics.\nDefine population, sample, parameter and statistic, and compare ways of drawing a sample (convenience, simple random, stratified and cluster sampling) by the sampling error and bias each invites.\nClassify the variables in a study: variable or constant, discrete or continuous, categorical or numerical, independent or dependent, and the construct behind an operational definition.\nIdentify the level of measurement of a variable (nominal, ordinal, interval or ratio) and say what it allows.\nCompute sums with summation notation and its three simplifying rules.",
+    "text": "Explain what statistics is for, and distinguish descriptive from inferential statistics.\nDefine population, sample, parameter and statistic, and compare ways of drawing a sample (convenience, simple random, stratified and cluster sampling) by how they choose cases and how far the results generalize.\nClassify the variables in a study: variable or constant, discrete or continuous, categorical or numerical, independent or dependent, and the construct behind an operational definition.\nIdentify the level of measurement of a variable (nominal, ordinal, interval or ratio) and say what it allows.\nCompute sums with summation notation and its three simplifying rules.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
     ]
   },
@@ -48,7 +48,7 @@
     "section": "1.2 Summary",
     "text": "1.2 Summary\n\nStatistics is the science of collecting, organizing, analyzing and presenting data; it lets us see the world more accurately by separating signal from noise and stating uncertainty honestly.\nDescriptive statistics summarize the data in hand; inferential statistics use a sample to draw conclusions about a population.\nA population is the whole group a researcher defines; a sample is a subset of it. A parameter describes a population; a statistic describes a sample. Sampling error is the natural gap between them, and it shrinks as random samples grow.\nConvenience samples are the least generalizable; simple random, stratified and cluster samples use random selection. A sampling frame that misses part of the population causes selection bias.\nVariables differ from constants; they may be discrete or continuous, categorical or numerical; in a theory they take the roles of independent and dependent variable. Constructs are measured through operational definitions and instruments.\nThe four levels of measurement (nominal, ordinal, interval, ratio) each add a property to the last, and the level decides which analyses make sense.\nSummation notation (\\(\\sum\\)) and its three rules (addition, constants, multiplying by a constant) organize the arithmetic of statistics; mind the order of operations.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
     ]
   },
@@ -59,7 +59,7 @@
     "section": "1.3 Explore further",
     "text": "1.3 Explore further\n\nAnalogies\n\nStatistics is House made of Averages\nPopulation and Sample is a Spoonful of Kimchi Jjigae\nParameter and Statistic is the Election Result and the Exit Poll\nIV and DV Identification is Paternity Confirmation\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Statistics (lecture video)\nHow to Conceive Statistics (ChoiFran’s How video)\nExercises: Introduction to Statistics (video)\nThoughts and Questions: Introduction (video)\n\n\n\nChoiFran’s Play\n\nAsk 5 students or 50. How wrong can your average be? Draft · Learning Objective 2\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 4\nEveryone in the study is the same age. Is age still a variable? Draft · Learning Objective 3\n“Group A scored higher.” Does that say anything about you? Draft · Learning Objectives 1 and 2",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction to statistics</span>"
     ]
   },
@@ -70,7 +70,7 @@
     "section": "",
     "text": "2.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
     ]
   },
@@ -81,7 +81,7 @@
     "section": "",
     "text": "Explain why data are summarized in tables and graphs, and choose between an ungrouped and a grouped frequency table.\nConstruct a frequency table with cumulative, relative and cumulative relative frequencies, giving each interval’s apparent limits, real limits, width and midpoint.\nChoose and draw a graph that suits the variable’s level of measurement: a bar or pie graph, a histogram, a frequency polygon, a cumulative percent curve (ogive) or a stem-and-leaf display.\nDescribe the shape of a distribution by its symmetry, skew, kurtosis and number of peaks.\nCompute percentiles and percentile ranks from a frequency table by linear interpolation, and read them from an ogive.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
     ]
   },
@@ -92,7 +92,7 @@
     "section": "2.2 Summary",
     "text": "2.2 Summary\n\nA frequency distribution shows which values of a variable occur and how often; tables and graphs of it are the first step of descriptive analysis.\nA frequency table can add cumulative frequency, relative frequency and cumulative relative frequency columns; the top \\(cf\\) equals \\(n\\), and the relative frequencies add up to one.\nAn ungrouped table has one value per interval; a grouped table has ranges of equal width, named by apparent limits and bounded by real limits half a unit beyond them, with the midpoint halfway between.\nBar and pie graphs suit categories; histograms, frequency polygons and ogives suit numerical scores; a stem-and-leaf display keeps every raw score.\nA distribution’s shape is described by its symmetry, its skew (named after the tail), its kurtosis and its number of peaks.\nA percentile is a score and a percentile rank is a percentage; both can be read from an ogive or computed from a frequency table by linear interpolation, and the quartiles are the percentiles that divide a distribution into fourths.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
     ]
   },
@@ -103,7 +103,7 @@
     "section": "2.3 Explore further",
     "text": "2.3 Explore further\n\nAnalogies\n\nFrequency Distribution is a Coin Sorter\nSymmetry is Decalcomania\nSkewness is Boa Constrictor Digesting Elephant\nKurtosis is Mountain Top Campground\nPercentile Rank is Reverse Rank\nHistogram and Bar Chart is Jars of Candy and Children in Height Bands\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Data Representation (lecture video)\nHow to Conceive Data Representation (ChoiFran’s How video)\nTabular Display of Distribution (lecture video)\nGraphical Display of Distribution (lecture video)\nExercises and Practices: Data Representation (video)\nThoughts and Questions: Data Representation (video)\nCFH How: Create a Frequency Table using Google Sheets\nCFH How: Import Data into SPSS\nCFH How: Descriptive Procedure using SPSS\nCFH Lecture: Analyze the Frequency Procedure using SPSS\nCFH How: Create a Project in RStudio Cloud\n\n\n\nChoiFran’s Play\n\nSame scores, three different stories. Which picture is honest? Draft · Learning Objectives 1 and 3\nSame score, better rank. How? Draft · Learning Objective 5\nThe mean, the median and the mode say 5. When do they disagree? Draft · Learning Objective 4\nThere are 20 students. Why does the table count more? Draft · Learning Objective 2",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Data representation</span>"
     ]
   },
@@ -114,7 +114,7 @@
     "section": "",
     "text": "3.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
     ]
   },
@@ -125,7 +125,7 @@
     "section": "",
     "text": "Compute the mode, the median and the mean of a set of scores, from a list or from a frequency table.\nRead and write summation notation, and distinguish the population mean (\\(\\mu\\)) from the sample mean (\\(\\bar{X}\\)).\nChoose the measures of central tendency that a variable’s level of measurement allows.\nExplain how outliers and skewed distributions affect each measure, and infer the direction of skew from the order of the mean, median and mode.\nReport central tendency in a short results paragraph that answers a descriptive research question.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
     ]
   },
@@ -136,7 +136,7 @@
     "section": "3.2 Summary",
     "text": "3.2 Summary\n\nA measure of central tendency summarizes a set of scores with one typical value. The three common measures are the mode, the median and the mean.\nThe mode is the most frequent score. It works at every level of measurement but may not be unique; report every mode.\nThe median is the middle of the ordered scores, the 50th percentile (Q2). It resists outliers and needs at least ordinal data.\nThe mean is the sum of the scores divided by their number (\\(\\mu\\) for a population, \\(\\bar{X}\\) for a sample). It uses every score, needs interval or ratio data, and is pulled by extreme scores.\nIn a symmetric, unimodal distribution the three agree. In a skewed distribution the mean is pulled toward the long tail, so its position relative to the median signals the direction of skew.\nChoose and interpret the measures with the level of measurement and the distribution’s shape in mind; with skew or outliers, report the median as well as the mean.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
     ]
   },
@@ -147,7 +147,7 @@
     "section": "3.3 Explore further",
     "text": "3.3 Explore further\n\nAnalogies\n\nMean is the Middle Way\nMedian is the Middle Child\nMode is a Bakery’s Best-Seller\nParameter and Statistic is the Election Result and the Exit Poll\nLevel of Measurement is Measuring Running\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Central Tendency (lecture video)\nHow to Conceive Measures of Central Tendency (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Analyze Measures of Central Tendency using RStudio\nCFH Analyze: Descriptive Procedure using SPSS\n\n\n\nChoiFran’s Play\n\nOne student aces the quiz. Did the whole class get better? Draft · Learning Objective 4\nIs bus 40 twice as much as bus 20? Draft · Learning Objective 3\nThe mean, the median and the mode say 5. When do they disagree? Draft · Learning Objective 1",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Measures of central tendency</span>"
     ]
   },
@@ -158,7 +158,7 @@
     "section": "",
     "text": "4.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
     ]
   },
@@ -169,7 +169,7 @@
     "section": "",
     "text": "Compute the range and the interquartile range (H spread) of a set of scores, from a list or from a frequency table.\nCompute deviation scores, the sum of squares, the variance and the standard deviation, for a population and for a sample, and explain why a sample divides by \\(n - 1\\).\nExplain why the deviation scores always sum to zero and how the variance and the standard deviation get around that problem.\nChoose the measures of dispersion that a variable’s level of measurement and the presence of extreme scores allow.\nConvert raw scores to deviation scores, \\(z\\) scores and \\(T\\)-scores, and use them to compare scores from different distributions.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
     ]
   },
@@ -178,9 +178,9 @@
     "href": "IST-004-dispersion/index.html#summary",
     "title": "4  Measures of dispersion",
     "section": "4.2 Summary",
-    "text": "4.2 Summary\n\nA measure of dispersion summarizes how spread out the scores are around their center; groups with the same mean can differ greatly in spread.\nThe range is the largest minus the smallest score: simple, but it uses only two scores and is driven by extreme ones.\nThe H spread (interquartile range), Q3 − Q1, is the range of the middle half of the scores; it ignores extreme scores and pairs with the median.\nDeviation scores (\\(X - \\mu\\)) always sum to zero, so they cannot be averaged directly; squaring them gives the sum of squares.\nThe variance is the average of the squared deviation scores (\\(SS/N\\) for a population, \\(SS/(n - 1)\\) for a sample); the standard deviation is its square root, back in the original units.\nThe variance and the standard deviation use every score and need interval or ratio data; there is no measure of dispersion for nominal data.\nA \\(z\\) score expresses a score as its number of standard deviations from the mean; \\(T\\)-scores and stanines rescale the same information for reporting.",
+    "text": "4.2 Summary\n\nA measure of dispersion summarizes how spread out the scores are around their center; groups with the same mean can differ greatly in spread.\nThe range is the largest minus the smallest score: simple, but it uses only two scores and is driven by extreme ones.\nThe H spread (interquartile range), Q3 − Q1, is the range of the middle half of the scores; it ignores extreme scores and pairs with the median.\nDeviation scores (\\(X - \\mu\\)) always sum to zero, so they cannot be averaged directly; squaring them gives the sum of squares.\nThe variance is the average of the squared deviation scores (\\(SS/N\\) for a population, \\(SS/(n - 1)\\) for a sample); the standard deviation is its square root, back in the original units.\nThe variance and the standard deviation use every score and need interval or ratio data; none of the measures of dispersion in this Unit fits nominal data.\nA \\(z\\) score expresses a score as its number of standard deviations from the mean; \\(T\\)-scores and stanines rescale the same information for reporting.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
     ]
   },
@@ -191,7 +191,7 @@
     "section": "4.3 Explore further",
     "text": "4.3 Explore further\n\nAnalogies\n\nInter-Quartile Range is Trimmed Fish Size\nSum of Squares is SamSung\nVariance is also an Average\nStandard Deviation is a Knockoff Average\nOutlier is the Odd Month on a Household Budget\nDeviation is Relative Grading\nStandard Score is Boxing Combo\nT Score is “How Many out of 100?”\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Measures of Dispersion (lecture video)\nHow to Conceive Scale Scores (lecture video)\nThoughts and Questions: Univariate Statistics (video)\nExercise: Univariate Statistics (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Measures of Dispersion using RStudio Cloud\nCFH Analyze: Compute Scale Scores with Google Sheets\n\n\n\nChoiFran’s Play\n\nWhich number panics first when one score runs away? Draft · Learning Objectives 1, 2 and 4\n17 on one quiz, 14 on the other. Which is better? Draft · Learning Objective 5\nHow far is everyone from the average, on average? Draft · Learning Objective 3",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Measures of dispersion</span>"
     ]
   },
@@ -202,7 +202,7 @@
     "section": "",
     "text": "5.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
     ]
   },
@@ -213,7 +213,7 @@
     "section": "",
     "text": "Describe the properties of a normal distribution and explain how its mean and standard deviation set its location and spread.\nConvert raw scores to \\(z\\) scores and back, and between \\(z\\) scores, \\(T\\)-scores and other standard scales.\nFind the proportion of a normally distributed variable that lies below, above or between given scores, using the standard normal table.\nFind the score that corresponds to a given percentile rank or proportion of a normal distribution.\nExplain how a linear transformation changes the mean, the standard deviation and the shape of a distribution, and why the \\(z\\) table applies only to variables that are normally distributed.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
     ]
   },
@@ -222,9 +222,9 @@
     "href": "IST-005-normal-distributions-standard-scores/index.html#summary",
     "title": "5  Normal distributions and standard scores",
     "section": "5.2 Summary",
-    "text": "5.2 Summary\n\nA normal distribution is a symmetric, unimodal, bell-shaped, asymptotic curve, set completely by its mean and standard deviation; its mean, median and mode coincide.\nMany variables are approximately normal, and sample means tend to be normal (the central limit theorem), which is why the curve is central to statistics.\nAbout 68%, 95% and 99.7% of a normal distribution lie within one, two and three standard deviations of the mean.\nThe \\(z\\) score, \\((X - \\mu)/\\sigma\\), turns any normal variable into the standard normal distribution; it changes the mean and standard deviation but not the shape.\nThe \\(z\\) table is a universal percentile-rank table for normal variables: convert to \\(z\\), then read the area below, above or between scores; or read the \\(z\\) for a given area and convert back with \\(X = \\mu + z\\sigma\\).\nA linear transformation \\(Y = a + bX\\) moves the mean the same way, multiplies the standard deviation by \\(|b|\\) and leaves the shape unchanged; \\(T\\)-scores, IQ scores and SAT-type scores are linear transformations of \\(z\\).\n\\(z\\) scores compare scores from different distributions, but only within the meaning of each reference group.",
+    "text": "5.2 Summary\n\nA normal distribution is a symmetric, unimodal, bell-shaped, asymptotic curve, set completely by its mean and standard deviation; its mean, median and mode coincide.\nMany variables are approximately normal, and the means of large samples tend to be normal (the central limit theorem), which is why the curve is central to statistics.\nAbout 68%, 95% and 99.7% of a normal distribution lie within one, two and three standard deviations of the mean.\nThe \\(z\\) score, \\((X - \\mu)/\\sigma\\), turns any normal variable into the standard normal distribution; it changes the mean and standard deviation but not the shape.\nThe \\(z\\) table is a universal percentile-rank table for normal variables: convert to \\(z\\), then read the area below, above or between scores; or read the \\(z\\) for a given area and convert back with \\(X = \\mu + z\\sigma\\).\nA linear transformation \\(Y = a + bX\\) moves the mean the same way, multiplies the standard deviation by \\(|b|\\) and leaves the shape unchanged; \\(T\\)-scores, IQ scores and SAT-type scores are linear transformations of \\(z\\).\n\\(z\\) scores compare scores from different distributions, but only within the meaning of each reference group.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
     ]
   },
@@ -235,7 +235,7 @@
     "section": "5.3 Explore further",
     "text": "5.3 Explore further\n\nAnalogies\n\nNormal Distribution is $29.99\nStandard Score is Boxing Combo\nDistribution Table is Vending Machine\nLinear Transformation is a Photocopier’s Zoom and Slide\n\n\n\nVideos and labs\n\nHow to Conceive Normal Distribution (lecture video)\nHow to Conceive Normal Distribution (lecture video)\nThoughts and Questions: Normal Distributions and Standard Scores (video)\nCFH Analyze: Create a Descriptive Statistics Table using Google Sheets\nCFH Analyze: Z Table using Google Sheets\nCFH Analyze: Descriptive Procedure using SPSS\nCFH Analyze: Analyze Normal Distribution Data using RStudio Cloud\n\n\n\nChoiFran’s Play\n\nTwo students gain five points each. Who overtakes more people? Draft · Learning Objectives 2 and 3\nWho gets into the top tenth? Draft · Learning Objectives 1 and 4\nCan arithmetic make a class normal? Draft · Learning Objective 5",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Normal distributions and standard scores</span>"
     ]
   },
@@ -246,7 +246,7 @@
     "section": "",
     "text": "6.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
     ]
   },
@@ -257,7 +257,7 @@
     "section": "",
     "text": "Describe the direction, form and strength of the relationship between two variables from a scatter plot.\nCompute the covariance of two variables as the average of the products of their deviation scores, for a population and for a sample, and explain why its size depends on the units of measurement.\nCompute and interpret the Pearson correlation coefficient as a standardized covariance, and the coefficient of determination as the proportion of variance two variables share.\nExplain how a curved relationship, a restricted range, an extreme score, combined groups and measurement error can mislead a correlation, and why correlation does not establish causation.\nChoose a measure of association that fits the variables’ levels of measurement, and report a correlation in a short results paragraph.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
     ]
   },
@@ -268,7 +268,7 @@
     "section": "6.2 Summary",
     "text": "6.2 Summary\n\nA measure of association describes two variables together. A scatter plot shows the direction, form and strength of their relationship before any number is computed.\nCovariance is the average of the products of deviation scores. Its sign gives the direction of the relationship, but its size depends on the units and the spread of the scores.\nThe Pearson correlation \\(r\\) is a standardized covariance, the average of the products of \\(z\\) scores. It has no units and runs from \\(-1\\) through \\(0\\) to \\(+1\\); it measures linear relationships between quantitative variables.\nThe coefficient of determination \\(r^2\\) is the proportion of variability two variables share.\nCurves, restricted ranges, extreme scores, pooled groups and measurement error can all make a correlation misleading: always look at the scatter plot.\nCorrelation is not causation. Other levels of measurement call for other measures of association, such as Spearman’s rho for ranks.",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
     ]
   },
@@ -279,7 +279,7 @@
     "section": "6.3 Explore further",
     "text": "6.3 Explore further\n\nAnalogies\n\nCovariance is Four Kingdoms’ War\nPearson Correlation is Standardized Covariance\nCorrelation is also an Average\nCorrelation and Causation is the Rooster and the Sunrise\nSimpson’s Paradox is The Strike Back of Average\nDegree of Linear Relationship is Pressing a Soft Ball\nOutlier is the Odd Month on a Household Budget\nRestricted Range is One Class in a School Line-Up\nChoosing a Measure of Association is Picking a Cable by Both Plugs\n\n\n\nVideos and labs\n\nHow to Conceive Measures of Association (lecture video)\nHow to Write up Association Modeling (lecture video)\nHow to Write up Association Modeling (lecture video, Korean)\nExercise: Measures of Association (lecture video)\nCFH Analyze: Compute Correlation using Google Sheets\nCFH Analyze: Analyze Bivariate Correlations using SPSS\nCFH Analyze: Analyze Measures of Association using RStudio Cloud\nCFH Analyze: Analyze CROSSTABS Procedure using SPSS\nCFH Analyze: Analyze Partial Correlation using SPSS\n\n\n\nChoiFran’s Play\n\nCan one person erase a family resemblance? Draft · Learning Objectives 3 and 4\nTwo things go together. Which number says how strongly? Draft · Learning Objective 5\nThe same five families, and suddenly another number. What happened? Draft · Learning Objectives 1 and 2",
     "crumbs": [
-      "Part I — Describing data (shared with IST)",
+      "Part I — Describing data (shared with Introduction to Statistics)",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Measures of association</span>"
     ]
   },
@@ -398,7 +398,7 @@
     "href": "IQR-003-research-design-validity-control/index.html#summary",
     "title": "9  Quantitative research design, validity and control",
     "section": "9.2 Summary",
-    "text": "9.2 Summary\n\nA research design is the blueprint for answering research questions in a systematic, reliable and valid way; its main work is protecting validity.\nA spurious effect is the influence on the dependent variable of a variable other than the independent variable of interest (an extraneous or confounding variable). Uncontrolled, it weakens internal and sometimes external validity.\nThere are four methods of control: holding factors constant (gains internal validity, costs generalizability), building factors into the design (accounts for them, costs simplicity), randomization, and statistical control.\nA random process has known outcomes and known probabilities; uncertainty does not.\nRandom sampling serves external validity; random assignment serves internal validity.\nRandom assignment makes groups equivalent on measured and unmeasured characteristics, but only with enough participants; the randomized controlled design is the gold standard and expensive.",
+    "text": "9.2 Summary\n\nA research design is the blueprint for answering research questions in a systematic, reliable and valid way; its main work is protecting validity.\nA spurious effect is the influence on the dependent variable of a variable other than the independent variable of interest (an extraneous or confounding variable). Uncontrolled, it weakens internal and sometimes external validity.\nThere are four methods of control: holding factors constant (gains internal validity, costs generalizability), building factors into the design (accounts for them, costs simplicity), randomization, and statistical control.\nA random process has known outcomes and known probabilities; under uncertainty the probabilities are not known.\nRandom sampling serves external validity; random assignment serves internal validity.\nRandom assignment makes groups nearly equivalent on measured and unmeasured characteristics with enough participants; the randomized controlled design is the gold standard and expensive.",
     "crumbs": [
       "Part II — Foundations of quantitative research",
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Quantitative research design, validity and control</span>"
@@ -563,7 +563,7 @@
     "href": "IQR-007-quasi-and-non-experimental-designs/index.html#learning-objectives",
     "title": "13  Quasi-experimental and non-experimental designs",
     "section": "",
-    "text": "Distinguish quasi-experimental research from true experimental and non-experimental research, and explain why the lack of random assignment weakens causal claims.\nDescribe the posttest-only and pretest–posttest nonequivalent control group designs, time series designs and single-subject (A-B and A-B-A) designs, and choose among them for a given situation.\nExplain how a pretest or background variable can be used for statistical control of pre-existing group differences, and interpret an adjusted group difference.\nClassify non-experimental studies as ex post facto, correlational or causal-comparative, and distinguish census, cross-sectional, longitudinal, panel, trend and cohort data collection.\nApply the main guidelines for survey items, response rates and missing data when a non-experimental study collects data by questionnaire or interview.",
+    "text": "Distinguish quasi-experimental research from true experimental and non-experimental research, and explain why the lack of random assignment weakens causal claims.\nDescribe the posttest-only and pretest–posttest nonequivalent control group designs, time series designs and single-subject (A-B and A-B-A) designs, and choose among them for a given situation.\nExplain how a pretest or background variable can be used for statistical control of pre-existing group differences, and interpret an adjusted group difference.\nClassify ex post facto studies as correlational or causal-comparative, and distinguish census, cross-sectional, longitudinal, panel, trend and cohort data collection.\nApply the main guidelines for survey items, response rates and missing data when a non-experimental study collects data by questionnaire or interview.",
     "crumbs": [
       "Part III — Research designs",
       "<span class='chapter-number'>13</span>  <span class='chapter-title'>Quasi-experimental and non-experimental designs</span>"
@@ -750,7 +750,7 @@
     "href": "IQR-010-measurement-quality/index.html#summary",
     "title": "17  Measurement quality: validity, reliability and instruments",
     "section": "17.2 Summary",
-    "text": "17.2 Summary\n\nA score is the end of a chain from construct to interpretation and use. Reliability asks whether scores are consistent across replications; validity asks whether evidence and theory support an interpretation of the scores for a use.\nIn classical test theory \\(X = T + E\\), and reliability is the share of observed-score variance that is true-score variance. It is estimated by test-retest, parallel-forms, internal-consistency (split-half, coefficient alpha, KR-20) and inter-rater evidence, each counting different error.\nIn the worked example, alpha was .84, the two-week test-retest correlation .87 and the SEM 1.53 points; reverse coding and item analysis mattered.\nThe SEM turns one score into a band; reliability depends on the group and conditions, and raising it means more and better items, standard conditions and consistent scoring.\nReliability limits validity, but high reliability does not guarantee it: a measure can be consistently wrong.\nValidity is an argument about interpretation and use, built from evidence based on content, response processes, internal structure, relations to other variables and consequences, and grounded in a theory of the construct; it depends on context and can change over time.\nNon-cognitive instruments measure typical performance by self-report; Thurstone, Likert and Guttman scaling differ in rigor and cost, and attitude statements must be clear, single-minded, present-tense opinions that spread respondents across the continuum.",
+    "text": "17.2 Summary\n\nA score is the end of a chain from construct to interpretation and use. Reliability asks whether scores are consistent across replications; validity asks whether evidence and theory support an interpretation of the scores for a use.\nIn classical test theory \\(X = T + E\\), and reliability is the share of observed-score variance that is true-score variance. It is estimated by test-retest, parallel-forms, internal-consistency (split-half, coefficient alpha, KR-20) and inter-rater evidence, each counting different error.\nIn the worked example, alpha was .84, the two-week test-retest correlation .87 and the SEM 1.53 points; reverse coding and item analysis mattered.\nThe SEM turns one score into a band; reliability depends on the group and conditions, and raising it means more and better items, standard conditions and consistent scoring.\nReliability limits validity, but high reliability does not guarantee it: a measure can be consistently wrong.\nValidity is an argument about interpretation and use, built from evidence based on content, response processes, internal structure, relations to other variables and consequences, and grounded in a theory of the construct; it depends on context and can change over time.\nNon-cognitive instruments measure typical performance by self-report; Thurstone, Likert and Guttman scaling differ in rigor and cost, and attitude statements must be clear, single-idea, present-tense opinions that spread respondents across the continuum.",
     "crumbs": [
       "Part IV — Measurement",
       "<span class='chapter-number'>17</span>  <span class='chapter-title'>Measurement quality: validity, reliability and instruments</span>"
@@ -783,7 +783,7 @@
     "href": "IQR-013-data-collection-preparation/index.html#learning-objectives",
     "title": "18  Data collection and preparation",
     "section": "",
-    "text": "Build a codebook for an instrument: variable names, labels, codes and their levels of measurement, legal ranges, missing-value codes and reverse-keyed items.\nScreen a data file for duplicate cases, double-entry disagreements, undeclared missing codes and impossible values, and document every change in a cleaning log.\nDescribe the three missing-data mechanisms (MCAR, MAR and MNAR) in plain terms, compare listwise and pairwise deletion, and explain why mean substitution is a poor remedy and what multiple imputation does instead.\nDetect outliers with \\(z\\) scores and boxplot fences, decide what to do with each one, and report how much the results depend on it.\nReverse-score negatively worded items and form scale scores with a rule, fixed in advance, for items left unanswered.",
+    "text": "Build a codebook for an instrument: variable names, labels, codes and their levels of measurement, legal ranges, missing-value codes and reverse-keyed items.\nScreen a data file for duplicate cases, double-entry disagreements, undeclared missing codes and impossible values, and document every change in a cleaning log.\nDescribe the three missing-data mechanisms (MCAR, MAR and MNAR) in plain terms, compare listwise and pairwise deletion, and explain why mean substitution is a poor remedy and what multiple imputation does instead.\nDetect outliers with \\(z\\) scores and box plot fences, decide what to do with each one, and report how much the results depend on it.\nReverse-score negatively worded items and form composite scores with a rule, fixed in advance, for items left unanswered.",
     "crumbs": [
       "Part V — Analysis and reporting",
       "<span class='chapter-number'>18</span>  <span class='chapter-title'>Data collection and preparation</span>"
@@ -794,7 +794,7 @@
     "href": "IQR-013-data-collection-preparation/index.html#summary",
     "title": "18  Data collection and preparation",
     "section": "18.2 Summary",
-    "text": "18.2 Summary\n\nA codebook, written before data entry, records each variable’s name, label, codes, level of measurement, legal range, missing-value code and direction.\nDouble entry with resolution against the original forms catches most typing errors; online data need their own checks for duplicates and implausible answers.\nScreening checks cases, missing codes, legal ranges, plausibility and distributions; every change goes into a cleaning log, and the raw file is never overwritten.\nMissing data are MCAR, MAR or MNAR depending on whether missingness is unrelated to anything, related to measured variables, or related to the missing values themselves; the data cannot prove which.\nListwise deletion loses cases, pairwise deletion mixes subsets, and mean substitution shrinks the variance and weakens correlations; multiple imputation fills each gap several times and keeps the uncertainty.\nOutliers are flagged by \\(z\\) scores or boxplot fences, then checked: errors are corrected, impossible values set to missing, genuine values kept and their influence reported.\nNegatively worded items are reversed before scale scores are formed, by a rule for unanswered items fixed in advance.",
+    "text": "18.2 Summary\n\nA codebook, written before data entry, records each variable’s name, label, codes, level of measurement, legal range, missing-value code and direction.\nDouble entry with resolution against the original forms catches most typing errors; online data need their own checks for duplicates and implausible answers.\nScreening checks cases, missing codes, legal ranges, plausibility and distributions; every change goes into a cleaning log, and the raw file is never overwritten.\nMissing data are MCAR, MAR or MNAR depending on whether missingness is unrelated to anything, related to measured variables, or related to the missing values themselves; the data cannot prove which.\nListwise deletion loses cases, pairwise deletion mixes subsets, and mean substitution shrinks the variance and weakens correlations; multiple imputation fills each gap several times and keeps the uncertainty.\nOutliers are flagged by \\(z\\) scores or box plot fences, then checked: errors are corrected, impossible values set to missing, genuine values kept and their influence reported.\nNegatively worded items are reversed first; composite scores are then formed with a rule, fixed in advance, for unanswered items.",
     "crumbs": [
       "Part V — Analysis and reporting",
       "<span class='chapter-number'>18</span>  <span class='chapter-title'>Data collection and preparation</span>"
@@ -827,7 +827,7 @@
     "href": "IQR-011-question-to-analysis/index.html#learning-objectives",
     "title": "19  From question to analysis: inferential statistics for researchers",
     "section": "",
-    "text": "Explain why researchers analyze data with statistical models: to separate signal from noise, at the descriptive, inferential, predictive and generative levels.\nTranslate a research question into an analysis by naming its purpose, its variables with their levels of measurement, and whether its groups are independent or related, and select the matching analysis from the decision table.\nCheck the assumptions of a chosen analysis and decide what to do when they fail, including when to use a rank-based alternative.\nReport an effect size and a confidence interval alongside every \\(p\\) value, and explain why \\(p\\) alone is not enough.\nPlan the sample size of a study with a power analysis before collecting data.",
+    "text": "Explain why researchers analyze data with statistical models: to separate signal from noise, at the descriptive, inferential, predictive, generative and evolutionary levels.\nTranslate a research question into an analysis by naming its purpose, its variables with their levels of measurement, and whether its groups are independent or related, and select the matching analysis from the decision table.\nCheck the assumptions of a chosen analysis and decide what to do when they fail, including when to use a rank-based alternative.\nReport an effect size and a confidence interval alongside every \\(p\\) value, and explain why \\(p\\) alone is not enough.\nPlan the sample size of a study with a power analysis before collecting data.",
     "crumbs": [
       "Part V — Analysis and reporting",
       "<span class='chapter-number'>19</span>  <span class='chapter-title'>From question to analysis: inferential statistics for researchers</span>"
@@ -882,7 +882,7 @@
     "href": "IQR-012-proposal-and-report/index.html#summary",
     "title": "20  Writing the research proposal and report",
     "section": "20.2 Summary",
-    "text": "20.2 Summary\n\nA proposal describes a study to be done; a report describes a study that was done. They share a structure: title, abstract, introduction and problem, literature review, method, results, discussion and references.\nThe method must let readers judge and repeat the study; the results report findings without interpretation; the discussion interprets them, states limitations and does not claim more than the design allows.\nFrom proposal to report: future tense becomes past tense, deviations and dropouts are reported, results and discussion are added, and unplanned analyses are labeled exploratory.\nResearch questions and hypotheses must match the model: overall fit, one predictor’s effect, effects above and beyond other predictors (nested models), moderation and mediation each have their own hypothesis and test.\nIn APA style, each test is reported with its degrees of freedom, exact \\(p\\), effect size and confidence interval; in the worked example, t(20) = 3.53, \\(p\\) = .002, d = 1.51.\nTables and figures are numbered, titled and referred to in the text, and figures of means show their uncertainty.",
+    "text": "20.2 Summary\n\nA proposal describes a study to be done; a report describes a study that was done. They share a structure: title, abstract, introduction and problem, literature review, method, results, discussion and references.\nThe method must let readers judge and repeat the study; the results report findings without interpretation; the discussion interprets them, states limitations and does not claim more than the design allows.\nFrom proposal to report: future tense becomes past tense, deviations and dropouts are reported, results and discussion are added, and unplanned analyses are labeled exploratory.\nResearch questions and hypotheses must match the model: overall fit, one predictor’s effect, effects above and beyond other predictors (nested models), moderation and mediation each have their own hypothesis and test.\nIn APA style, each test is reported with its degrees of freedom, exact \\(p\\), and effect size and confidence interval where they are available; in the worked example, t(20) = 3.53, \\(p\\) = .002, d = 1.51.\nTables and figures are numbered, titled and referred to in the text, and figures of means show their uncertainty.",
     "crumbs": [
       "Part V — Analysis and reporting",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Writing the research proposal and report</span>"
@@ -897,6 +897,39 @@
     "crumbs": [
       "Part V — Analysis and reporting",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Writing the research proposal and report</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-015-research-generative-ai/index.html",
+    "href": "IQR-015-research-generative-ai/index.html",
+    "title": "21  Research with generative AI",
+    "section": "",
+    "text": "21.1 Learning Objectives\nAfter working through this Unit, you will be able to:",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Research with generative AI</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-015-research-generative-ai/index.html#learning-objectives",
+    "href": "IQR-015-research-generative-ai/index.html#learning-objectives",
+    "title": "21  Research with generative AI",
+    "section": "",
+    "text": "Distinguish, at each stage of a study, what an AI tool may do from what the researcher must judge, and explain why the way you check matters more than the tool you use.\nRefine a research problem and its hypotheses with an AI tool, and evaluate what the tool suggests.\nCheck whether a reference given by an AI tool exists and whether the source says what is claimed.\nIdentify and correct faults in survey items written with AI, one by one and as a set.\nDecide what may be entered into an AI tool, protect participants’ information, and report how AI was used.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Research with generative AI</span>"
+    ]
+  },
+  {
+    "objectID": "IQR-015-research-generative-ai/index.html#summary",
+    "href": "IQR-015-research-generative-ai/index.html#summary",
+    "title": "21  Research with generative AI",
+    "section": "21.2 Summary",
+    "text": "21.2 Summary\n\nAI tools change quickly. Using them without thought, refusing to look at them and rushing are all mistakes. Watch the change, and keep a way of checking that does not depend on the tool.\nAt every stage a tool may suggest, and the researcher judges, beginning with a draft of their own. Ask whether the tool may have the material, whether you can check the answer outside the tool, and whether you can defend the result as your own.\nFor every reference ask two questions: does it exist, and does it say what is claimed? In our example every reference was real and no claim proved wrong in what could be read, and reading still showed what had been left out.\nDefine the construct before a tool writes items. Check each item, then the set, then go to people.\nDecide what may be entered before you open the tool. Say which tool you used, for what, and how you checked it. The rules change, so look them up each time.\nThe author expects AI to become ever more personal. An answer that fits you still has to be checked against the source and the data, and your name stands under the result.",
+    "crumbs": [
+      "Part V — Analysis and reporting",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Research with generative AI</span>"
     ]
   }
 ]
