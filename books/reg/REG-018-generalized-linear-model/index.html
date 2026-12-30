@@ -418,7 +418,7 @@ window.Quarto = {
 <li>A generalized linear model has three parts: a distribution for the outcome, a linear predictor, and a link function with <span class="math inline">\(g(\mu) = \eta\)</span>.</li>
 <li>Linear (normal, identity), logistic (binomial, logit), Poisson (Poisson, log), ordinal and multinomial regression are special cases.</li>
 <li>GLMs are linear in their parameters on the link scale and curved on the scale of the mean; intrinsically nonlinear models are different.</li>
-<li>Estimation is by maximum likelihood; deviance replaces the residual sum of squares, deviance differences test nested models, and AIC compares non-nested ones; check overdispersion for binomial and Poisson models.</li>
+<li>Estimation is by maximum likelihood; deviance replaces the residual sum of squares, deviance differences test nested models, and AIC compares non-nested ones; check overdispersion for counts and for successes out of several trials.</li>
 <li>Exponentiated coefficients are odds ratios under the logit link and rate ratios under the log link; show predicted values too.</li>
 <li>Choose the distribution from the nature of the outcome and let the link follow; declare distribution, link and linear component in every report.</li>
 </ul>

@@ -436,9 +436,9 @@ window.Quarto = {
 <ul>
 <li>The null model, <span class="math inline">\(Y_{ij} = \gamma_{00} + u_{0j} + e_{ij}\)</span>, splits the outcome’s variance into a between-cluster part <span class="math inline">\(\tau_{00}\)</span> and a within-cluster part <span class="math inline">\(\sigma^2\)</span>.</li>
 <li>The ICC, <span class="math inline">\(\tau_{00}/(\tau_{00} + \sigma^2)\)</span>, is both the between-cluster share of the variance and the expected correlation between two members of the same cluster.</li>
-<li>A cluster mean’s reliability, <span class="math inline">\(\tau_{00}/(\tau_{00} + \sigma^2/n_j)\)</span>, depends on the cluster’s size: small clusters’ means are mostly noise.</li>
+<li>A cluster mean’s reliability, <span class="math inline">\(\tau_{00}/(\tau_{00} + \sigma^2/n_j)\)</span>, depends on the cluster’s size: small clusters’ means carry much noise.</li>
 <li>Test <span class="math inline">\(\tau_{00} = 0\)</span> with a likelihood-ratio test against the half-and-half mixture of <span class="math inline">\(\chi^2_0\)</span> and <span class="math inline">\(\chi^2_1\)</span> (halve the naive <span class="math inline">\(p\)</span>), and report a profile or analysis-of-variance interval rather than a Wald test.</li>
-<li>The design effect, <span class="math inline">\(1 + (n - 1)\rho\)</span>, turns the ICC into a cost in effective sample size; with clusters of any size, the number of clusters matters more than their size.</li>
+<li>The design effect, <span class="math inline">\(1 + (n - 1)\rho\)</span>, turns the ICC into a cost in effective sample size; for means and school-level effects, the number of clusters usually matters more than their size.</li>
 <li>A small ICC does not by itself license ignoring the clustering: large clusters, varying slopes and clustered sampling all argue for modeling it.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->

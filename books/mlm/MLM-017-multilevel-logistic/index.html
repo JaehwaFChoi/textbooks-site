@@ -436,7 +436,7 @@ window.Quarto = {
 <li>A binary outcome needs a link: the logit turns a bounded probability into an unbounded log odds on which effects are linear, and <span class="math inline">\(e^{\gamma}\)</span> is an odds ratio.</li>
 <li>The multilevel logistic model (a hierarchical generalized linear model) puts the logit at level one, with Bernoulli variation and no residual term, and lets intercepts and slopes vary across groups exactly as in the linear model.</li>
 <li>On the latent-response scale the level-1 variance is fixed at <span class="math inline">\(\pi^2/3\)</span>; the ICC <span class="math inline">\(\tau_{00}/(\tau_{00} + \pi^2/3)\)</span> and the median odds ratio summarize group differences.</li>
-<li>Fixed effects are subject-specific; population-averaged effects are smaller in absolute value by about <span class="math inline">\(1/\sqrt{1 + 0.346\,\tau_{00}}\)</span> and are estimated by GEE or by averaging the mixed model over its random effects.</li>
+<li>Fixed effects are subject-specific; population-averaged effects are smaller in absolute value, by a factor of about <span class="math inline">\(1/\sqrt{1 + 0.346\,\tau_{00}}\)</span>, and are estimated by GEE or by averaging the mixed model over its random effects.</li>
 <li>Estimation needs an integral with no closed form: quasi-likelihood is fast but biased, Laplace and adaptive quadrature approximate the likelihood, and Bayesian sampling (<code>Bambi</code> with <code>PyMC</code> in Python, <code>brms</code> with <code>Stan</code> in R) avoids the approximation.</li>
 <li>Report odds ratios with intervals, translate them into predicted probabilities and average marginal effects, and say which scale and which population each number describes.</li>
 </ul>

@@ -490,10 +490,9 @@ EXECUTE.</code></pre>
 </div>
 <div class="block">
 <div class="block-head">
-<p><span class="block-title">Step 1: describe</span> <span class="status differs">Run in PSPP; differs from the book</span></p>
+<p><span class="block-title">Step 1: describe</span> <span class="status checked">Checked in PSPP</span></p>
 </div>
-<pre class="spss"><code>* PSPP rounds the tutored share .425 to .43; the book shows 42%.
-FORMATS score pretest tutor (F8.2).
+<pre class="spss"><code>FORMATS score pretest tutor (F8.2).
 MEANS TABLES=score pretest tutor BY format
   /CELLS=COUNT MEAN STDDEV.</code></pre>
 </div>

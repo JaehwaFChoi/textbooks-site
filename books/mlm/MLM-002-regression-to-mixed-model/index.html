@@ -438,7 +438,7 @@ window.Quarto = {
 <li>Complete pooling ignores groups, no pooling estimates each group alone and is unstable in small groups, and partial pooling shrinks each group’s estimate toward the overall mean by its reliability <span class="math inline">\(\lambda_j\)</span>.</li>
 <li>The random-intercept model is <span class="math inline">\(y_{ij} = \gamma_{00} + \gamma_{10}x_{ij} + u_{0j} + e_{ij}\)</span>, or in matrix form <span class="math inline">\(\mathbf{y} = \mathbf{X}\boldsymbol\beta + \mathbf{Z}\mathbf{u} + \mathbf{e}\)</span> with <span class="math inline">\(\mathbf{G} = \tau_{00}\mathbf{I}\)</span> and <span class="math inline">\(\mathbf{R} = \sigma^2\mathbf{I}\)</span>.</li>
 <li>The marginal covariance <span class="math inline">\(\mathbf{V} = \mathbf{Z}\mathbf{G}\mathbf{Z}' + \mathbf{R}\)</span> is block diagonal with correlation <span class="math inline">\(\rho\)</span> within each block; the fixed effects are generalized least-squares estimates given <span class="math inline">\(\mathbf{V}\)</span>.</li>
-<li>The design effect <span class="math inline">\(1 + (m - 1)\rho\)</span> and the effective sample size <span class="math inline">\(n/\text{deff}\)</span> measure what the clustering costs.</li>
+<li>The design effect <span class="math inline">\(1 + (n - 1)\rho\)</span> and the effective sample size <span class="math inline">\(N/\text{deff}\)</span> measure what the clustering costs.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

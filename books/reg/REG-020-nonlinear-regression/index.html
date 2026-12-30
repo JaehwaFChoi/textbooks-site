@@ -404,7 +404,7 @@ window.Quarto = {
 <h2 data-number="20.1" class="anchored" data-anchor-id="learning-objectives"><span class="header-section-number">20.1</span> Learning Objectives</h2>
 <p>After working through this Unit, you will be able to:</p>
 <ol type="1">
-<li><strong>Distinguish</strong> intrinsically linear models (transformed predictors, polynomials), models linearized by transforming the whole equation (as generalized linear models are) and intrinsically nonlinear models, using the idea of linearity in the parameters.</li>
+<li><strong>Distinguish</strong> intrinsically linear models (transformed predictors, polynomials), models linearized by transforming the whole equation or, in generalized linear models, the mean of the outcome and intrinsically nonlinear models, using the idea of linearity in the parameters.</li>
 <li><strong>Fit</strong> and <strong>interpret</strong> polynomial regressions: the bends each term allows, the slope that changes with <span class="math inline">\(X\)</span>, the turning point, and the test of an added term.</li>
 <li><strong>Interpret</strong> regressions with a logarithmic predictor or outcome, and <strong>describe</strong> how a spline bends a regression line at chosen knots.</li>
 <li><strong>Fit</strong> an intrinsically nonlinear model (an asymptotic curve, logistic growth) by nonlinear least squares, <strong>interpret</strong> its parameters (asymptotes, rate, midpoint), and <strong>explain</strong> why starting values matter.</li>
@@ -414,8 +414,8 @@ window.Quarto = {
 <section id="summary" class="level2" data-number="20.2">
 <h2 data-number="20.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">20.2</span> Summary</h2>
 <ul>
-<li>Curved relationships can be modeled three ways: transform the predictors (intrinsically linear, as in polynomial regression), transform the whole equation (linearized, as in generalized linear models), or fit an intrinsically nonlinear model iteratively.</li>
-<li>The first two are linear in the parameters, so ordinary least squares or maximum likelihood applies and coefficients keep a per-unit reading; intrinsically nonlinear parameters describe features of the curve.</li>
+<li>Curved relationships can be modeled three ways: transform the predictors (intrinsically linear, as in polynomial regression), transform the whole equation or, in a generalized linear model, the mean of the outcome (linearized), or fit an intrinsically nonlinear model iteratively.</li>
+<li>The first two are linear in the parameters, so ordinary least squares or maximum likelihood applies; intrinsically nonlinear parameters describe features of the curve.</li>
 <li>In a polynomial, each degree allows one more bend; the slope <span class="math inline">\(b_1 + 2b_2X\)</span> changes with <span class="math inline">\(X\)</span>, and a parabola forces a turning point that may be an artifact.</li>
 <li>A log predictor gives effects per doubling, a log outcome gives percent changes; splines bend a line at chosen knots.</li>
 <li>Asymptotic and logistic-growth curves are fitted by nonlinear least squares; their asymptotes, rates and midpoints are interpreted directly, and their fits depend on good starting values.</li>

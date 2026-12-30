@@ -404,8 +404,8 @@ window.Quarto = {
 <h2 data-number="6.1" class="anchored" data-anchor-id="learning-objectives"><span class="header-section-number">6.1</span> Learning Objectives</h2>
 <p>After working through this Unit, you will be able to:</p>
 <ol type="1">
-<li><strong>Distinguish</strong> an outlier in <span class="math inline">\(Y\)</span>, a high-leverage case and an influential case, and <strong>explain</strong> why a case needs both an unusual position and a large residual to move the fitted model.</li>
-<li><strong>Compute</strong> and <strong>interpret</strong> standardized and studentized deleted residuals, leverage (hat values), Cook’s distance, DFFITS and DFBETAS, using conventional cut-offs as guides rather than rules.</li>
+<li><strong>Distinguish</strong> an outlier in <span class="math inline">\(Y\)</span>, a high-leverage case and an influential case, and <strong>explain</strong> why a case needs both an unusual position and a large residual to change the slopes materially.</li>
+<li><strong>Compute</strong> and <strong>interpret</strong> standardized and studentized deleted residuals, leverage (hat values), Cook’s distance, DFFITS and DFBETAS, using conventional cutoffs as guides rather than rules.</li>
 <li><strong>Diagnose</strong> multicollinearity with correlations, tolerance, the variance inflation factor, condition indices and variance-decomposition proportions, and <strong>explain</strong> what it harms and what it does not.</li>
 <li><strong>Decide</strong> what to do about an unusual case or a collinear set of predictors (check, correct, keep and report, refit, combine, or change the model), and <strong>report</strong> the decision and its consequences transparently.</li>
 </ol>
@@ -415,7 +415,7 @@ window.Quarto = {
 <ul>
 <li>An outlier in <span class="math inline">\(Y\)</span> has a large residual; a high-leverage case has unusual predictor values; an influential case changes the estimates when removed, which usually requires both.</li>
 <li>Standardized and studentized deleted residuals judge residual size; hat values measure leverage and average <span class="math inline">\(p/n\)</span>; Cook’s distance, DFFITS and DFBETAS measure the effect of deleting a case on all fitted values, on its own fitted value and on each coefficient.</li>
-<li>Cut-offs (<span class="math inline">\(2p/n\)</span>, <span class="math inline">\(4/n\)</span>, <span class="math inline">\(2\sqrt{p/n}\)</span>, <span class="math inline">\(2/\sqrt{n}\)</span>, residuals beyond two or three) are guides for where to look; refitting with and without a case shows what is at stake.</li>
+<li>Cutoffs (<span class="math inline">\(2p/n\)</span>, <span class="math inline">\(4/n\)</span>, <span class="math inline">\(2\sqrt{p/n}\)</span>, <span class="math inline">\(2/\sqrt{n}\)</span>, residuals beyond two or three) are guides for where to look; refitting with and without a case shows what is at stake.</li>
 <li>Unusual cases are checked first, corrected if wrong, kept and reported with a sensitivity analysis if real, and excluded only by a rule about the population, set in advance.</li>
 <li>Multicollinearity is diagnosed with correlations, tolerance and VIF, condition indices and variance-decomposition proportions; it inflates standard errors and destabilizes individual coefficients but does not bias them or harm prediction.</li>
 <li>Collinear predictors are tested jointly; remedies such as dropping or combining predictors change the question, and sometimes the honest conclusion is that the data cannot separate them.</li>

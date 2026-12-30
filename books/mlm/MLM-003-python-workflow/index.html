@@ -433,7 +433,7 @@ window.Quarto = {
 <ul>
 <li>Multilevel routines need long format: one row per level-1 unit, with a cluster identifier; merge level-2 files onto level-1 files and reshape wide files.</li>
 <li>Cluster identifiers must be unique across the data set and stored as labels; each unit must belong to one cluster and level-2 variables must be constant within clusters, and both can be checked in code.</li>
-<li>In <code>statsmodels</code>, <code>formula</code> gives the fixed part, <code>groups</code> the clusters and a random intercept, <code>re_formula</code> the random slopes, and <code>vc_formula</code> independent variance components. In <code>lme4</code>, one formula holds both parts: <code>y ~ x + (1 + x | school)</code>.</li>
+<li>In <code>statsmodels</code>, <code>formula</code> gives the fixed part, <code>groups</code> the clusters and, unless <code>vc_formula</code> is used, a random intercept, <code>re_formula</code> the random slopes, and <code>vc_formula</code> independent variance components. In <code>lme4</code>, one formula holds both parts: <code>y ~ x + (1 + x | school)</code>.</li>
 <li>The two languages give the same estimates; their default tests of fixed effects differ (Wald <span class="math inline">\(z\)</span> in <code>statsmodels</code>, Satterthwaite <span class="math inline">\(t\)</span> in <code>lmerTest</code>).</li>
 <li>A multilevel analysis is a sequence of models: null, random intercept, random slope, and level-2 explanations of intercepts and slopes.</li>
 <li>Simulated data with known values check that the code recovers the truth; mixing up variances and standard deviations is the classic simulation error.</li>

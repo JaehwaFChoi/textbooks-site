@@ -1,0 +1,301 @@
+student,hours,tutor,level
+1,3.6,0,Proficient
+2,7.3,0,Proficient
+3,7.3,0,Advanced
+4,7.4,1,Proficient
+5,6.9,1,Below Basic
+6,4.3,0,Proficient
+7,6.7,0,Proficient
+8,3.7,1,Basic
+9,4.4,1,Below Basic
+10,10.4,0,Proficient
+11,7.8,1,Proficient
+12,5.3,1,Advanced
+13,3.7,0,Below Basic
+14,7.3,0,Proficient
+15,7.2,0,Proficient
+16,8.8,0,Proficient
+17,3.6,1,Below Basic
+18,3.3,0,Basic
+19,4.0,0,Proficient
+20,6.2,0,Basic
+21,5.8,1,Proficient
+22,7.1,0,Basic
+23,5.5,1,Advanced
+24,8.3,1,Proficient
+25,2.8,1,Below Basic
+26,9.1,0,Basic
+27,2.8,1,Basic
+28,7.9,0,Basic
+29,7.1,0,Below Basic
+30,4.5,0,Proficient
+31,9.7,1,Advanced
+32,5.2,0,Basic
+33,10.6,1,Proficient
+34,3.9,0,Basic
+35,8.8,1,Advanced
+36,2.7,1,Advanced
+37,10.5,1,Advanced
+38,3.5,1,Basic
+39,8.0,0,Below Basic
+40,4.2,0,Proficient
+41,6.7,1,Below Basic
+42,7.0,1,Below Basic
+43,3.9,1,Below Basic
+44,2.2,1,Below Basic
+45,4.5,0,Basic
+46,7.8,1,Proficient
+47,6.5,0,Proficient
+48,7.7,0,Proficient
+49,4.0,1,Basic
+50,3.9,1,Proficient
+51,6.3,0,Basic
+52,6.2,0,Basic
+53,7.7,1,Proficient
+54,2.7,1,Basic
+55,0.0,1,Basic
+56,5.9,1,Basic
+57,6.7,1,Basic
+58,8.3,0,Below Basic
+59,8.1,0,Basic
+60,2.6,0,Below Basic
+61,5.3,1,Basic
+62,3.6,1,Basic
+63,5.3,1,Below Basic
+64,9.7,0,Proficient
+65,5.4,1,Basic
+66,0.7,0,Below Basic
+67,9.9,0,Advanced
+68,2.7,0,Below Basic
+69,5.3,0,Basic
+70,2.5,1,Basic
+71,8.4,1,Proficient
+72,12.1,0,Advanced
+73,2.6,0,Below Basic
+74,8.6,1,Proficient
+75,5.8,0,Below Basic
+76,4.8,0,Below Basic
+77,8.8,1,Advanced
+78,9.6,0,Proficient
+79,2.8,0,Proficient
+80,8.5,1,Advanced
+81,6.8,0,Basic
+82,14.2,0,Basic
+83,4.6,0,Basic
+84,7.3,0,Below Basic
+85,6.7,0,Proficient
+86,7.6,0,Basic
+87,8.3,0,Basic
+88,6.6,0,Below Basic
+89,4.2,0,Proficient
+90,8.4,0,Basic
+91,7.1,1,Below Basic
+92,9.0,1,Proficient
+93,4.9,0,Basic
+94,11.2,0,Proficient
+95,8.4,1,Advanced
+96,8.1,1,Advanced
+97,4.7,1,Proficient
+98,4.7,1,Advanced
+99,0.0,1,Basic
+100,5.4,0,Proficient
+101,6.9,0,Below Basic
+102,6.8,0,Basic
+103,8.5,1,Proficient
+104,9.1,0,Proficient
+105,7.4,0,Basic
+106,6.5,0,Below Basic
+107,4.1,1,Below Basic
+108,6.2,1,Proficient
+109,6.1,0,Basic
+110,5.8,0,Basic
+111,5.3,0,Below Basic
+112,1.9,1,Basic
+113,5.9,0,Below Basic
+114,7.7,1,Proficient
+115,4.1,0,Below Basic
+116,2.6,0,Basic
+117,5.1,1,Basic
+118,12.8,1,Advanced
+119,7.0,1,Basic
+120,1.2,0,Below Basic
+121,6.0,1,Proficient
+122,9.3,0,Basic
+123,9.6,1,Below Basic
+124,6.2,0,Basic
+125,8.5,1,Proficient
+126,9.3,1,Below Basic
+127,6.1,1,Basic
+128,7.8,0,Basic
+129,7.5,1,Basic
+130,6.8,1,Basic
+131,7.8,0,Basic
+132,2.5,0,Below Basic
+133,9.8,0,Proficient
+134,7.0,0,Below Basic
+135,4.0,0,Basic
+136,8.1,0,Proficient
+137,5.2,0,Below Basic
+138,6.4,1,Proficient
+139,6.2,0,Proficient
+140,6.8,1,Basic
+141,7.5,0,Proficient
+142,5.2,1,Proficient
+143,5.2,0,Proficient
+144,7.6,0,Proficient
+145,4.0,0,Basic
+146,7.0,0,Below Basic
+147,8.5,0,Advanced
+148,3.1,0,Basic
+149,2.5,1,Proficient
+150,3.4,1,Basic
+151,9.8,1,Advanced
+152,4.4,1,Basic
+153,9.2,1,Proficient
+154,9.4,0,Proficient
+155,7.7,0,Proficient
+156,0.2,1,Basic
+157,8.7,0,Advanced
+158,5.5,1,Basic
+159,8.0,1,Basic
+160,9.8,1,Advanced
+161,6.6,0,Basic
+162,8.3,0,Basic
+163,6.5,0,Advanced
+164,6.3,0,Basic
+165,2.3,1,Below Basic
+166,2.3,0,Below Basic
+167,5.3,1,Proficient
+168,6.0,1,Advanced
+169,7.8,0,Below Basic
+170,3.3,1,Below Basic
+171,4.9,0,Basic
+172,0.0,0,Below Basic
+173,3.9,0,Advanced
+174,3.1,1,Basic
+175,4.8,1,Basic
+176,6.5,0,Basic
+177,7.6,0,Basic
+178,7.1,0,Below Basic
+179,2.7,0,Basic
+180,4.8,0,Below Basic
+181,3.4,0,Below Basic
+182,2.8,1,Proficient
+183,3.1,0,Basic
+184,4.0,1,Below Basic
+185,3.8,0,Below Basic
+186,3.5,1,Basic
+187,6.7,1,Basic
+188,3.2,1,Below Basic
+189,9.4,1,Basic
+190,2.0,0,Basic
+191,8.2,1,Proficient
+192,3.5,1,Below Basic
+193,7.6,0,Advanced
+194,2.2,0,Basic
+195,5.5,0,Proficient
+196,5.7,1,Below Basic
+197,5.5,0,Basic
+198,6.4,0,Proficient
+199,4.3,0,Proficient
+200,5.6,1,Basic
+201,5.9,0,Below Basic
+202,6.4,1,Basic
+203,3.0,0,Basic
+204,8.3,0,Basic
+205,9.2,0,Advanced
+206,4.8,1,Basic
+207,5.7,1,Proficient
+208,9.3,1,Below Basic
+209,7.6,0,Proficient
+210,3.2,1,Basic
+211,3.5,0,Basic
+212,4.7,1,Proficient
+213,4.1,0,Below Basic
+214,7.3,1,Advanced
+215,3.4,0,Basic
+216,4.7,0,Below Basic
+217,6.3,0,Below Basic
+218,7.8,0,Advanced
+219,1.1,1,Basic
+220,5.1,0,Below Basic
+221,5.0,0,Advanced
+222,0.3,1,Basic
+223,6.1,1,Basic
+224,11.6,1,Basic
+225,6.1,1,Proficient
+226,8.5,0,Proficient
+227,5.1,0,Basic
+228,6.3,1,Proficient
+229,5.2,1,Proficient
+230,5.0,0,Below Basic
+231,5.5,0,Below Basic
+232,4.5,0,Below Basic
+233,5.7,0,Below Basic
+234,4.7,1,Basic
+235,4.2,1,Below Basic
+236,6.4,1,Below Basic
+237,5.1,0,Proficient
+238,4.3,0,Below Basic
+239,9.4,0,Basic
+240,3.9,1,Proficient
+241,6.1,0,Basic
+242,1.3,0,Below Basic
+243,5.3,0,Proficient
+244,6.6,1,Advanced
+245,9.9,0,Basic
+246,8.6,1,Proficient
+247,2.9,0,Proficient
+248,2.5,1,Basic
+249,3.2,0,Basic
+250,3.4,0,Below Basic
+251,7.7,0,Basic
+252,5.9,0,Proficient
+253,5.2,0,Below Basic
+254,8.4,0,Below Basic
+255,6.7,0,Proficient
+256,6.6,0,Advanced
+257,3.7,0,Basic
+258,8.8,0,Proficient
+259,6.4,1,Basic
+260,8.4,0,Basic
+261,1.5,1,Below Basic
+262,5.8,1,Advanced
+263,4.1,0,Below Basic
+264,3.2,0,Below Basic
+265,9.1,0,Below Basic
+266,6.5,0,Basic
+267,4.6,1,Below Basic
+268,3.1,0,Advanced
+269,3.7,0,Below Basic
+270,7.4,0,Proficient
+271,8.6,0,Proficient
+272,8.9,1,Proficient
+273,2.2,0,Below Basic
+274,6.5,1,Advanced
+275,4.6,0,Below Basic
+276,5.2,0,Below Basic
+277,6.7,0,Proficient
+278,10.3,0,Below Basic
+279,4.4,0,Basic
+280,7.5,1,Below Basic
+281,5.6,1,Proficient
+282,6.8,0,Proficient
+283,5.2,1,Below Basic
+284,4.7,0,Proficient
+285,5.1,0,Advanced
+286,5.2,0,Below Basic
+287,6.1,1,Below Basic
+288,5.1,1,Proficient
+289,4.6,0,Below Basic
+290,7.3,0,Advanced
+291,6.0,1,Basic
+292,9.8,1,Proficient
+293,6.4,1,Proficient
+294,7.8,0,Proficient
+295,6.0,1,Basic
+296,1.8,0,Below Basic
+297,4.9,1,Basic
+298,3.8,1,Below Basic
+299,10.4,0,Basic
+300,4.9,0,Advanced

@@ -414,7 +414,7 @@ window.Quarto = {
 <h2 data-number="10.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">10.2</span> Summary</h2>
 <ul>
 <li>Prediction and explanation are different goals: explanation is judged by coefficients and their meaning, prediction by error for new cases.</li>
-<li>Training error and <span class="math inline">\(R^2\)</span> always improve as predictors are added; prediction error falls and then rises once added complexity fits noise. That widening gap is overfitting.</li>
+<li>Training error and <span class="math inline">\(R^2\)</span> never get worse as predictors are added; prediction error falls and then rises once added complexity fits noise. That widening gap is overfitting.</li>
 <li>A holdout sample estimates prediction error directly but is wasteful and unstable in small samples; <em>k</em>-fold cross-validation uses every case once as a test case, and leave-one-out cross-validation is its extreme, computed for least squares from one fit through PRESS.</li>
 <li>RMSE and MAE give prediction error in the units of the outcome; cross-validated <span class="math inline">\(R^2\)</span> compares it with forecasting by the mean and can be negative.</li>
 <li>Adjusted <span class="math inline">\(R^2\)</span> estimates population fit with known coefficients; cross-validated <span class="math inline">\(R^2\)</span> estimates the fit of the estimated equation in new data, and is the better guide for prediction.</li>

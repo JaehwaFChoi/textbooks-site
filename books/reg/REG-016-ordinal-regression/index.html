@@ -407,7 +407,7 @@ window.Quarto = {
 <li><strong>Explain</strong> why an ordered categorical outcome calls for a model of its own, and <strong>describe</strong> the outcome by its cumulative probabilities and cumulative logits.</li>
 <li><strong>Write</strong> the cumulative-logit (proportional odds) model with its thresholds and slopes, and <strong>interpret</strong> a coefficient as a cumulative odds ratio.</li>
 <li><strong>Compute</strong> predicted category probabilities for a given profile from the thresholds and coefficients.</li>
-<li><strong>Evaluate</strong> the model with the likelihood-ratio test and the test of parallel lines, and <strong>choose</strong> a link function from the shape of the outcome’s distribution.</li>
+<li><strong>Evaluate</strong> the model with the likelihood-ratio test and the test of parallel lines, and <strong>choose</strong> a link function by the fit of the candidate models.</li>
 <li><strong>Write</strong> research questions and hypotheses for an ordinal regression and report its results.</li>
 </ol>
 </section>
@@ -420,7 +420,7 @@ window.Quarto = {
 <li>Category probabilities are differences of adjacent cumulative probabilities, each the logistic function of a threshold minus the linear predictor.</li>
 <li>The model is estimated by maximum likelihood and tested with likelihood-ratio and Wald tests; pseudo <span class="math inline">\(R^2\)</span> values are not shares of variance.</li>
 <li>The parallel lines assumption is supported by a nonsignificant test of parallel lines; small samples and empty cells make the test unreliable.</li>
-<li>Choose the link from the shape of the outcome’s distribution: logit for even, complementary log-log for negatively skewed, negative log-log for positively skewed, cauchit for heavy extremes, probit for a normal latent variable.</li>
+<li>Choose the link by the fit of the model with its predictors; the shape of the outcome only suggests a start: logit for even, complementary log-log for negatively skewed, negative log-log for positively skewed, cauchit for heavy extremes, probit for a normal latent variable.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

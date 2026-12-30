@@ -434,11 +434,11 @@ window.Quarto = {
 <h2 data-number="8.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">8.2</span> Summary</h2>
 <ul>
 <li>A random slope lets the effect of a level-1 predictor differ across clusters: <span class="math inline">\(\gamma_{10}\)</span> is the average slope, <span class="math inline">\(\tau_{11}\)</span> the variance of the slopes, and <span class="math inline">\(\gamma_{10} \pm 1.96\sqrt{\tau_{11}}\)</span> the range holding about 95% of cluster slopes.</li>
-<li><span class="math inline">\(\tau_{00}\)</span> and <span class="math inline">\(\tau_{01}\)</span> refer to the point where the predictor is zero; recentering changes them and the sign of the covariance, so centering within clusters is the default.</li>
+<li><span class="math inline">\(\tau_{00}\)</span> and <span class="math inline">\(\tau_{01}\)</span> refer to the point where the predictor is zero; recentering changes them and can even reverse the sign of the covariance, so centering within clusters is the default.</li>
 <li>Test a random slope with a likelihood-ratio test referred to a mixture of chi-square distributions; the naive test is conservative and the Wald test unreliable.</li>
 <li>A cross-level interaction is a level-2 predictor in the slope equation; <span class="math inline">\(\gamma_{11}\)</span> is how much the slope changes per unit of the moderator, and the share of <span class="math inline">\(\tau_{11}\)</span> it explains is the slope’s proportional reduction in variance.</li>
 <li>Keep the random slope when testing its cross-level interaction; without it the standard error of <span class="math inline">\(\gamma_{11}\)</span> is too small.</li>
-<li>Tell the result as the course lecture asks: the baseline slope, how much it varies, and why, with simple slopes, a plot and, within the observed range, the region of significance.</li>
+<li>Tell the result as a story: the baseline slope, how much it varies, and why, with simple slopes, a plot and, within the observed range, the region of significance.</li>
 </ul>
 <!-- site: the chapter's explainer video link goes here, first under Watch (D-049) -->
 </section>

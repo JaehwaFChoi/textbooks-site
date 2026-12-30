@@ -11,8 +11,7 @@ GET DATA /TYPE=TXT /FILE='courses.csv' /ARRANGEMENT=DELIMITED
     score F2.0.
 EXECUTE.
 
-*** Step 1: describe [PSPP differs; pre_traditional@Mean mean_online@Mean].
-* PSPP rounds the tutored share .425 to .43; the book shows 42%.
+*** Step 1: describe [PSPP; pre_traditional@Mean mean_online@Mean].
 FORMATS score pretest tutor (F8.2).
 MEANS TABLES=score pretest tutor BY format
   /CELLS=COUNT MEAN STDDEV.

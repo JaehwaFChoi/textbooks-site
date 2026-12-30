@@ -404,9 +404,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="summary" class="level2" data-number="19.2">
 <h2 data-number="19.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">19.2</span> Summary</h2>
 <ul>
-<li>Factor models are latent variable models for continuous indicators of a continuous latent variable; the course deck reaches them through hierarchical multivariate linear models, with items or repeated measures as multiple outcomes nested in persons.</li>
+<li>Factor models are latent variable models for continuous indicators of a continuous latent variable; hierarchical multivariate linear models lead to them, with items or repeated measures as multiple outcomes nested in persons.</li>
 <li>With persons nested in groups, the total covariance matrix is the sum of a within-group and a between-group matrix; a single-level factor analysis blends them and can fit well while describing neither level.</li>
-<li>The two-level factor model gives each level its own loadings, factor variance and residuals; it is fitted to the pooled within and between matrices (Muthén’s approach, shown in Python), by full maximum likelihood (<code>lavaan</code> in R), or as a Bayesian hierarchical model.</li>
+<li>The two-level factor model gives each level its own loadings, factor variance and residuals; it is fitted to the pooled within and between matrices (approximate maximum likelihood, shown in Python), by full maximum likelihood (<code>lavaan</code> in R), or as a Bayesian hierarchical model.</li>
 <li>Cross-level invariance of the loadings makes the between factor the group mean of the same construct; items with large between residuals point to group-level sources of difference.</li>
 <li>Report the item ICCs, the model and fit at each level, the invariance test, and omega at each level, plus the reliability of observed group means when they are used to compare groups.</li>
 </ul>

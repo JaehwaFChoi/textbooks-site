@@ -416,7 +416,7 @@ window.Quarto = {
 <li>A causal effect compares potential outcomes, <span class="math inline">\(Y(1) - Y(0)\)</span>; only one is observed per case, so effects are estimated for groups, and a naive comparison of self-selected groups adds selection bias to the effect.</li>
 <li>Random assignment removes selection bias; without it, regression adjustment estimates a causal effect only if all confounders are measured well, the model’s form is right, and treated and untreated cases overlap.</li>
 <li>A causal graph decides the controls: control confounders, do not control mediators when the total effect is wanted, never control colliders (or select the sample on them); model fit is no guide.</li>
-<li>An instrument moves the treatment, is independent of the confounders and affects the outcome only through the treatment; two-stage least squares uses it to remove the bias of an unmeasured confounder, and with one binary instrument it reduces to the Wald ratio.</li>
+<li>An instrument moves the treatment, is independent of the confounders and affects the outcome only through the treatment; two-stage least squares uses it to remove the bias of an unmeasured confounder, and with one binary instrument and no covariates it reduces to the Wald ratio.</li>
 <li>Check instrument strength in the first stage, argue the exclusion restriction, and use proper 2SLS standard errors.</li>
 <li>Propensity scores, regression discontinuity and difference-in-differences are further designs, resting on no unmeasured confounding, no other change at the cutoff, and parallel trends respectively.</li>
 </ul>

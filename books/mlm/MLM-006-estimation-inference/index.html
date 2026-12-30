@@ -437,7 +437,7 @@ window.Quarto = {
 <li>A mixed model is estimated by maximizing a log-likelihood iteratively: gradient and curvature choose each step from starting values until the steps become negligible.</li>
 <li>ML treats the fixed effects as known and underestimates variance components with few clusters; REML corrects this. Use REML for variance components and ML deviances to compare models with different fixed effects.</li>
 <li>Empirical Bayes predictions shrink each cluster’s raw deviation by its reliability; they are accurate on average but pulled toward the average, more for small clusters.</li>
-<li>Wald <span class="math inline">\(z\)</span> tests are too liberal with few clusters. In R, <code>lmerTest</code> gives <span class="math inline">\(t\)</span> tests with Satterthwaite or Kenward–Roger degrees of freedom; <code>statsmodels</code> gives neither, so there use <span class="math inline">\(t\)</span> with between-within degrees of freedom, likelihood-ratio tests or a parametric bootstrap.</li>
+<li>Wald <span class="math inline">\(z\)</span> tests are too liberal with few clusters. In R, <code>lmerTest</code> gives <span class="math inline">\(t\)</span> tests with Satterthwaite or Kenward–Roger degrees of freedom; <code>statsmodels</code> gives neither, so there use <span class="math inline">\(t\)</span> with between-within degrees of freedom or a parametric bootstrap.</li>
 <li>Test variances with boundary-corrected mixtures of <span class="math inline">\(\chi^2\)</span>, and build profile or bootstrap intervals for them, never symmetric Wald intervals.</li>
 <li>Convergence warnings and singular fits mean the model asks more than the data can answer; refit, rescale and simplify, and never report a fit that did not converge.</li>
 </ul>
