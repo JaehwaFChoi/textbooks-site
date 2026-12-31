@@ -2197,6 +2197,7 @@ vertical-align: -.125em;
    
   <ul class="collapse">
   <li><a href="#how-to-open-a-file" id="toc-how-to-open-a-file" class="nav-link active" data-scroll-target="#how-to-open-a-file">How to open a file</a></li>
+  <li><a href="#chapter-1.-introduction-to-statistics" id="toc-chapter-1.-introduction-to-statistics" class="nav-link" data-scroll-target="#chapter-1.-introduction-to-statistics">Chapter 1. Introduction to statistics</a></li>
   <li><a href="#chapter-2.-asking-questions-and-collecting-data" id="toc-chapter-2.-asking-questions-and-collecting-data" class="nav-link" data-scroll-target="#chapter-2.-asking-questions-and-collecting-data">Chapter 2. Asking questions and collecting data</a></li>
   <li><a href="#chapter-3.-data-representation" id="toc-chapter-3.-data-representation" class="nav-link" data-scroll-target="#chapter-3.-data-representation">Chapter 3. Data representation</a></li>
   <li><a href="#chapter-4.-measures-of-central-tendency" id="toc-chapter-4.-measures-of-central-tendency" class="nav-link" data-scroll-target="#chapter-4.-measures-of-central-tendency">Chapter 4. Measures of central tendency</a></li>
@@ -2206,6 +2207,8 @@ vertical-align: -.125em;
   <li><a href="#chapter-8.-measures-of-association" id="toc-chapter-8.-measures-of-association" class="nav-link" data-scroll-target="#chapter-8.-measures-of-association">Chapter 8. Measures of association</a></li>
   <li><a href="#chapter-9.-probability" id="toc-chapter-9.-probability" class="nav-link" data-scroll-target="#chapter-9.-probability">Chapter 9. Probability</a></li>
   <li><a href="#chapter-10.-random-variables-and-the-binomial-distribution" id="toc-chapter-10.-random-variables-and-the-binomial-distribution" class="nav-link" data-scroll-target="#chapter-10.-random-variables-and-the-binomial-distribution">Chapter 10. Random variables and the binomial distribution</a></li>
+  <li><a href="#chapter-11.-sampling-distributions" id="toc-chapter-11.-sampling-distributions" class="nav-link" data-scroll-target="#chapter-11.-sampling-distributions">Chapter 11. Sampling distributions</a></li>
+  <li><a href="#chapter-12.-hypothesis-testing-and-the-z-test" id="toc-chapter-12.-hypothesis-testing-and-the-z-test" class="nav-link" data-scroll-target="#chapter-12.-hypothesis-testing-and-the-z-test">Chapter 12. Hypothesis testing and the z test</a></li>
   <li><a href="#chapter-13.-one-sample-t-test-effect-sizes-and-interval-estimates" id="toc-chapter-13.-one-sample-t-test-effect-sizes-and-interval-estimates" class="nav-link" data-scroll-target="#chapter-13.-one-sample-t-test-effect-sizes-and-interval-estimates">Chapter 13. One-sample t test, effect sizes and interval estimates</a></li>
   <li><a href="#chapter-14.-independent-samples-t-test" id="toc-chapter-14.-independent-samples-t-test" class="nav-link" data-scroll-target="#chapter-14.-independent-samples-t-test">Chapter 14. Independent-samples t test</a></li>
   <li><a href="#chapter-15.-dependent-samples-t-test" id="toc-chapter-15.-dependent-samples-t-test" class="nav-link" data-scroll-target="#chapter-15.-dependent-samples-t-test">Chapter 15. Dependent-samples t test</a></li>
@@ -2288,6 +2291,49 @@ vertical-align: -.125em;
 </table>
 <p>R and Python can also read a file straight from the web, without a download. Its address there is <code>https://raw.githubusercontent.com/JaehwaFChoi/Ontology-DRIVE/main/data/</code>, then the name of its folder, a slash and the name of the file. The GitHub page shows the folder above the file.</p>
 <p>Before you analyze anything, look at the first rows, count them, and look at the smallest and the largest value of each column.</p>
+</section>
+<section id="chapter-1.-introduction-to-statistics" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-1.-introduction-to-statistics">Chapter 1. Introduction to statistics</h2>
+<p><strong>Practice quizzes and the exam.</strong> An instructor wrote down five facts about each of 16 volunteers from an evening course.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>student</code></td>
+<td>number of the student</td>
+</tr>
+<tr class="even">
+<td><code>practice_quizzes</code></td>
+<td>whether the student used the practice quizzes, <code>yes</code> or <code>no</code></td>
+</tr>
+<tr class="odd">
+<td><code>earlier_course</code></td>
+<td>whether the student had taken an earlier statistics course, <code>yes</code> or <code>no</code></td>
+</tr>
+<tr class="even">
+<td><code>evenings</code></td>
+<td>evenings of study in the week before the exam</td>
+</tr>
+<tr class="odd">
+<td><code>confidence</code></td>
+<td>how confident the student felt, from 1 (not at all) to 5 (very)</td>
+</tr>
+<tr class="even">
+<td><code>exam</code></td>
+<td>exam score, from 0 to 100</td>
+</tr>
+</tbody>
+</table>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-001-examples/practice-quizzes.csv"><code>practice-quizzes.csv</code></a>.</p>
 </section>
 <section id="chapter-2.-asking-questions-and-collecting-data" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-2.-asking-questions-and-collecting-data">Chapter 2. Asking questions and collecting data</h2>
@@ -2382,6 +2428,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-program-schools"><code>reading-program-schools</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-021-examples/school.csv"><code>school.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-021-examples/throws.csv"><code>throws.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-021-examples/way-to-school.csv"><code>way-to-school.csv</code></a>.</p>
 </section>
 <section id="chapter-3.-data-representation" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-3.-data-representation">Chapter 3. Data representation</h2>
@@ -2432,6 +2479,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/exam-three-classes"><code>exam-three-classes</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/act.csv"><code>act.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/books_read.csv"><code>books_read.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/ex11_histogram.csv"><code>ex11_histogram.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/ex12_stemleaf.csv"><code>ex12_stemleaf.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/ex15_table.csv"><code>ex15_table.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/ex3_histogram.csv"><code>ex3_histogram.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/ex6_cf_polygon.csv"><code>ex6_cf_polygon.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/geography_grouped.csv"><code>geography_grouped.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/running_times.csv"><code>running_times.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/travel.csv"><code>travel.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/waiting_times.csv"><code>waiting_times.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-002-examples/loans.csv"><code>loans.csv</code></a>.</p>
 </section>
 <section id="chapter-4.-measures-of-central-tendency" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-4.-measures-of-central-tendency">Chapter 4. Measures of central tendency</h2>
@@ -2482,6 +2530,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/homework-one-evening"><code>homework-one-evening</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-003-examples/e3_groups.csv"><code>e3_groups.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-003-examples/e5_goals.csv"><code>e5_goals.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-003-examples/e6_scenario.csv"><code>e6_scenario.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-003-examples/e8_scenario.csv"><code>e8_scenario.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-003-examples/e9_scores.csv"><code>e9_scores.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-003-examples/training.csv"><code>training.csv</code></a>.</p>
 </section>
 <section id="chapter-5.-measures-of-dispersion" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-5.-measures-of-dispersion">Chapter 5. Measures of dispersion</h2>
@@ -2540,6 +2589,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/test-morning-evening"><code>test-morning-evening</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/exercise_givens.csv"><code>exercise_givens.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/exercise_sets.csv"><code>exercise_sets.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/grouped_ogive.csv"><code>grouped_ogive.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/groups_combined.csv"><code>groups_combined.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/median_list.csv"><code>median_list.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/mode_table.csv"><code>mode_table.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/population_set.csv"><code>population_set.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-004-examples/two-tests.csv"><code>two-tests.csv</code></a>.</p>
 </section>
 <section id="chapter-6.-comparing-distributions" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-6.-comparing-distributions">Chapter 6. Comparing distributions</h2>
@@ -2603,6 +2653,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/typing-speed"><code>typing-speed</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-022-examples/commute.csv"><code>commute.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-022-examples/museum.csv"><code>museum.csv</code></a>.</p>
 </section>
 <section id="chapter-7.-normal-distributions-and-standard-scores" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-7.-normal-distributions-and-standard-scores">Chapter 7. Normal distributions and standard scores</h2>
@@ -2652,6 +2703,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/test-norms"><code>test-norms</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-005-examples/two-forms.csv"><code>two-forms.csv</code></a>.</p>
 </section>
 <section id="chapter-8.-measures-of-association" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-8.-measures-of-association">Chapter 8. Measures of association</h2>
@@ -2706,6 +2758,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/test-anxiety-exam"><code>test-anxiety-exam</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-006-examples/e10_overtime.csv"><code>e10_overtime.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-006-examples/e11_scores.csv"><code>e11_scores.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-006-examples/e14_scores.csv"><code>e14_scores.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-006-examples/e6_pairs.csv"><code>e6_pairs.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-006-examples/e8_matrix.csv"><code>e8_matrix.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-006-examples/work-grades.csv"><code>work-grades.csv</code></a>.</p>
 </section>
 <section id="chapter-9.-probability" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-9.-probability">Chapter 9. Probability</h2>
@@ -2765,6 +2818,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/clubs-and-jobs"><code>clubs-and-jobs</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-023-examples/picks.csv"><code>picks.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-023-examples/forecast.csv"><code>forecast.csv</code></a>.</p>
 </section>
 <section id="chapter-10.-random-variables-and-the-binomial-distribution" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-10.-random-variables-and-the-binomial-distribution">Chapter 10. Random variables and the binomial distribution</h2>
@@ -2819,6 +2873,57 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/phone-calls"><code>phone-calls</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-024-examples/repair-shop.csv"><code>repair-shop.csv</code></a>.</p>
+</section>
+<section id="chapter-11.-sampling-distributions" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-11.-sampling-distributions">Chapter 11. Sampling distributions</h2>
+<p><strong>Means of many samples.</strong> A telephone help line knows the length of every call of last year. A program drew 100 random samples of 4 calls and 100 random samples of 36 calls. Each row is one sample.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>sample_size</code></td>
+<td>number of calls in the sample, 4 or 36</td>
+</tr>
+<tr class="even">
+<td><code>sample</code></td>
+<td>number of the sample</td>
+</tr>
+<tr class="odd">
+<td><code>mean_minutes</code></td>
+<td>mean length of the calls in the sample, in minutes</td>
+</tr>
+</tbody>
+</table>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-007-examples/sample-means.csv"><code>sample-means.csv</code></a>.</p>
+</section>
+<section id="chapter-12.-hypothesis-testing-and-the-z-test" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-12.-hypothesis-testing-and-the-z-test">Chapter 12. Hypothesis testing and the z test</h2>
+<p><strong>A summer course in mathematics.</strong> Last year 36 students chose to take a summer course and then took the state test.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>student</code></td>
+<td>number of the student</td>
+</tr>
+<tr class="even">
+<td><code>score</code></td>
+<td>score on the state test</td>
+</tr>
+</tbody>
+</table>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-008-examples/summer-course.csv"><code>summer-course.csv</code></a>.</p>
 </section>
 <section id="chapter-13.-one-sample-t-test-effect-sizes-and-interval-estimates" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-13.-one-sample-t-test-effect-sizes-and-interval-estimates">Chapter 13. One-sample t test, effect sizes and interval estimates</h2>
@@ -2869,6 +2974,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/sleep-hours"><code>sleep-hours</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-009-examples/fish_iq.csv"><code>fish_iq.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-009-examples/one-minute.csv"><code>one-minute.csv</code></a>.</p>
 </section>
 <section id="chapter-14.-independent-samples-t-test" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-14.-independent-samples-t-test">Chapter 14. Independent-samples t test</h2>
@@ -2933,6 +3039,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-paper-tablet"><code>reading-paper-tablet</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-010-examples/e7_hike.csv"><code>e7_hike.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-010-examples/e9_choir.csv"><code>e9_choir.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-010-examples/tutoring.csv"><code>tutoring.csv</code></a>.</p>
 </section>
 <section id="chapter-15.-dependent-samples-t-test" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-15.-dependent-samples-t-test">Chapter 15. Dependent-samples t test</h2>
@@ -2991,6 +3098,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/oral-reading-summer"><code>oral-reading-summer</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-011-examples/e11_keyboards.csv"><code>e11_keyboards.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-011-examples/e3_emails.csv"><code>e3_emails.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-011-examples/notes.csv"><code>notes.csv</code></a>.</p>
 </section>
 <section id="chapter-16.-statistical-power-effect-size-and-sample-size" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-16.-statistical-power-effect-size-and-sample-size">Chapter 16. Statistical power, effect size and sample size</h2>
@@ -3040,6 +3148,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/note-taking-pilot"><code>note-taking-pilot</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-012-examples/screen-time.csv"><code>screen-time.csv</code></a>.</p>
 </section>
 <section id="chapter-17.-one-way-analysis-of-variance-and-multiple-comparisons" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-17.-one-way-analysis-of-variance-and-multiple-comparisons">Chapter 17. One-way analysis of variance and multiple comparisons</h2>
@@ -3093,6 +3202,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/reading-with-sound"><code>reading-with-sound</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-013-examples/breaks.csv"><code>breaks.csv</code></a>.</p>
 </section>
 <section id="chapter-18.-chi-square-goodness-of-fit-test" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-18.-chi-square-goodness-of-fit-test">Chapter 18. Chi-square goodness-of-fit test</h2>
@@ -3147,6 +3257,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/after-school-activity"><code>after-school-activity</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-015-examples/e7_loans.csv"><code>e7_loans.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-015-examples/e7_loans_two_rows.csv"><code>e7_loans_two_rows.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-015-examples/who-answered.csv"><code>who-answered.csv</code></a>.</p>
 </section>
 <section id="chapter-19.-chi-square-test-of-independence" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-19.-chi-square-test-of-independence">Chapter 19. Chi-square test of independence</h2>
@@ -3205,6 +3316,7 @@ vertical-align: -.125em;
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/housing-study-place"><code>housing-study-place</code></a></p>
 <p>Data of the chapter’s examples and exercises: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-016-examples/e10_books.csv"><code>e10_books.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-016-examples/e7_bicycles.csv"><code>e7_bicycles.csv</code></a>, <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-016-examples/e9_tables.csv"><code>e9_tables.csv</code></a>.</p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-016-examples/how-they-heard.csv"><code>how-they-heard.csv</code></a>.</p>
 </section>
 <section id="chapter-20.-inference-for-one-proportion" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-20.-inference-for-one-proportion">Chapter 20. Inference for one proportion</h2>
@@ -3268,6 +3380,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/library-use-survey"><code>library-use-survey</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-025-examples/crossing.csv"><code>crossing.csv</code></a>.</p>
 </section>
 <section id="chapter-21.-inference-for-two-proportions" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-21.-inference-for-two-proportions">Chapter 21. Inference for two proportions</h2>
@@ -3335,6 +3448,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/tutoring-invitations"><code>tutoring-invitations</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-026-examples/two-wordings.csv"><code>two-wordings.csv</code></a>.</p>
 </section>
 <section id="chapter-22.-simple-linear-regression" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-22.-simple-linear-regression">Chapter 22. Simple linear regression</h2>
@@ -3384,6 +3498,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/study-hours-exam"><code>study-hours-exam</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-017-examples/rents.csv"><code>rents.csv</code></a>.</p>
 </section>
 <section id="chapter-23.-data-analysis-with-generative-ai" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-23.-data-analysis-with-generative-ai">Chapter 23. Data analysis with generative AI</h2>
@@ -3446,6 +3561,7 @@ vertical-align: -.125em;
 </tbody>
 </table>
 <p>All sets in one place: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/tree/main/data/notes-words-drawings"><code>notes-words-drawings</code></a></p>
+<p>Data of the chapter’s essay: <a href="https://github.com/JaehwaFChoi/Ontology-DRIVE/blob/main/data/ist-027-examples/walking-pulse.csv"><code>walking-pulse.csv</code></a>.</p>
 </section>
 
 </main>
